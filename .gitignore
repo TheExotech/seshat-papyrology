@@ -1,0 +1,18 @@
+# Upstream corpus & large local database (reproducible via scripts)
+idp_data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+AUDIT_BATCH*.txt
+HIGH_VALUE_CANDIDATES.json
+CANDIDATES.json
+
+# Python & OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+.env

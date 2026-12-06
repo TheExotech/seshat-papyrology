@@ -1,0 +1,1765 @@
+{
+  "gems_a": [
+    {
+      "score": 204.48,
+      "jacc": 0.485,
+      "n_4g": 80,
+      "da": "p.fuad.i.univ.AppI-4dupl",
+      "tm_a": "828890",
+      "title_a": "P.Fuad I Univ. App. I no. 4",
+      "date_a": "11. Sept. 229 v.Chr. (?)",
+      "prov_a": "Herakleopolis; Herakleopolites; Ägypten",
+      "db": "p.grad.4dupl",
+      "tm_b": "7212",
+      "title_b": "P.Grad. 4",
+      "date_b": "11. Sept. 229 v.Chr. (?)",
+      "prov_b": "Herakleopolis; Herakleopolites; Ägypten",
+      "pns": [
+        "κλιταρχον",
+        "αδελφουσ",
+        "ηρακλεοδωροσ",
+        "εισιν",
+        "ηρακλεοπολιτησ",
+        "ευεργετασ"
+      ],
+      "fgs": [
+        "εμ_φεβιχι_του_κωιτου",
+        "ορθωσ_και_δικαιωσ_και",
+        "ταξομαι_επι_την_βασιλικην",
+        "παντα_εισ_το_βασιλικον"
+      ]
+    },
+    {
+      "score": 166.41,
+      "jacc": 0.739,
+      "n_4g": 51,
+      "da": "31026",
+      "tm_a": "31026",
+      "title_a": "Stud.Pal. 5 8",
+      "date_a": "253 - 268",
+      "prov_a": "Hermopolis; Hermopolites; Ägypten",
+      "db": "stud.pal.20.58_9",
+      "tm_b": "31027",
+      "title_b": "stud.pal.20.58_9",
+      "date_b": "Mitte III",
+      "prov_b": "Hermopolis; Hermopolites; Ägypten",
+      "pns": [
+        "βωου",
+        "τεμσιρεωσ",
+        "θηλφιν",
+        "διοσκουριδην"
+      ],
+      "fgs": [
+        "τεμσιρεωσ_και_χορτον_απενεχθεντα",
+        "απηνεγκεν_ο_διοσκουριδησ_λει",
+        "θηλφιν_απηνεγκεν_ο_διοσκουριδησ",
+        "πωλισθαι_αυτα_και_χοιρουσ"
+      ]
+    },
+    {
+      "score": 140.81,
+      "jacc": 0.253,
+      "n_4g": 61,
+      "da": "p.grenf.2.23a",
+      "tm_a": "67",
+      "title_a": "P.Grenf. 2 23 a",
+      "date_a": "15. Nov. 107 v.Chr.",
+      "prov_a": "Krokodilopolis; Pathyrites; Ägypten",
+      "db": "p.stras.2.88",
+      "tm_b": "105",
+      "title_b": "P.Stras. 2 88",
+      "date_b": "10. Mai 105 v.Chr.",
+      "prov_b": "Pathyris; Pathyrites",
+      "pns": [
+        "πετεαρσεμθευσ",
+        "λατοπολιτου",
+        "πανεβχουνιοσ",
+        "μελιπαιτοσ",
+        "γοτνιτ",
+        "θρασωνοσ"
+      ],
+      "fgs": [
+        "μεση_μελιχρωσ_στρογγυλοπροσωποσ_ευθυριν",
+        "δυσι_αρουρων_τριων_ημισουσ",
+        "ηπειρον_σιτοφορον_αδιαιρετον_εν",
+        "των_αδελφων_λιβοσ_το"
+      ]
+    },
+    {
+      "score": 137.79,
+      "jacc": 0.253,
+      "n_4g": 43,
+      "da": "p.koeln.1.50",
+      "tm_a": "78",
+      "title_a": "P.Köln 1 50",
+      "date_a": "16. Juni 99 v.Chr.",
+      "prov_a": "Pathyris; Pathyrites; Ägypten",
+      "db": "p.stras.2.89",
+      "tm_b": "106",
+      "title_b": "P.Stras. 2 89",
+      "date_b": "7. Aug. 99 v.Chr.",
+      "prov_b": "Pathyris; Pathyrites",
+      "pns": [
+        "πετεαρσεμθευσ",
+        "αραμειουσ",
+        "τοτοηουσ",
+        "αειουσ",
+        "σενπελαιασ",
+        "τακοιμιοσ"
+      ],
+      "fgs": [
+        "βορρα_γη_χενσθωτου_απηλιωτου",
+        "δυο_προπωλητησ_και_βεβαιωτησ",
+        "γη_παθωτου_απηλιωτου_γη",
+        "γειτονεσ_νοτου_γη_πατουτοσ"
+      ]
+    },
+    {
+      "score": 136.19,
+      "jacc": 0.187,
+      "n_4g": 57,
+      "da": "p.lond.3.880",
+      "tm_a": "85",
+      "title_a": "P.Lond. 3 p. 8-9 no. 880",
+      "date_a": "15. März 113 v.Chr.",
+      "prov_a": "Pathyris; Pathyrites; Ägypten",
+      "db": "p.stras.2.85",
+      "tm_b": "103",
+      "title_b": "SB 1 5226",
+      "date_b": "15. März 113 v.Chr.",
+      "prov_b": "Pathyris; Pathyrites",
+      "pns": [
+        "πατηφιοσ",
+        "πανοβχουνει",
+        "αρμωνθου",
+        "τελωνοσ",
+        "ταελολουτι",
+        "παθυριν"
+      ],
+      "fgs": [
+        "ηλιοδωρου_αγορανομου_εκοντεσ_συνεγραψαντο",
+        "αγορανομου_εκοντεσ_συνεγραψαντο_ομολογει",
+        "εφ_ηλιοδωρου_αγορανομου_εκοντεσ",
+        "τησ_εντοσ_του_οχυρωματοσ"
+      ]
+    },
+    {
+      "score": 121.83,
+      "jacc": 0.313,
+      "n_4g": 47,
+      "da": "chla.41.1201",
+      "tm_a": "10410",
+      "title_a": "ÉdP 3 (1936), p. 24- no. 12",
+      "date_a": "14. Juni 309",
+      "prov_a": "Karanis; Arsinoites; Ägypten",
+      "db": "p.sakaon.1",
+      "tm_b": "13025",
+      "title_b": "Chrest.Wilck. 210",
+      "date_b": "27. Febr. 310",
+      "prov_b": "Theadelphia; Arsinoites; Ägypten",
+      "pns": [
+        "alexander",
+        "ουλπιω",
+        "heptanomiae",
+        "ulpius",
+        "επτανομιασ"
+      ],
+      "fgs": [
+        "του_αρσινοιτου_νομου_ακολουθωσ",
+        "νομου_ακολουθωσ_θειω_προσταγματι",
+        "αρσινοιτου_νομου_ακολουθωσ_θειω",
+        "απαντασ_και_τυχην_και"
+      ]
+    },
+    {
+      "score": 117.56,
+      "jacc": 0.181,
+      "n_4g": 13,
+      "da": "bgu.7.1693",
+      "tm_a": "69748",
+      "title_a": "BGU 7 1693",
+      "date_a": "17. Mai 145",
+      "prov_a": "Alexandria",
+      "db": "p.mich.3.168",
+      "tm_b": "21332",
+      "title_b": "Année épigraphique 1931 88",
+      "date_b": "21. Juni 145",
+      "prov_b": "unbekannt",
+      "pns": [
+        "hadriani",
+        "aelio",
+        "avito",
+        "imperatore",
+        "iunias",
+        "statilio"
+      ],
+      "fgs": [
+        "hadriano_antonino_augusto_pio",
+        "antonino_augusto_pio_iiii",
+        "imperatore_caesare_tito_aelio",
+        "anno_viii_imperatoris_caesaris"
+      ]
+    },
+    {
+      "score": 95.07,
+      "jacc": 0.786,
+      "n_4g": 11,
+      "da": "32031",
+      "tm_a": "32031",
+      "title_a": "Stud.Pal. 5 42",
+      "date_a": "253 - 268",
+      "prov_a": "Hermopolis; Hermopolites; Ägypten",
+      "db": "stud.pal.5.47",
+      "tm_b": "32035",
+      "title_b": "stud.pal.5.47",
+      "date_b": "III",
+      "prov_b": "Hermopolis; Hermopolites; Ägypten",
+      "pns": [],
+      "fgs": [
+        "β_εν_παρορισμοισ_αποκαλυφομεναι",
+        "αρουραι_ιγ_ων_εσπαρμεναι",
+        "εν_παρορισμοισ_αποκαλυφομεναι_εσπαρμεναι",
+        "ιγ_ων_εσπαρμεναι_αρουραι"
+      ]
+    },
+    {
+      "score": 92.48,
+      "jacc": 0.485,
+      "n_4g": 16,
+      "da": "987702",
+      "tm_a": "987702",
+      "title_a": "Pylon 4 (2023) [Claytor / Deac], § 14-21 no. 2",
+      "date_a": "Ende Juni - Mitte Sept. 238",
+      "prov_a": "unbekannt",
+      "db": "o.leid.259",
+      "tm_b": "24815",
+      "title_b": "SB 10 10604",
+      "date_b": "21. Juli 238",
+      "prov_b": "unbekannt",
+      "pns": [
+        "καλουινου",
+        "καιλιου",
+        "πουπιηνου",
+        "βαλβεινου",
+        "δεκιμου"
+      ],
+      "fgs": [
+        "ευτυχουσ_σεβαστου_και_αυτοκρατοροσ",
+        "και_αυτοκρατοροσ_καισαροσ_δεκιμου",
+        "καισαροσ_μαρκου_κλωδιου_πουπιηνου",
+        "καισαροσ_δεκιμου_καιλιου_καλουινου"
+      ]
+    },
+    {
+      "score": 87.92,
+      "jacc": 0.684,
+      "n_4g": 13,
+      "da": "sb.1.4905",
+      "tm_a": "33947",
+      "title_a": "SB 1 4905",
+      "date_a": "IV - VII",
+      "prov_a": "Arsinoites; Ägypten",
+      "db": "stud.pal.8.1110",
+      "tm_b": "38052",
+      "title_b": "Stud.Pal. 8 1110",
+      "date_b": "VI - VII",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [],
+      "fgs": [
+        "οινου_κουρια_εξ_μονα",
+        "βαλανειου_απο_συνηθειασ_θ",
+        "κουρια_εξ_μονα_φαμενωθ",
+        "θ_ινδικτιονοσ_οινου_κουρια"
+      ]
+    },
+    {
+      "score": 86.34,
+      "jacc": 0.173,
+      "n_4g": 30,
+      "da": "bgu.13.2217",
+      "tm_a": "9628",
+      "title_a": "BGU 13 2217",
+      "date_a": "nach 161",
+      "prov_a": "Soknopaiu Nesos; Arsinoites; Ägypten",
+      "db": "p.david.1",
+      "tm_b": "10688",
+      "title_b": "P.David 1 Ro",
+      "date_b": "nach 138",
+      "prov_b": "Soknopaiu Nesos; Arsinoites; Ägypten",
+      "pns": [
+        "αρποκρατου",
+        "αρποκρατησ",
+        "δικαιοσυνη",
+        "νεφρεμμιδοσ",
+        "εισιδοσ",
+        "γυναικων"
+      ],
+      "fgs": [
+        "ετεροσ_ναοσ_αρποκρατου_θεου",
+        "εν_ω_ανδριαντεσ_λιθινοι",
+        "ναοσ_ξυλινοσ_περικεχρυσωμενοσ_εσφραγισμενοσ",
+        "ναοσ_αρποκρατου_θεου_ξυλινοσ"
+      ]
+    },
+    {
+      "score": 84.62,
+      "jacc": 0.246,
+      "n_4g": 32,
+      "da": "chrest.wilck.458",
+      "tm_a": "20195",
+      "title_a": "BGU 1 113",
+      "date_a": "nach 17. Mai - 28. Aug. 140",
+      "prov_a": "unbekannt",
+      "db": "p.hamb.1.31a",
+      "tm_b": "11380",
+      "title_b": "P.Hamb. 1 31 a",
+      "date_b": "126 - 138",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [
+        "μαρτιων",
+        "ιουνιων",
+        "ρωμαιοι"
+      ],
+      "fgs": [
+        "βουλομενοσ_παρεπιδημειν_προσ_καιρον",
+        "r_εκ_τομου_επικρισεων",
+        "τεκνοισ_και_εγγονοισ_τησ",
+        "αιγυπτου_απο_τησ_προ"
+      ]
+    },
+    {
+      "score": 82.93,
+      "jacc": 0.379,
+      "n_4g": 22,
+      "da": "p.vind.tand.31",
+      "tm_a": "38621",
+      "title_a": "P.Vind.Tand. 31",
+      "date_a": "Mitte VII",
+      "prov_a": "Memphites; Ägypten",
+      "db": "sb.20.14607",
+      "tm_b": "38503",
+      "title_b": "Stud.Pal. 8 960",
+      "date_b": "Mitte VII",
+      "prov_b": "Memphites; Ägypten",
+      "pns": [
+        "πιναρχθ",
+        "αβρααμιω",
+        "πωχεωσ"
+      ],
+      "fgs": [
+        "υποδεκτησ_πολεωσ_τω_αδελφω",
+        "απαιτητη_παρασχου_απο_γενηματοσ",
+        "παρασχου_απο_γενηματοσ_ων",
+        "πιναρχθ_και_διαφορων_προσωπων"
+      ]
+    },
+    {
+      "score": 81.5,
+      "jacc": 0.25,
+      "n_4g": 35,
+      "da": "22944",
+      "tm_a": "22944",
+      "title_a": "Stud.Pal. 5 58",
+      "date_a": "27. Okt. 267",
+      "prov_a": "Hermopolis; Hermopolites; Ägypten",
+      "db": "stud.pal.20.64",
+      "tm_b": "22945",
+      "title_b": "stud.pal.20.64",
+      "date_b": "27. Nov. 267,nach 25. Dez. 267",
+      "prov_b": "Hermopolis; Hermopolites; Ägypten",
+      "pns": [
+        "τουρ"
+      ],
+      "fgs": [
+        "τα_κελευσθεντα_δι_υπομνηματων",
+        "νεωκορου_του_ενταυθα_μεγαλου",
+        "υπομνηματων_υπο_του_κρατιστα",
+        "του_και_αμμωνιου_αμμωνιου"
+      ]
+    },
+    {
+      "score": 79.67,
+      "jacc": 0.667,
+      "n_4g": 6,
+      "da": "o.camb.52",
+      "tm_a": "73531",
+      "title_a": "O.Camb. 52",
+      "date_a": "29 - 30",
+      "prov_a": "unbekannt",
+      "db": "o.ont.mus.2.78",
+      "tm_b": "75095",
+      "title_b": "O.Ont.Mus. 2 78",
+      "date_b": "14 - 37",
+      "prov_b": "Theben; Ägypten",
+      "pns": [
+        "ψεμενωφισ"
+      ],
+      "fgs": [
+        "ομολογουμεν_απεχειν_παρα_σου",
+        "χαιρειν_ομολογουμεν_απεχειν_παρα",
+        "ψεμενωφισ_πικωτοσ_και_μετοχοι",
+        "μετοχοι_χαιρειν_ομολογουμεν_απεχειν"
+      ]
+    },
+    {
+      "score": 77.39,
+      "jacc": 0.259,
+      "n_4g": 29,
+      "da": "p.mert.1.37",
+      "tm_a": "11909",
+      "title_a": "P.Mert. 1 37",
+      "date_a": "3. Sept. 373",
+      "prov_a": "Ptolemais Euergetis; Arsinoites; Ägypten",
+      "db": "sb.6.9311",
+      "tm_b": "14136",
+      "title_b": "P.Oslo 2 38",
+      "date_b": "Ende 374",
+      "prov_b": "Karanis; Arsinoites; Ägypten",
+      "pns": [
+        "τετουειν",
+        "κοττινη"
+      ],
+      "fgs": [
+        "παρ_αυτησ_την_ομολογουσαν",
+        "εσχον_τασ_του_σιτου",
+        "επι_τησ_πολεωσ_μετρω",
+        "τησ_πολεωσ_μετρω_τετραχοινικω"
+      ]
+    },
+    {
+      "score": 74.33,
+      "jacc": 0.228,
+      "n_4g": 21,
+      "da": "p.batav.7B",
+      "tm_a": "133",
+      "title_a": "SB 1 5865",
+      "date_a": "18. Febr. 109 v.Chr.",
+      "prov_a": "Pathyris; Pathyrites",
+      "db": "p.gen.1.2ed.20",
+      "tm_b": "132",
+      "title_b": "P.Gen. 1 20",
+      "date_b": "18. Febr. 109 v.Chr.",
+      "prov_b": "Pathyris; Pathyrites; Ägypten",
+      "pns": [
+        "φιγηριοσ",
+        "λατοπολιτου",
+        "αρκοννησισ",
+        "σπεμμινιοσ",
+        "ναομσησιοσ"
+      ],
+      "fgs": [
+        "τοισ_βασιλευσι_αργυριου_επισημου",
+        "και_ιερασ_τοισ_βασιλευσι",
+        "ιερασ_τοισ_βασιλευσι_αργυριου",
+        "αμμωνιοσ_ο_παρα_σωσου"
+      ]
+    },
+    {
+      "score": 74.01,
+      "jacc": 0.245,
+      "n_4g": 25,
+      "da": "bgu.1.225",
+      "tm_a": "8989",
+      "title_a": "BGU 1 225",
+      "date_a": "28. Juli 161",
+      "prov_a": "Soknopaiu Nesos; Arsinoites; Ägypten",
+      "db": "p.grenf.2.55",
+      "tm_b": "11358",
+      "title_b": "P.Grenf. 2 55",
+      "date_b": "28. Juli 161",
+      "prov_b": "Soknopaiu Nesos; Arsinoites; Ägypten",
+      "pns": [
+        "ταπετσιριταπεπιρι",
+        "πανομιεωσ",
+        "ταπετσιρεωσταπεπιρεωσ"
+      ],
+      "fgs": [
+        "του_πανεφρεμμεωσ_μητροσ_ταπετσιρεωσταπεπιρεωσ",
+        "ιβ_ασημοσ_υπαρχι_δε",
+        "νεφρεμμεωσ_τησ_πανομιεωσ_ετων",
+        "τεταρτον_μεροσ_μαμμικον_και"
+      ]
+    },
+    {
+      "score": 73.82,
+      "jacc": 0.588,
+      "n_4g": 10,
+      "da": "p.rain.cent.134",
+      "tm_a": "34784",
+      "title_a": "P.Rain.Cent. 134",
+      "date_a": "V - VII",
+      "prov_a": "Hermopolis; Hermopolites; Ägypten",
+      "db": "stud.pal.8.1066",
+      "tm_b": "38034",
+      "title_b": "Stud.Pal. 8 1066",
+      "date_b": "VI",
+      "prov_b": "Hermopolites; Ägypten",
+      "pns": [],
+      "fgs": [
+        "εξ_γινονται_σιτου_αρταβαι",
+        "αρτοκοπου_σιτου_αρταβασ_δεκα",
+        "σιτου_αρταβασ_δεκα_εξ",
+        "μονασ_δεξαμενοσ_το_τιμημα"
+      ]
+    },
+    {
+      "score": 72.3,
+      "jacc": 0.303,
+      "n_4g": 20,
+      "da": "p.gen.3.130",
+      "tm_a": "43087",
+      "title_a": "P.Gen. 3 130",
+      "date_a": "3. Febr. - 31. Aug. 152 v.Chr.",
+      "prov_a": "Herakleopolites; Ägypten",
+      "db": "p.koeln.3.144",
+      "tm_b": "2837",
+      "title_b": "P.Köln 3 144",
+      "date_b": "3. Febr. 152 v.Chr.",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [
+        "στρατονικου",
+        "δημαριου",
+        "μητροφανουσ"
+      ],
+      "fgs": [
+        "αθλοφορου_βερενικησ_ευεργετιδοσ_ειρηνησ",
+        "βερενικησ_ευεργετιδοσ_ειρηνησ_τησ",
+        "ενατου_και_εικοστου_εφ",
+        "ειρηνησ_τησ_διοσκουριδου_κανηφορου"
+      ]
+    },
+    {
+      "score": 72.0,
+      "jacc": 0.5,
+      "n_4g": 12,
+      "da": "p.col.8.220",
+      "tm_a": "17630",
+      "title_a": "P.Col. 8 220",
+      "date_a": "22. Juli 141",
+      "prov_a": "Memphis; Memphites; Ägypten",
+      "db": "sb.16.12645",
+      "tm_b": "14638",
+      "title_b": "ZPE 38 (1980), p. 288",
+      "date_b": "22. Juli 141",
+      "prov_b": "Memphis; Memphites; Ägypten",
+      "pns": [
+        "αρτεμ"
+      ],
+      "fgs": [
+        "αρτεμ_πρακτορι_αργυρικων_μεμφεωσ",
+        "κυριου_εφειπ_κη_διεγραψεν",
+        "ωρου_λαογραφιασ_ιδιωτων_του",
+        "ετουσ_τεταρτου_αντωνινου_καισαροσ"
+      ]
+    },
+    {
+      "score": 71.12,
+      "jacc": 0.396,
+      "n_4g": 21,
+      "da": "p.oxy.16.1900",
+      "tm_a": "22034",
+      "title_a": "P.Oxy. 16 1900",
+      "date_a": "24. Okt. 528",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "psi.3.216",
+      "tm_b": "20039",
+      "title_b": "PSI 3 216",
+      "date_b": "17. Febr. 534",
+      "prov_b": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "pns": [],
+      "fgs": [
+        "δια_σου_του_ευλαβεστατου",
+        "εκκλησια_τη_υπο_τον",
+        "τη_υπο_τον_αγιωτατον",
+        "θεου_καθολικη_εκκλησια_τη"
+      ]
+    },
+    {
+      "score": 69.0,
+      "jacc": 0.6,
+      "n_4g": 6,
+      "da": "704394",
+      "tm_a": "704394",
+      "title_a": "BACPS 30 (2013), p. 30 no. 1",
+      "date_a": "IV",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "o.ashm.shelt.105",
+      "tm_b": "70655",
+      "title_b": "O.Ashm. Shelton 105",
+      "date_b": "IV",
+      "prov_b": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "pns": [],
+      "fgs": [
+        "συν_αυτω_οινου_κνιδια",
+        "χαιρειν_δοσ_ισχυριωνι_και",
+        "αυτω_οινου_κνιδια_τρια",
+        "θεωνι_χαιρειν_δοσ_ισχυριωνι"
+      ]
+    },
+    {
+      "score": 68.0,
+      "jacc": 0.425,
+      "n_4g": 17,
+      "da": "o.bodl.2.1596",
+      "tm_a": "72279",
+      "title_a": "O.Bodl. 2 1596",
+      "date_a": "23. Aug. 174 (Jahr unsicher)",
+      "prov_a": "Ta Memnoneia (Theben); Ägypten",
+      "db": "o.camb.74",
+      "tm_b": "73553",
+      "title_b": "O.Camb. 74",
+      "date_b": "205 - 206 (?)",
+      "prov_b": "Ta Memnoneia (Theben); Ägypten",
+      "pns": [],
+      "fgs": [
+        "απο_γενηματοσ_ιδ_ετουσ",
+        "ετουσ_υπερ_λημματων_του",
+        "ιδ_ετουσ_υπερ_λημματων",
+        "ων_προσεθεμην_απο_γενηματοσ"
+      ]
+    },
+    {
+      "score": 66.48,
+      "jacc": 0.435,
+      "n_4g": 10,
+      "da": "p.lille.1.47",
+      "tm_a": "3249",
+      "title_a": "P.Lille 1 47",
+      "date_a": "3. Jan. 250 v.Chr.",
+      "prov_a": "Ghoran; Arsinoites; Ägypten",
+      "db": "p.sorb.1.30",
+      "tm_b": "3145",
+      "title_b": "P.Sorb. 1 30",
+      "date_b": "251 - 250 v.Chr. (?)",
+      "prov_b": "Hermopolis; Arsinoites; Ägypten",
+      "pns": [
+        "παωφιοσ",
+        "θρασυμηδει"
+      ],
+      "fgs": [
+        "και_κωμογραμματεωσ_παωφιοσ_τοισ",
+        "σενθεωσ_μυριαρουρου_και_κωμογραμματεωσ",
+        "μετρησαι_δια_σενθεωσ_μυριαρουρου",
+        "συνταξον_μετρησαι_δια_σενθεωσ"
+      ]
+    },
+    {
+      "score": 65.88,
+      "jacc": 0.099,
+      "n_4g": 24,
+      "da": "p.cair.isid.4",
+      "tm_a": "10369",
+      "title_a": "ÉdP 3 (1936), p. 10- no. 9",
+      "date_a": "12. Sept. 299 (?)",
+      "prov_a": "Karanis; Arsinoites; Ägypten",
+      "db": "p.sakaon.2",
+      "tm_b": "13036",
+      "title_b": "P.Thead. 54",
+      "date_b": "14. Jan. 300",
+      "prov_b": "Ptolemais Euergetis; Arsinoites; Ägypten",
+      "pns": [
+        "παυλεινοσ",
+        "σεπτιμιωι",
+        "σαβεινωι",
+        "sabinus",
+        "septimius"
+      ],
+      "fgs": [
+        "sabinus_censitor_accepi_et",
+        "βασιλεων_αληθη_με_την",
+        "τοπαρχιασ_επεγνων_την_μετρησιν",
+        "οριοδικτου_χωρια_ωσ_υποτετακται"
+      ]
+    },
+    {
+      "score": 64.36,
+      "jacc": 0.429,
+      "n_4g": 9,
+      "da": "32054",
+      "tm_a": "32054",
+      "title_a": "Stud.Pal. 5 115",
+      "date_a": "III",
+      "prov_a": "Hermopolis; Hermopolites; Ägypten",
+      "db": "stud.pal.5.117",
+      "tm_b": "32056",
+      "title_b": "stud.pal.5.117",
+      "date_b": "III",
+      "prov_b": "Hermopolis; Hermopolites; Ägypten",
+      "pns": [
+        "ξενοφων",
+        "αχιλλ"
+      ],
+      "fgs": [
+        "ερμινου_μηνοδωρου_ου_αχιλλεωσ",
+        "σι_πτολεμαιοσ_διδυμοσ_κολλουθοσ",
+        "κου_ωνοσ_ισιδωρου_ερμινου",
+        "ου_αχιλλεωσ_νουσ_του"
+      ]
+    },
+    {
+      "score": 64.0,
+      "jacc": 0.5,
+      "n_4g": 4,
+      "da": "p.select.1",
+      "tm_a": "16830",
+      "title_a": "P.Select 1",
+      "date_a": "454",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "sb.10.10523",
+      "tm_b": "17423",
+      "title_b": "BIFAO 65 (1965), p. 48 no. II",
+      "date_b": "4. Aug. 454",
+      "prov_b": "unbekannt",
+      "pns": [
+        "βινκομαλου",
+        "οπηλιου"
+      ],
+      "fgs": [
+        "υπατειαν_φλαουιων_βινκομαλου_και",
+        "βινκομαλου_και_οπηλιου_των",
+        "την_υπατειαν_φλαουιων_βινκομαλου",
+        "φλαουιων_βινκομαλου_και_οπηλιου"
+      ]
+    },
+    {
+      "score": 63.55,
+      "jacc": 0.545,
+      "n_4g": 6,
+      "da": "110215",
+      "tm_a": "110215",
+      "title_a": "p.sijp.50",
+      "date_a": "1. Hälfte III",
+      "prov_a": "unbekannt",
+      "db": "sb.12.10802",
+      "tm_b": "30227",
+      "title_b": "SB 12 10802",
+      "date_b": "III (?)",
+      "prov_b": "unbekannt",
+      "pns": [],
+      "fgs": [
+        "σανδαλιων_ζυγον_ωσ_φησιν",
+        "και_σανδαλιων_ζυγον_ωσ",
+        "δραχμαι_δεκαεξ_και_σανδαλιων",
+        "δεκαεξ_και_σανδαλιων_ζυγον"
+      ]
+    },
+    {
+      "score": 63.14,
+      "jacc": 0.571,
+      "n_4g": 4,
+      "da": "702464",
+      "tm_a": "702464",
+      "title_a": "P.Oxy. 82 5323",
+      "date_a": "436 - 438",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "sb.22.15574",
+      "tm_b": "79097",
+      "title_b": "Tyche 9 (1994), p. 12 no. 4",
+      "date_b": "436 - 438",
+      "prov_b": "unbekannt",
+      "pns": [],
+      "fgs": [
+        "απολλωνιου_υπερ_λαμπρου_κομετοσ",
+        "χμγ_φλαουιου_απολλωνιου_υπερ",
+        "φλαουιου_απολλωνιου_υπερ_λαμπρου",
+        "υπερ_λαμπρου_κομετοσ_φλαουιου"
+      ]
+    },
+    {
+      "score": 63.12,
+      "jacc": 0.281,
+      "n_4g": 18,
+      "da": "p.meyer.3",
+      "tm_a": "11957",
+      "title_a": "P.Meyer 3",
+      "date_a": "11. Nov. 148",
+      "prov_a": "Arsinoites; Ägypten",
+      "db": "p.stras.5.342",
+      "tm_b": "13283",
+      "title_b": "P.Stras. 5 342",
+      "date_b": "148",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [
+        "ονωρατου",
+        "ειρηναιον"
+      ],
+      "fgs": [
+        "δι_αυτου_εμφερομενοισ_ειδεσιν",
+        "τον_του_κυριου_καισαροσ",
+        "τοισ_δι_αυτου_εμφερομενοισ",
+        "αντωνιου_θεωνοσ_χρονων_τινων"
+      ]
+    },
+    {
+      "score": 63.09,
+      "jacc": 0.196,
+      "n_4g": 29,
+      "da": "p.rain.cent.58",
+      "tm_a": "12868",
+      "title_a": "P.Rain.Cent. 58",
+      "date_a": "ca. 156",
+      "prov_a": "Soknopaiu Nesos; Arsinoites; Ägypten",
+      "db": "sb.1.16",
+      "tm_b": "13927",
+      "title_b": "SB 1 16",
+      "date_b": "155 - 156",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [],
+      "fgs": [
+        "παιδων_εισιν_μεντοι_προσ",
+        "ωσ_προκειται_γενομενην_αυτων",
+        "του_ειναι_ιερατικου_γενουσ",
+        "θεων_και_διαδοχου_προφητειασ"
+      ]
+    },
+    {
+      "score": 63.06,
+      "jacc": 0.556,
+      "n_4g": 5,
+      "da": "2805",
+      "tm_a": "2805",
+      "title_a": "UPZ 1 p. 604 no. 8",
+      "date_a": "29. Juni 240 v.Chr.",
+      "prov_a": "Apollonopolis",
+      "db": "sb.1.5712",
+      "tm_b": "2808",
+      "title_b": "SB 1 5712",
+      "date_b": "10. Juli 240 v.Chr.",
+      "prov_b": ",Apollonopolis",
+      "pns": [],
+      "fgs": [
+        "εισ_κιβωτον_δια_νικωνοσ",
+        "κιβωτον_δια_νικωνοσ_του",
+        "demotic_ετουσ_η_παχωνσ",
+        "νικωνοσ_του_παρα_φιλωνοσ"
+      ]
+    },
+    {
+      "score": 62.04,
+      "jacc": 0.34,
+      "n_4g": 16,
+      "da": "p.gen.2.110",
+      "tm_a": "11256",
+      "title_a": "P.Gen. 2 110",
+      "date_a": "ca. 29. Aug. - 31. Dez. 192",
+      "prov_a": "Exo Pseur; Arsinoites; Ägypten",
+      "db": "sb.16.12683",
+      "tm_b": "14645",
+      "title_b": "ZPE 42 (1981), p. 118 no. 1",
+      "date_b": "28. Okt. 192",
+      "prov_b": "Exo Pseur; Arsinoites; Ägypten",
+      "pns": [
+        "ψευρ"
+      ],
+      "fgs": [
+        "ξυστω_απο_γενηματοσ_του",
+        "διεληλυθοτοσ_λβ_ετουσ_εισ",
+        "αμμωνιοσ_ο_και_συροσ",
+        "ψευρ_μεμετρημεθα_μετρω_δημοσιω"
+      ]
+    },
+    {
+      "score": 61.46,
+      "jacc": 0.385,
+      "n_4g": 10,
+      "da": "o.stras.1.405",
+      "tm_a": "75993",
+      "title_a": "O.Stras. 1 405",
+      "date_a": "3. Juli 218",
+      "prov_a": "Theben; Ägypten",
+      "db": "p.rein.2.142",
+      "tm_b": "23041",
+      "title_b": "P.Rein. 2 142",
+      "date_b": "26. Juli 218",
+      "prov_b": "Charax (Theben); Ägypten",
+      "pns": [
+        "οπελλιων",
+        "διαδουμενιανου"
+      ],
+      "fgs": [
+        "γενηματοσ_β_ετουσ_μαρκων",
+        "β_ετουσ_μαρκων_οπελλιων",
+        "ετουσ_μαρκων_οπελλιων_σεουηρου",
+        "διαδουμενιανου_καισαρων_των_κυριων"
+      ]
+    }
+  ],
+  "gems_b": [
+    {
+      "score": 237.03,
+      "da": "bgu.7.1693",
+      "tm_a": "69748",
+      "title_a": "BGU 7 1693",
+      "date_a": "17. Mai 145",
+      "prov_a": "Alexandria",
+      "db": "p.mich.3.168",
+      "tm_b": "21332",
+      "title_b": "Année épigraphique 1931 88",
+      "date_b": "21. Juni 145",
+      "prov_b": "unbekannt",
+      "pns": [
+        "iunias(df=21)",
+        "titi(df=13)",
+        "hadriani(df=16)",
+        "aelio(df=6)",
+        "imperatore(df=24)",
+        "tito(df=7)",
+        "caesare(df=17)",
+        "hadriano(df=4)",
+        "viii(df=20)",
+        "antonino(df=19)",
+        "aeli(df=9)",
+        "lucio(df=19)",
+        "valerio(df=14)",
+        "avito(df=6)",
+        "atrio(df=5)",
+        "statilio(df=4)",
+        "lolliano(df=3)",
+        "proculo(df=3)"
+      ],
+      "bgs": [
+        "caesaris_titi",
+        "hadriano_antonino",
+        "hadriani_antonini",
+        "acceptae_citra"
+      ]
+    },
+    {
+      "score": 232.25,
+      "da": "p.louvre.1.4",
+      "tm_a": "11853",
+      "title_a": "BGU 1 1",
+      "date_a": "vor 166",
+      "prov_a": "Soknopaiu Nesos; Arsinoites; Ägypten",
+      "db": "stud.pal.22.183",
+      "tm_b": "15096",
+      "title_b": "Stud.Pal. 2 p. 25 [SN 171]",
+      "date_b": "nach (?)\n                         14. - 22. Aug. 138 (Jahr unsicher)",
+      "prov_b": "Soknopaiu Nesos; Arsinoites; Ägypten",
+      "pns": [
+        "εισιδοσ(df=13)",
+        "αρποκρατου(df=21)",
+        "νεφρεμμιδοσ(df=9)",
+        "γυναικων(df=9)",
+        "ηρανοισ(df=2)",
+        "ερμαιοισ(df=5)",
+        "σουχιοισ(df=4)",
+        "σαραπιοισ(df=5)",
+        "νεφερσητοσ(df=5)",
+        "βσλα(df=3)",
+        "αρποκρατιοισ(df=2)",
+        "ροδοφοριοισ(df=4)"
+      ],
+      "bgs": [
+        "υποκειμενου_επιστρατηγια",
+        "αρποκρατιοισ_οινου",
+        "τοισ_αγνευουσι",
+        "θεου_σοκνοπαιου"
+      ]
+    },
+    {
+      "score": 155.97,
+      "da": "p.mil.congr.xvii.pg83_94r",
+      "tm_a": "14657",
+      "title_a": "Aegyptus 63 (1983), p. 81-96 Ro (P. Mil. Congr. XVII)",
+      "date_a": "vor 13. Nov. 35",
+      "prov_a": "Philadelphia; Arsinoites; Ägypten",
+      "db": "sb.14.11481",
+      "tm_b": "14457",
+      "title_b": "ZPE 15 (1974), p. 237-241",
+      "date_b": "ca. 38 - 48",
+      "prov_b": "Philadelphia; Arsinoites; Ägypten",
+      "pns": [
+        "καλλισ(df=19)",
+        "αραβιωνοσ(df=20)",
+        "δικρανου(df=15)",
+        "δικρανησ(df=10)",
+        "ψενοβαστεωσ(df=15)",
+        "πολυφαντου(df=8)",
+        "πανομγευσ(df=22)",
+        "λαβεουσ(df=5)",
+        "σοντωισ(df=3)",
+        "μανδροβησ(df=2)"
+      ],
+      "bgs": [
+        "διωβολον_ωροσ",
+        "διωβολον_λαβεουσ",
+        "διωβολον_φαησισ",
+        "διωβολον_ασκληπιαδησ"
+      ]
+    },
+    {
+      "score": 127.24,
+      "da": "chrest.wilck.463",
+      "tm_a": "80130",
+      "title_a": "Année épigraphique 1910 75",
+      "date_a": "2. Juli 94",
+      "prov_a": "Alexandria bzw. Philadelphia",
+      "db": "p.mich.7.432",
+      "tm_b": "78519",
+      "title_b": "P.Mich. 7 432",
+      "date_b": "Ende I",
+      "prov_b": "unbekannt",
+      "pns": [
+        "vespasiani(df=3)",
+        "imperator(df=9)",
+        "aegyptum(df=16)",
+        "magno(df=4)",
+        "caesar(df=9)",
+        "augustus(df=6)",
+        "domitianus(df=5)",
+        "romanam(df=4)",
+        "caesareo(df=2)"
+      ],
+      "bgs": [
+        "domitianus_augustus",
+        "honesta_missione",
+        "recognitum_fecisse",
+        "quod_infra"
+      ]
+    },
+    {
+      "score": 93.23,
+      "da": "chla.11.497",
+      "tm_a": "69983",
+      "title_a": "Ch.L.A. 11 497",
+      "date_a": "222 - 229",
+      "prov_a": "unbekannt",
+      "db": "rom.mil.rec.1.2",
+      "tm_b": "44833",
+      "title_b": "P.Dura 101",
+      "date_b": "222",
+      "prov_b": "Dura - Europos",
+      "pns": [
+        "victor(df=10)",
+        "antonino(df=19)",
+        "pompeiano(df=9)",
+        "severo(df=11)",
+        "marinus(df=17)",
+        "fortunatus(df=6)",
+        "malchus(df=17)",
+        "extricato(df=7)",
+        "cilone(df=5)",
+        "sacerdote(df=5)"
+      ],
+      "bgs": [
+        "iulius_maximus",
+        "consule_marcus",
+        "aurelius_malchus"
+      ]
+    },
+    {
+      "score": 88.93,
+      "da": "chrest.wilck.458",
+      "tm_a": "20195",
+      "title_a": "BGU 1 113",
+      "date_a": "nach 17. Mai - 28. Aug. 140",
+      "prov_a": "unbekannt",
+      "db": "p.hamb.1.31a",
+      "tm_b": "11380",
+      "title_b": "P.Hamb. 1 31 a",
+      "date_b": "126 - 138",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [
+        "ιουνιων(df=20)",
+        "μαρτιων(df=18)",
+        "ρωμαιοι(df=14)"
+      ],
+      "bgs": [
+        "βουλομενοσ_παρεπιδημειν",
+        "καλανδων_ιουνιων",
+        "παρεγενοντο_προσ",
+        "ιουνιων_ητισ"
+      ]
+    },
+    {
+      "score": 81.02,
+      "da": "bgu.7.1691",
+      "tm_a": "69746",
+      "title_a": "BGU 7 1691",
+      "date_a": "30. Juni 109",
+      "prov_a": "Alexandria",
+      "db": "chla.5.278",
+      "tm_b": "78520",
+      "title_b": "P.Mich. 7 433",
+      "date_b": "110",
+      "prov_b": "unbekannt",
+      "pns": [
+        "germanici(df=13)",
+        "traiani(df=9)",
+        "alexandreae(df=12)",
+        "dacici(df=3)",
+        "nervae(df=4)",
+        "servio(df=2)",
+        "pollia(df=6)"
+      ],
+      "bgs": [
+        "germanici_dacici",
+        "consulibus_anno",
+        "augusti_germanici",
+        "traiani_augusti"
+      ]
+    },
+    {
+      "score": 70.89,
+      "da": "p.oxy.55.3804",
+      "tm_a": "22526",
+      "title_a": "P.Oxy. 55 3804",
+      "date_a": "566",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "psi.8.954",
+      "tm_b": "36170",
+      "title_b": "PSI 8 954",
+      "date_b": "VI",
+      "prov_b": "Oxyrhynchites; Ägypten",
+      "pns": [
+        "πραουτοσ(df=19)",
+        "αειωνοσ(df=19)",
+        "παροριου(df=24)"
+      ],
+      "bgs": [
+        "προκειμενων_γεωργων",
+        "συντελειασ_κεφαλησ",
+        "κτηματοσ_σιτου",
+        "εποικιου_σιτου"
+      ]
+    },
+    {
+      "score": 62.88,
+      "da": "sb.12.10860",
+      "tm_a": "4367",
+      "title_a": "CRIPEL 1, p. 223- no. XVII",
+      "date_a": "vor\n                13. Juli 232 v.Chr.",
+      "prov_a": "Arsinoites; Ägypten",
+      "db": "upz.2.180a",
+      "tm_b": "3582",
+      "title_b": "P.Paris p. 130-151 no. 5",
+      "date_b": "25. Juli 113 v.Chr.",
+      "prov_b": "Hermonthis",
+      "pns": [
+        "θοτορταιοσ(df=25)",
+        "αρκοννησισ(df=6)",
+        "βελλεουσ(df=9)",
+        "πανουπιοσ(df=9)",
+        "παησ(df=12)",
+        "σεναμουνισ(df=16)",
+        "σεντοτοησ(df=2)"
+      ],
+      "bgs": [
+        "αδελφοσ_γυνη"
+      ]
+    },
+    {
+      "score": 61.79,
+      "da": "p.mich.3.169",
+      "tm_a": "11979",
+      "title_a": "Année épigraphique 1929 13",
+      "date_a": "29. Apr. 145",
+      "prov_a": "Karanis; Arsinoites; Ägypten",
+      "db": "p.wisc.2.50",
+      "tm_b": "15894",
+      "title_b": "P.Wisc. 2 50",
+      "date_b": "165",
+      "prov_b": "unbekannt",
+      "pns": [
+        "sentia(df=3)",
+        "papia(df=3)",
+        "aelia(df=3)",
+        "poppaea(df=2)"
+      ],
+      "bgs": [
+        "dixit_quia",
+        "signaturi_erant",
+        "incerto_patre",
+        "antonini_augusti"
+      ]
+    },
+    {
+      "score": 60.8,
+      "da": "91695",
+      "tm_a": "91695",
+      "title_a": "BGU 19 2787",
+      "date_a": "VII",
+      "prov_a": "Hermopolites; Ägypten",
+      "db": "p.sorb.2.69",
+      "tm_b": "20110",
+      "title_b": "P.Sorb. 2 69",
+      "date_b": "618 - 619 (?)",
+      "prov_b": "Hermopolis; Hermopolites; Ägypten",
+      "pns": [
+        "αθανασι(df=4)",
+        "μαρκιανου(df=24)",
+        "βωου(df=20)",
+        "μαθειασ(df=19)",
+        "βανοσ(df=16)",
+        "ευδοξιασ(df=16)",
+        "πακουκ(df=4)"
+      ],
+      "bgs": [
+        "μηνα_ταυρινου"
+      ]
+    },
+    {
+      "score": 60.69,
+      "da": "o.leid.259",
+      "tm_a": "24815",
+      "title_a": "SB 10 10604",
+      "date_a": "21. Juli 238",
+      "prov_a": "unbekannt",
+      "db": "stud.pal.20.51",
+      "tm_b": "15023",
+      "title_b": "MPER 2 - 3 (1887), p. 31",
+      "date_b": "8. Sept. 238",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [
+        "δεκιμου(df=9)",
+        "πουπιηνου(df=4)",
+        "καιλιου(df=5)",
+        "καλουινου(df=5)",
+        "βαλβεινου(df=5)"
+      ],
+      "bgs": [
+        "καλουινου_βαλβεινου",
+        "κλωδιου_πουπιηνου",
+        "βαλβεινου_ευσεβουσ",
+        "καιλιου_καλουινου"
+      ]
+    },
+    {
+      "score": 60.67,
+      "da": "p.col.9.247",
+      "tm_a": "24610",
+      "title_a": "SB 20 14661",
+      "date_a": "ca. 324 - 326",
+      "prov_a": "Hermopolis; Hermopolites; Ägypten",
+      "db": "stud.pal.20.83",
+      "tm_b": "31046",
+      "title_b": "Stud.Pal. 20 83",
+      "date_b": "III - IV",
+      "prov_b": "Hermopolites; Ägypten",
+      "pns": [
+        "σεσυμβωθεωσ(df=9)",
+        "τληθμεωσ(df=22)",
+        "οφεωσ(df=25)",
+        "σαραπιηου(df=16)",
+        "πεννη(df=11)",
+        "τεμσιρεωσ(df=7)",
+        "σινταφου(df=7)"
+      ],
+      "bgs": [
+        "ιβιωνοσ_σεσυμβωθεωσ"
+      ]
+    },
+    {
+      "score": 58.44,
+      "da": "chla.10.414",
+      "tm_a": "69916",
+      "title_a": "BGU 2 610",
+      "date_a": "140",
+      "prov_a": "unbekannt",
+      "db": "psi.9.1026",
+      "tm_b": "17460",
+      "title_b": "PSI 9 1026",
+      "date_b": "22. Jan. 150",
+      "prov_b": "Caesarea; Palästina",
+      "pns": [
+        "lucius(df=23)",
+        "caius(df=19)",
+        "ualens(df=5)",
+        "priscus(df=11)",
+        "capito(df=2)",
+        "apollinaris(df=2)"
+      ],
+      "bgs": [
+        "caius_iulius",
+        "iulius_apollinaris"
+      ]
+    },
+    {
+      "score": 58.19,
+      "da": "987702",
+      "tm_a": "987702",
+      "title_a": "Pylon 4 (2023) [Claytor / Deac], § 14-21 no. 2",
+      "date_a": "Ende Juni - Mitte Sept. 238",
+      "prov_a": "unbekannt",
+      "db": "o.bodl.2.1621",
+      "tm_b": "72304",
+      "title_b": "O.Bodl. 2 1621",
+      "date_b": "11. Aug. 238",
+      "prov_b": "Theben; Ägypten",
+      "pns": [
+        "δεκιμου(df=9)",
+        "πουπιηνου(df=4)",
+        "καιλιου(df=5)",
+        "καλουινου(df=5)",
+        "βαλβεινου(df=5)"
+      ],
+      "bgs": [
+        "καλουινου_βαλβεινου",
+        "κλωδιου_πουπιηνου",
+        "πουπιηνου_μαξιμου",
+        "καιλιου_καλουινου"
+      ]
+    },
+    {
+      "score": 57.23,
+      "da": "704225",
+      "tm_a": "704225",
+      "title_a": "P.Eirene 4 34",
+      "date_a": "III",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "p.oxy.60.4068",
+      "tm_b": "22552",
+      "title_b": "P.Oxy. 60 4068",
+      "date_b": "27. März - 25. Apr. 200 (Jahr unsicher)",
+      "prov_b": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "pns": [
+        "παρθικοσ(df=19)",
+        "αδιαβηνικοσ(df=15)",
+        "περτιναξ(df=17)",
+        "μεγιστοσ(df=13)"
+      ],
+      "bgs": [
+        "αδιαβηνικοσ_παρθικοσ",
+        "σεπτιμιοσ_σεουηροσ",
+        "σεουηροσ_ευσεβησ",
+        "ευσεβησ_σεβαστοσ"
+      ]
+    },
+    {
+      "score": 56.85,
+      "da": "bgu.6.1268",
+      "tm_a": "7328",
+      "title_a": "BGU 6 1268",
+      "date_a": "Ende III v.Chr.",
+      "prov_a": "unbekannt",
+      "db": "sb.12.11061",
+      "tm_b": "4344",
+      "title_b": "P.Hamb. 2 188",
+      "date_b": "218 v.Chr.",
+      "prov_b": "Tholthis; Oxyrhynchites; Ägypten",
+      "pns": [
+        "ιππονικου(df=9)",
+        "δυστρωι(df=17)",
+        "αριστολοχωι(df=7)",
+        "αριστολοχοσ(df=8)",
+        "ιππονι(df=2)"
+      ],
+      "bgs": [
+        "αριστολοχωι_κατα",
+        "εκτον_ετοσ",
+        "αποδοτω_αριστολοχοσ",
+        "ακινδυνον_πλην"
+      ]
+    },
+    {
+      "score": 54.98,
+      "da": "chla.10.458",
+      "tm_a": "69955",
+      "title_a": "Ch.L.A. 10 458 Ro",
+      "date_a": "212 - 230",
+      "prov_a": "unbekannt",
+      "db": "rom.mil.rec.1.1",
+      "tm_b": "44832",
+      "title_b": "C.Pap.Lat. 335",
+      "date_b": "219",
+      "prov_b": "Dura - Europos",
+      "pns": [
+        "isidorus(df=12)",
+        "imperatore(df=24)",
+        "antonino(df=19)",
+        "apro(df=7)",
+        "aurel(df=16)",
+        "serapion(df=5)"
+      ],
+      "bgs": [
+        "maximo_consulibus",
+        "imperatore_antonino"
+      ]
+    },
+    {
+      "score": 52.06,
+      "da": "chla.46.1364",
+      "tm_a": "70134",
+      "title_a": "CdÉ 24 (1949), p. 296-301 no. 2",
+      "date_a": "92",
+      "prov_a": "Arsinoites; Ägypten",
+      "db": "rom.mil.rec.1.9",
+      "tm_b": "69867",
+      "title_b": "Ch.L.A. 1 7 a-b",
+      "date_b": "81 - 90",
+      "prov_b": "unbekannt",
+      "pns": [
+        "lucius(df=23)",
+        "longinus(df=12)",
+        "titus(df=11)",
+        "longus(df=6)",
+        "celer(df=7)",
+        "fuscus(df=3)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 51.47,
+      "da": "p.flor.3.382",
+      "tm_a": "19394",
+      "title_a": "P.Flor. 1 57",
+      "date_a": "vor 3. Nov. 223 (Jahr unsicher)",
+      "prov_a": "Moirai; Hermopolites; Ägypten",
+      "db": "p.oxy.67.4593",
+      "tm_b": "78636",
+      "title_b": "P.Oxy. 67 4593",
+      "date_b": "206 - 211",
+      "prov_b": "Oxyrhynchites; Ägypten",
+      "pns": [
+        "παρθικοσ(df=19)",
+        "αδιαβηνικοσ(df=15)",
+        "περτιναξ(df=17)"
+      ],
+      "bgs": [
+        "ωστε_μηδενα",
+        "αδιαβηνικοσ_παρθικοσ",
+        "αραβικοσ_αδιαβηνικοσ",
+        "ευσεβησ_σεβαστοσ"
+      ]
+    },
+    {
+      "score": 50.55,
+      "da": "bgu.2.533",
+      "tm_a": "28176",
+      "title_a": "BGU 2 533",
+      "date_a": "II",
+      "prov_a": "Arsinoites; Ägypten",
+      "db": "p.petaus.93v",
+      "tm_b": "12705",
+      "title_b": "P.Petaus 93 Ro",
+      "date_b": "ca. 182 - 187",
+      "prov_b": "Ptolemais Hormu; Arsinoites; Ägypten",
+      "pns": [
+        "ισχυριαινησ(df=18)",
+        "ταφασειτοσ(df=8)",
+        "πετενουπεωσ(df=3)",
+        "πιωλισ(df=3)",
+        "αβιλλασ(df=4)"
+      ],
+      "bgs": [
+        "μητροσ_ισχυριαινησ",
+        "μητροσ_ταφασειτοσ"
+      ]
+    },
+    {
+      "score": 50.08,
+      "da": "9467a",
+      "tm_a": "9467",
+      "title_a": "BGU 9 1896",
+      "date_a": "nach 31. Aug. 166,nach 166,ca. 166",
+      "prov_a": "Theadelphia; Arsinoites; Ägypten",
+      "db": "cpr.8.2",
+      "tm_b": "24951",
+      "title_b": "CPR 8 2",
+      "date_b": "I - II",
+      "prov_b": "Arsinoites; Ägypten",
+      "pns": [
+        "αφροδισια(df=20)",
+        "ευρη(df=6)",
+        "ηρωισ(df=19)",
+        "αλινη(df=17)",
+        "ηρωι(df=9)",
+        "σαμβιον(df=8)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 47.99,
+      "da": "957745",
+      "tm_a": "957745",
+      "title_a": "P.Heid. 11 466",
+      "date_a": "20. Juli 647",
+      "prov_a": "Hermopolites; Ägypten",
+      "db": "cpr.8.85",
+      "tm_b": "38632",
+      "title_b": "Stud.Pal. 10 29",
+      "date_b": "VII - VIII",
+      "prov_b": "Hermopolites; Ägypten",
+      "pns": [
+        "τιμωνθεωσ(df=18)",
+        "σεβαεμφεωσ(df=13)",
+        "τληθμεωσ(df=22)",
+        "οφεωσ(df=25)",
+        "σιναρχηβεωσ(df=25)",
+        "πουαμποιμηνεωσ(df=7)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 47.3,
+      "da": "p.tebt.3.1.815",
+      "tm_a": "7752",
+      "title_a": "P.Tebt. 3 815",
+      "date_a": "223 - 222 v.Chr.",
+      "prov_a": "Tebtynis; Arsinoites; Ägypten",
+      "db": "sb.22.15236",
+      "tm_b": "78918",
+      "title_b": "AncSoc 24 (1993), p. 52-55",
+      "date_b": "nach 211 - 210 v.Chr. (?)",
+      "prov_b": "unbekannt",
+      "pns": [
+        "fr2r1(df=5)",
+        "fr2r2(df=5)",
+        "fr1r2(df=4)",
+        "fr1r1(df=3)",
+        "fr2r3(df=3)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 46.49,
+      "da": "p.koeln.7.326",
+      "tm_a": "38731",
+      "title_a": "p.koeln.7.326",
+      "date_a": "VII - VIII",
+      "prov_a": "Papa megale; Herakleopolites; Ägypten",
+      "db": "p.lond.4.1436",
+      "tm_b": "19881",
+      "title_b": "P.Lond. 4 1436",
+      "date_b": "20. Febr. 719",
+      "prov_b": "Aphrodites Kome; Antaiopolites; Ägypten",
+      "pns": [
+        "fr4r(df=7)",
+        "fr6r(df=4)",
+        "fr5r(df=6)",
+        "fr7r(df=6)",
+        "fr8r(df=2)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 45.03,
+      "da": "bgu.9.1893",
+      "tm_a": "9463",
+      "title_a": "BGU 9 1893",
+      "date_a": "23. Aug. 149",
+      "prov_a": "Theadelphia; Arsinoites; Ägypten",
+      "db": "sb.20.15024",
+      "tm_b": "29511",
+      "title_b": "StudPap 12 (1973), p. 11-14 no. 2",
+      "date_b": "II",
+      "prov_b": "Tebtynis; Arsinoites; Ägypten",
+      "pns": [
+        "μελανασ(df=24)",
+        "σοκονωπεωσ(df=9)",
+        "θεαβεννισ(df=4)",
+        "αροβρωουσ(df=5)",
+        "αροβρωουτοσ(df=2)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 44.68,
+      "da": "86376",
+      "tm_a": "86376",
+      "title_a": "P.Lond. Copt. 1 1075",
+      "date_a": "546 - 547 (?)",
+      "prov_a": "Hermopolis; Hermopolites; Ägypten",
+      "db": "p.ant.3.201",
+      "tm_b": "36048",
+      "title_b": "P.Ant. 3 201",
+      "date_b": "VI",
+      "prov_b": "Antinoopolis; Antinoites; Ägypten",
+      "pns": [
+        "ιωνιου(df=14)",
+        "ησαιασ(df=11)",
+        "λυθιου(df=4)",
+        "αβραμισ(df=4)",
+        "χωωρ(df=5)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 44.15,
+      "da": "c.epist.lat.171",
+      "tm_a": "69921",
+      "title_a": "Ch.L.A. 10 419",
+      "date_a": "nach 178",
+      "prov_a": "unbekannt",
+      "db": "rom.mil.rec.1.117",
+      "tm_b": "44772",
+      "title_b": "C.Pap.Lat. 324",
+      "date_b": "225 - 235",
+      "prov_b": "Dura - Europos",
+      "pns": [
+        "imperator(df=9)",
+        "lucio(df=19)",
+        "caesar(df=9)",
+        "augustus(df=6)"
+      ],
+      "bgs": [
+        "pridie_idus",
+        "imperator_caesar",
+        "caesar_marcus",
+        "marcus_aurelius"
+      ]
+    },
+    {
+      "score": 44.04,
+      "da": "128764",
+      "tm_a": "128764",
+      "title_a": "P.Narm. 22",
+      "date_a": "II - III",
+      "prov_a": "Narmuthis; Arsinoites; Ägypten",
+      "db": "o.douch.4.433",
+      "tm_b": "73986",
+      "title_b": "O.Douch 4 433",
+      "date_b": "11. Apr. 329",
+      "prov_b": "Kysis; Oasis Magna",
+      "pns": [
+        "αρησ(df=25)",
+        "ταυρω(df=10)",
+        "ωροσκοποσ(df=6)",
+        "κρονοσ(df=9)",
+        "σεληνη(df=21)"
+      ],
+      "bgs": [
+        "αρησ_λεοντι"
+      ]
+    },
+    {
+      "score": 43.8,
+      "da": "p.oxy.14.1659",
+      "tm_a": "21961",
+      "title_a": "P.Oxy. 14 1659",
+      "date_a": "218 - 221",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "psi.8.945",
+      "tm_b": "30710",
+      "title_b": "PSI 8 945",
+      "date_b": "III",
+      "prov_b": "Oxyrhynchites; Ägypten",
+      "pns": [
+        "κερκεθυρεωσ(df=15)",
+        "εντειεωσ(df=11)",
+        "κερκευρων(df=20)",
+        "φθωχεωσ(df=10)",
+        "νεσμειμεωσ(df=11)"
+      ],
+      "bgs": [
+        "κωμητικων_λημματων"
+      ]
+    },
+    {
+      "score": 43.71,
+      "da": "p.oxy.55.3785",
+      "tm_a": "22510",
+      "title_a": "P.Oxy. 55 3785",
+      "date_a": "ca. 250",
+      "prov_a": "Oxyrhynchos; Oxyrhynchites; Ägypten",
+      "db": "rom.mil.rec.1.20",
+      "tm_b": "69888",
+      "title_b": "P.Mich. 3 164",
+      "date_b": "242 - 244",
+      "prov_b": "unbekannt",
+      "pns": [
+        "attico(df=3)",
+        "praesente(df=8)",
+        "praetextato(df=2)",
+        "arpocration(df=2)"
+      ],
+      "bgs": [
+        "praetextato_consulibus",
+        "consulibus_aurelius"
+      ]
+    },
+    {
+      "score": 43.38,
+      "da": "chla.9.357",
+      "tm_a": "44834",
+      "title_a": "P.Dura 102",
+      "date_a": "ca. 222 - 228",
+      "prov_a": "Dura - Europos",
+      "db": "rom.mil.rec.1.5",
+      "tm_b": "70103",
+      "title_b": "Doc.Eser.Rom. 19",
+      "date_b": "16. - 31. Juli 217 (Jahr unsicher)",
+      "prov_b": "unbekannt",
+      "pns": [
+        "ulpius(df=15)",
+        "antonino(df=19)",
+        "albino(df=14)",
+        "aspris(df=5)"
+      ],
+      "bgs": [
+        "aspris_consulibus",
+        "consule_iulius",
+        "duobus_aspris",
+        "consule_aurelius"
+      ]
+    },
+    {
+      "score": 42.89,
+      "da": "bgu.9.1891",
+      "tm_a": "9461",
+      "title_a": "BGU 9 1891",
+      "date_a": "3. Dez. 133",
+      "prov_a": "Theadelphia; Arsinoites; Ägypten",
+      "db": "p.lond.2.266",
+      "tm_b": "25621",
+      "title_b": "P.Lond. 2 p. 233-244 no. 266",
+      "date_b": "I - II (?)",
+      "prov_b": "unbekannt",
+      "pns": [
+        "πανομιευσ(df=19)",
+        "πενεευσ(df=6)",
+        "ακειουσ(df=23)",
+        "ωπεωσ(df=14)",
+        "τεσενο(df=2)"
+      ],
+      "bgs": []
+    },
+    {
+      "score": 42.33,
+      "da": "chla.19.684",
+      "tm_a": "13415",
+      "title_a": "P.Stras. 7 617",
+      "date_a": "303 - 304",
+      "prov_a": "Arsinoites; Ägypten",
+      "db": "rom.mil.rec.1.86",
+      "tm_b": "69873",
+      "title_b": "P.Grenf. 2 110",
+      "date_b": "293",
+      "prov_b": "unbekannt",
+      "pns": [
+        "maximiano(df=8)",
+        "diocletiano(df=8)",
+        "maximiani(df=3)",
+        "diocletiani(df=2)"
+      ],
+      "bgs": [
+        "maximiano_augusto",
+        "diocletiano_augusto"
+      ]
+    },
+    {
+      "score": 42.2,
+      "da": "p.ashm.1.22",
+      "tm_a": "2655",
+      "title_a": "CdÉ 13 (1938), p. 139-151",
+      "date_a": "27. Mai - 4. Juni 106 v.Chr.",
+      "prov_a": "Aueris; Arsinoites; Ägypten",
+      "db": "p.koeln.2.81",
+      "tm_b": "2836",
+      "title_b": "ZPE 5 (1970), p. 68-",
+      "date_b": "105 - 104 v.Chr.",
+      "prov_b": "unbekannt",
+      "pns": [
+        "ολυμπιαδοσ(df=17)",
+        "θεασ(df=5)"
+      ],
+      "bgs": [
+        "ισιδοσ_μητροσ",
+        "μεγαλησ_δημητριου",
+        "θεασ_ευεργετιδοσ",
+        "φιλοπατοροσ_ολυμπιαδοσ"
+      ]
+    }
+  ]
+}

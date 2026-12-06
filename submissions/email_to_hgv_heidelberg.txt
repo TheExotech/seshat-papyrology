@@ -1,0 +1,31 @@
+Subject: Three proposed HGV / DDbDP cross-references and provenance notes (TM 33947 / 38052; TM 73531 / 74985 / 75095; TM 28176)
+
+Dear HGV Editorial Team,
+
+While running a systematic cross-collection lexical index across the EpiDoc XML files in papyri/idp.data and checking the results manually against HGV, Trismegistos, and the Berichtigungsliste, I noticed three unlinked correspondences that may merit verification and updates in HGV / papyri.info:
+
+1. SB I 4905 (= SB I 5296, Louvre AF 6580, TM 33947) and Stud.Pal. VIII 1110 (TM 38052)
+Both texts preserve the same five-line wine-delivery order from Kosmas to Thetouois (Thetouoi) for the bath attendant Gerontios (6 kouria of wine, Phamenoth, 9th indiction):
+- SB I 4905 l. 1: τῷ ἀδελφ(ῷ) Θετουοῖ [...] -> Stud.Pal. VIII 1110 l. 1: τῷ ἀδελφ(ῷ) Θ[4c] οἰν[οπράτῃ ...]
+- SB I 4905 l. 2: Κοσμᾶς. παράσχο(υ) Γε[ροντίῳ][ περιχύτῃ] -> Stud.Pal. VIII 1110 l. 2: Κοσμᾶς· παράσχο(υ) Γ[...][ περιχύτῃ]
+- Lines 3-5 match verbatim: τοῦ βαλαν(είου) ἀ(πὸ) συνηθ(είας) θ ἰν(δικτίονος), οἴν(ου) κούρ(ια) ϛ μ(όνα), οἴνου κούρι(α) ἓξ μόν(α) Φαμενὼ[θ ...].
+Neither HGV record cross-references the other. Since Wessely edited Louvre pieces alongside Vienna papyri in SPP VIII, Stud.Pal. VIII 1110 may be an unrecognized duplicate of Louvre AF 6580 (or a twin copy). At minimum, the two texts support mutual apparatus supplements (οἰν[οπράτῃ] in SB I 4905; Θ[ετουοῖ] and Γ[εροντίῳ] in Stud.Pal. VIII 1110) and narrowing SB I 4905 from IV-VII to VI-VII.
+
+2. Tiberian ostraca of Psemenophis son of Pikos (Thebes, 25-32 CE)
+In DDbDP, Psemenophis son of Pikos under Tiberius appears in six ostraca:
+- O.Bodl. II 1978 (TM 72654, Thebes, 25-26 CE, private wheat loan)
+- O.Camb. 52 (TM 73531, currently "unbekannt", Yr 16 Tib. = 29-30 CE)
+- O.Bodl. II 1049 (TM 71736, Thebes, 21 Mar 31 CE)
+- O.Bodl. II 1050 (TM 71737, Thebes, 21 Mar 31 CE)
+- O.Minor A 2 (TM 74985, currently "unbekannt", 29 Apr 32 CE)
+- O.Ont.Mus. II 78 (TM 75095, Thebes, currently dated 14-37 CE)
+Given the shared formula (Ψεμενῶφις Πικῶτος καὶ μέτοχοι ... χαίρειν. ὁμολογοῦμεν ἀπέχειν ...), O.Camb. 52 and O.Minor A 2 can be localized to Thebes (prob.), and O.Ont.Mus. II 78 can plausibly be narrowed to ca. 29-32 CE (the attested active years of the college).
+
+3. BGU II 533 (P.Berol. 7105 Ro, TM 28176): Arsinoite provenance note
+HGV currently refers BGU II 533 to BGU I 175 (Soknopaiou Nesos, on the verso). However, BGU I 175 l. 1 (ἐκ βιβλιοθήκης δημοσίων λόγων) comes from the central nome record office, which regularly reused discarded village rolls from elsewhere in the Arsinoite nome. Meanwhile, BGU II 533 clusters three uncommon names (Πιῶλις, Ἀβίλλας, Ἰσχυριαίνη) alongside Πετενοῦπις that otherwise concentrate in the Petaus archive (P.Petaus 59, 66, 67, 68, 89, 93; Syron Kome / Ptolemais Hormu, 182-187 CE) and do not appear at Soknopaiou Nesos. (Note: BGU II 533 l. 7 Πιῶλις υἱὸς μητρὸς Ἰσχυριαίνης is distinct by generation from P.Petaus 68 l. 15 [...] Πιώλεως μη(τρὸς) Ἰσ[χ]υρια[ί]νης, so the link is strictly onomastic/regional rather than 1:1 personal identity.) This suggests a tentative provenance in the Syron Kome / Ptolemais Hormu micro-region (ca. 160-190 CE) rather than Soknopaiou Nesos.
+
+Thank you very much for your time and for maintaining HGV and papyri.info. A full concordance table and the verification scripts are available if helpful at:
+https://github.com/TheExotech/seshat-papyrology
+
+With best regards,
+Andrei Tsygankov

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you reference these concordances, metadata notes, or scripts, please cite this repository as below."
+title: "Seshat Papyrology: Cross-Collection Concordances and Dossier Notes across papyri/idp.data"
+authors:
+  - family-names: Tsygankov
+    given-names: Andrei
+version: 1.0.0
+date-released: 2026-12-06
+license: CC-BY-4.0
+url: "https://github.com/TheExotech/seshat-papyrology"
+repository-code: "https://github.com/TheExotech/seshat-papyrology"
+keywords:
+  - papyrology
+  - digital-humanities
+  - ancient-egypt
+  - epidoc
+  - hgv
+  - trismegistos
+  - prosopography
+abstract: >-
+  Cross-collection lexical indexing and philological verification across 67,965
+  documentary papyri and ostraca in papyri/idp.data, documenting three unrecorded
+  correspondences: (1) a parallel/duplicate wine-delivery order and mutual
+  restoration between SB I 4905 (TM 33947) and Stud.Pal. VIII 1110 (TM 38052);
+  (2) a six-ostracon Tiberian tax-receipt dossier of Psemenophis son of Pikos
+  (25-32 CE) assigning O.Camb. 52 (TM 73531) and O.Minor A 2 (TM 74985) to Thebes
+  and narrowing O.Ont.Mus. II 78 (TM 75095) to ca. 29-32 CE; and (3) an onomastic-
+  cluster provenance and date note for BGU II 533 (TM 28176) connecting it to
+  Syron Kome / Ptolemais Hormu (ca. 160-190 CE).
