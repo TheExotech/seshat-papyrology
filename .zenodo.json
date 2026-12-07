@@ -1,6 +1,6 @@
 {
   "title": "Seshat Papyrology: Cross-Collection Concordances and Literary Identifications in papyri/idp.data",
-  "description": "Cross-collection lexical indexing and philological verification across 14,843 DCLP literary papyri, 67,965 DDbDP documentary texts, and 1,940 Ancient Greek literary editions (33.7M words). Documents six verified findings: (1) P.Oxy. LIII 3703 (DCLP 64760) as a declamatory adaptation of Demosthenes, On the Chersonese (Or. 8.73-75) resolving the line 4 crux [The]baioi; (2) P.Oxy. III 468 (DCLP 64017) as an Atticized handbook adaptation of Hippocrates, De natura hominis ch. 12 witnessing the unqualified reading critiqued in Galen 2.12, with Dioscorides MM 5.6.3 wine doctrine; (3) PyEphem ephemeris verification of P.Narm. 2006 22 (DDB 128764) as a school horoscope; (4) parallel/duplicate Byzantine wine order SB I 4905 and Stud.Pal. VIII 1110; (5) six-ostracon Tiberian tax-collector dossier of Psemenophis son of Pikos; and (6) onomastic provenance note on BGU II 533.",
+  "description": "Cross-collection lexical indexing, philological verification, and paleoclimate cliometrics across 14,843 DCLP literary papyri, 67,965 DDbDP documentary texts, and 1,940 Ancient Greek literary editions (33.7M words). Documents seven verified studies: (1) P.Oxy. LIII 3703 (DCLP 64760) as a declamatory adaptation of Demosthenes, On the Chersonese (Or. 8.73-75) resolving the line 4 crux [The]baioi; (2) P.Oxy. III 468 (DCLP 64017) as an Atticized handbook adaptation of Hippocrates, De natura hominis ch. 12 witnessing the unqualified reading critiqued in Galen 2.12, with Dioscorides MM 5.6.3 wine doctrine; (3) PyEphem ephemeris verification of P.Narm. 2006 22 (DDB 128764) as a school horoscope; (4) parallel/duplicate Byzantine wine order SB I 4905 and Stud.Pal. VIII 1110; (5) six-ostracon Tiberian tax-collector dossier of Psemenophis son of Pikos; (6) onomastic provenance note on BGU II 533; and (7) volcanic forcing (eVolv2k_v4), regime shift, and abrochia risk-pricing in Ancient Egyptian land leases (300 BCE - 650 CE).",
   "creators": [
     {
       "name": "Tsygankov, Andrei",
@@ -18,7 +18,10 @@
     "epidoc",
     "hippocrates",
     "demosthenes",
-    "archaeoastronomy"
+    "archaeoastronomy",
+    "paleoclimate",
+    "cliometrics",
+    "abrochia"
   ],
   "related_identifiers": [
     {

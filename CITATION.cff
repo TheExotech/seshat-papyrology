@@ -5,7 +5,7 @@ authors:
   - family-names: Tsygankov
     given-names: Andrei
     orcid: "https://orcid.org/0009-0009-5580-494X"
-version: 2.0.1
+version: 2.1.0
 date-released: 2026-12-07
 doi: 10.5281/zenodo.24914266
 license: CC-BY-4.0
@@ -21,14 +21,20 @@ keywords:
   - hippocrates
   - demosthenes
   - archaeoastronomy
+  - paleoclimate
+  - cliometrics
+  - abrochia
 abstract: >-
-  Cross-collection lexical indexing and philological verification across 14,843 DCLP
-  literary papyri, 67,965 DDbDP documentary texts, and 1,940 Ancient Greek literary
-  editions (33.7M words). Documents six verified findings: (1) P.Oxy. LIII 3703
-  (DCLP 64760) as a declamatory paraphrase of Demosthenes Or. 8.73-75 resolving the
-  line 4 crux [The]baioi; (2) P.Oxy. III 468 (DCLP 64017) as an Atticized adaptation
-  of Hippocrates De natura hominis 12 witnessing the unqualified tradition critiqued
-  in Galen 2.12, with Dioscorides MM 5.6.3 wine doctrine; (3) PyEphem falsification
-  of P.Narm. 2006 22 (DDB 128764) as a school horoscope; (4) parallel/duplicate wine
-  order SB I 4905 and Stud.Pal. VIII 1110; (5) six-ostracon Tiberian dossier of
-  Psemenophis son of Pikos; and (6) onomastic provenance note on BGU II 533.
+  Cross-collection lexical indexing, philological verification, and paleoclimate
+  cliometrics across 14,843 DCLP literary papyri, 67,965 DDbDP documentary texts,
+  and 1,940 Ancient Greek literary editions (33.7M words). Documents seven verified
+  studies: (1) P.Oxy. LIII 3703 (DCLP 64760) as a declamatory paraphrase of
+  Demosthenes Or. 8.73-75 resolving the line 4 crux [The]baioi; (2) P.Oxy. III 468
+  (DCLP 64017) as an Atticized adaptation of Hippocrates De natura hominis 12
+  witnessing the unqualified tradition critiqued in Galen 2.12, with Dioscorides
+  MM 5.6.3 wine doctrine; (3) PyEphem falsification of P.Narm. 2006 22 (DDB 128764)
+  as a school horoscope; (4) parallel/duplicate wine order SB I 4905 and
+  Stud.Pal. VIII 1110; (5) six-ostracon Tiberian dossier of Psemenophis son of
+  Pikos; (6) onomastic provenance note on BGU II 533; and (7) volcanic forcing
+  (eVolv2k_v4), regime shift, and abrochia risk-pricing in Ancient Egyptian land
+  leases (300 BCE - 650 CE).

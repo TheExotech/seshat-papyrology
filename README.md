@@ -16,7 +16,7 @@ Digital papyrology now makes tens of thousands of Greek documentary and paralite
 
 This repository brings together computational indexing across **14,843** texts in the Digital Corpus of Literary Papyri (`DCLP`), **67,965** documentary texts in `DDbDP` / `HGV`, and **1,940** surviving Ancient Greek literary editions (**33.7 million words**), followed by manual philological verification against *P.Oxy.* printed editions, *Berichtigungsliste* concordances, Mertens-Pack 3 (`MP3`), LDAB, Trismegistos, and BerlPap.
 
-Six specific findings survived manual verification and falsification checks: two previously unattributed Oxyrhynchus literary/medical identifications (`P.Oxy. LIII 3703` and `P.Oxy. III 468`), three cross-collection documentary concordances/dossier reconstructions, and one astronomical verification of an ostracon horoscope from Narmouthis.
+Six specific findings survived manual verification and falsification checks in the philological and documentary concordance tracks: two previously unattributed Oxyrhynchus literary/medical identifications (`P.Oxy. LIII 3703` and `P.Oxy. III 468`), three cross-collection documentary concordances/dossier reconstructions, and one astronomical verification of an ostracon horoscope from Narmouthis. A seventh cliometric study links `eVolv2k_v4` ice-core volcanic forcing (`300 BCE - 650 CE`) to an institutional regime shift and *abrochia* risk-pricing clauses in Byzantine agricultural land leases.
 
 ---
 
@@ -44,6 +44,11 @@ Six specific findings survived manual verification and falsification checks: two
 6. **Onomastic-Cluster Provenance Note for `BGU II 533` (`P.Berol. 7105 Ro`, TM 28176)**  
    Decouples the recto from the Soknopaiou Nesos verso extract (`BGU I 175`, compiled in the central nome *bibliotheke*) and links its rare name cluster (`Πιῶλις`, `Ἀβίλλας`, `Ἰσχυριαίνη`) to Syron Kome / Ptolemais Hormu (`P.Petaus`, `ca. 160-190 CE`). See [Study 3](studies/03_bgu2_533_petaus_cluster.md).
 
+### Part III: Paleoclimate and Cliometrics (`eVolv2k_v4` x `DDbDP` / `HGV`)
+
+7. **Volcanic Forcing, Regime Shift, and *Abrochia* Risk-Pricing in Land Leases (`300 BCE - 650 CE`)**  
+   Collides `eVolv2k_v4` stratospheric sulfur injection (`VSSI`) and Buntgen et al. (2021) tree-ring temperatures against `24,627` precisely dated Egyptian documents (`881` `TM`-deduplicated agricultural leases). Whereas major Ptolemaic eruptions (`VSSI >= 10 Tg`) triggered a `-57.0%` drop in surviving papyrus volume, Roman and Byzantine Egypt absorbed major eruptions without volume collapse (`-5.8%`), accompanied by a doubling of agricultural lease shares (`38.2` to `75.6` per `1,000` documents) and a 5.0-fold rise in explicit *abrochia* contingency clauses in Byzantine leases (`9.0%` baseline `26/290` vs. `45.0%` post-eruption `9/20`, Fisher `p = 0.00007`; `Decade + Nome FE` `beta = +0.3007`, `p = 0.01692` year-clustered). Across `1-650 CE` (`N = 762` leases), the effect passes 10,000-iteration circular time-shift permutations (`p = 0.0093` binary; `p = 0.0066` continuous `VSSI`), Southern Hemisphere eruption placebo tests (`0/40 = 0.0%`), and independent tree-ring summer cooling validation (`-0.450 C` vs. `-0.349 C`, `p = 0.0332`). See [Study 7](studies/07_volcanic_abrochia_risk_pricing.md).
+
 For certainty tiers, caveats, and false positives rejected during manual review, see [Evaluation Notes](studies/evaluation_notes.md) and [Excluded Parallels](notes/excluded_parallels.md).
 
 ---
@@ -62,6 +67,9 @@ For certainty tiers, caveats, and false positives rejected during manual review,
 ### `P.Narm. 2006 22` Ephemeris Audit (1 to 550 CE)
 ![Ephemeris audit of DDB 128764](plates/plate_128764_ephemeris_refutation.png)
 
+### Volcanic Forcing and *Abrochia* Risk-Pricing in Egyptian Land Leases
+![Volcanic forcing and abrochia clauses](plates/plate_volcanic_abrochia_risk_pricing.png)
+
 ---
 
 ## Repository Contents
@@ -72,12 +80,12 @@ seshat-papyrology/
 ├── CITATION.cff
 ├── LICENSE
 ├── requirements.txt
-├── studies/              # Six philological, medical, and astronomical notes
+├── studies/              # Seven philological, medical, astronomical, and cliometric studies
 ├── notes/                # Corpus stats, methodology, and excluded candidates
 ├── submissions/          # Ready-to-send DCLP, Papyri.info, HGV, TM, and ZPE drafts
-├── plates/               # Comparison plates and Archive.org Plate VI capture
-├── data/                 # Shortlists and filtered candidate tables (CSV/JSON)
-└── scripts/              # Documentary and literary indexing, calibration, and search code
+├── plates/               # Comparison plates, charts, and Archive.org Plate VI capture
+├── data/                 # Shortlists, clean lease/climate tables, and candidate CSV/JSONs
+└── scripts/              # Documentary, literary, and paleoclimate verification scripts
 ```
 
 ---
@@ -104,6 +112,9 @@ git clone --depth 1 https://github.com/PerseusDL/canonical-greekLit.git greek_li
 python scripts/literary/build_index.py
 python scripts/literary/verify_64760_64017_proofs.py
 python scripts/literary/check_all_horoscopes_ephem.py
+
+# Volcanic forcing and abrochia risk-pricing verification (runs directly on data/)
+python scripts/climate/verify_volcanic_abrochia.py
 ```
 
 ---

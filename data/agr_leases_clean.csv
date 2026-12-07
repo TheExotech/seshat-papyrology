@@ -1,0 +1,885 @@
+tm_id,doc_id,collection,archive_id,nome,date_mid,date_span,orig_date_text,title,abroch_clause,abroch_obs
+114,p.grenf.2.33,p.grenf,col:p.grenf,Upper_Egypt_Thebaid,-100.0,0.0,4. Nov. 100 v.Chr.,keiner,0,0
+146,sb.1.4512a,sb,gehört zum dryton - archiv,Upper_Egypt_Thebaid,-186.0,0.0,11. Jan. 186 v.Chr.,Quittung über Erbpachtkaufgeld,0,0
+10114,p.amh.2.90,p.amh,col:p.amh,Arsinoites,159.0,0.0,23. Okt. 159,Application for Lease,0,0
+10115,p.amh.2.91,p.amh,col:p.amh,Arsinoites,159.0,0.0,9. Nov. 159,Application for a Lease,0,0
+10123,p.athen.14,p.athen,col:p.athen,Arsinoites,22.0,0.0,30. Okt. 22,Μίσθωσις ἀγροτικοῦ ἀκινήτου,0,0
+10189,p.berl.leihg.1.1,p.berl.leihg,col:p.berl.leihg,Arsinoites,165.0,0.0,11. Jan. 165,Monatsberichte der Sitologen von Theadelphia,0,0
+10203,p.berl.leihg.1.19,p.berl.leihg,col:p.berl.leihg,Arsinoites,221.0,1.0,221 - 222 (?),Pachtvertrag (Hypomnema) aus Kerkesephis im Faijûm (Bez. Polemon),0,0
+10207,p.berl.leihg.1.22,p.berl.leihg,col:p.berl.leihg,Arsinoites,155.0,0.0,29. Juli 155,Pachtvertrag (Homologie) aus Theadelpheia,0,0
+10208,p.berl.leihg.1.23,p.berl.leihg,col:p.berl.leihg,Arsinoites,252.0,0.0,10. Juli 252,Afterpachtvertrag über einen Weingarten,0,0
+10239,p.bodl.1.131,p.bodl,col:p.bodl,Arsinoites,132.0,1.0,132 - 133 (?),Lease of Catoecic Land,0,0
+10281,p.bour.17,p.bour,col:p.bour,Arsinoites,220.0,0.0,23. Aug. 220,Proposition de bail de terre,0,0
+10310,p.cair.isid.100,p.cair.isid,col:p.cair.isid,Arsinoites,297.0,0.0,20. Okt. 297,Lease of Land,0,0
+10311,p.cair.isid.101,p.cair.isid,col:p.cair.isid,Arsinoites,300.0,0.0,4. Okt. 300,Lease of Land,0,0
+10312,p.cair.isid.102,p.cair.isid,col:p.cair.isid,Arsinoites,303.0,1.0,303 - 304,Lease of Land,0,0
+10313,p.cair.isid.103,p.cair.isid,col:p.cair.isid,Arsinoites,313.0,0.0,13. Sept. 313,Lease of Land,0,0
+10430,p.cair.isid.98,p.cair.isid,col:p.cair.isid,Arsinoites,291.0,0.0,25. Juli - 23. Aug. 291 (?),Lease of Land,0,0
+10431,p.cair.isid.99,p.cair.isid,col:p.cair.isid,Arsinoites,297.0,0.0,29. Aug. 297,Lease of Land,0,0
+10533,p.col.7.179,p.col,archiv des aurelius isidoros,Arsinoites,300.0,0.0,5. Febr. 300,Lease of an Olive Grove,0,0
+10534,p.col.7.180,p.col,archiv des aurelius isidoros,Arsinoites,315.0,1.0,315 - 316 (?),Lease of Land,0,0
+10560,sb.20.14311,sb,col:sb,Arsinoites,149.0,1.0,149 - 150 (?),Application to Lease Katoikic Land,0,0
+10570,p.coll.youtie.1.27,p.coll.youtie,col:p.coll.youtie,Arsinoites,165.0,0.0,26. Juli 165,Offre de prise à bail d’une terre (Anaphorion),0,0
+10593,p.corn.10,p.corn,col:p.corn,Arsinoites,119.0,0.0,23. Aug. 119,Lease of Farm Land with Date Palms,0,0
+10594,p.corn.11,p.corn,col:p.corn,Arsinoites,204.0,1.0,204 - 205 (?),Application for a Lease,0,0
+10698,p.diog.26,p.diog,col:p.diog,Arsinoites,159.0,0.0,19. Aug. 159,Proposition de bail,0,0
+10701,p.diog.29,p.diog,archiv des marcus lucretius diogenes,Arsinoites,225.0,0.0,28. Okt. 225,Proposition de bail,0,0
+10703,p.diog.33,p.diog,col:p.diog,Arsinoites,204.0,0.0,25. Juli - 23. Aug. 204,Contrat de bail,0,0
+10746,p.fam.tebt.28,p.fam.tebt,col:p.fam.tebt,Arsinoites,133.0,0.0,6. März 133,Sub - lease of Crops,0,0
+10754,p.fam.tebt.45,p.fam.tebt,col:p.fam.tebt,Arsinoites,190.0,0.0,10. Nov. 190,Offer of Lease,0,0
+10756,p.fam.tebt.47,p.fam.tebt,col:p.fam.tebt,Arsinoites,195.0,0.0,14. Aug. 195,Offer of Lease,0,0
+10757,p.fam.tebt.5,p.fam.tebt,col:p.fam.tebt,Arsinoites,98.0,0.0,26. Nov. 98,Lease of Crops,0,0
+10944,10944,p.flor,gehört zum heroninos - archiv,Arsinoites,239.0,0.0,23. Febr. 239,Affitto di terreno,0,0
+10945,p.flor.1.18,p.flor,col:p.flor,Arsinoites,147.0,1.0,147 - 148,Affitto di terreno pubblico,0,0
+10946,p.flor.1.19,p.flor,col:p.flor,Arsinoites,248.0,0.0,21. Okt. 248,Affitto di terreno pubblico,0,0
+10947,p.flor.1.20,p.flor,col:p.flor,Arsinoites,127.0,0.0,9. Aug. 127,Subaffitto di terreno pubblico,0,0
+108808,108808,jjp,col:jjp,Upper_Egypt_Thebaid,508.0,0.0,21. Sept. 508,Lease of Land,0,1
+11166,p.flor.3.302,p.flor,col:p.flor,Arsinoites,151.0,0.0,9. Juni 151,Ricevuta di affitto di terrano,0,0
+11189,p.fouad.1.40,p.fouad,col:p.fouad,Arsinoites,35.0,0.0,11. Dez. 35,Lease of Land,0,0
+11228,p.gen.1.2ed.34,p.gen,col:p.gen,Arsinoites,156.0,0.0,18. Sept. 156,Proposition de bail,0,0
+11241,p.gen.1.2ed.66,p.gen,archiv des aurelius hol (tm arch 35),Arsinoites,375.0,0.0,26. Apr. 375,Contrat de location,0,0
+11242,p.gen.1.2ed.67,p.gen,col:p.gen,Arsinoites,383.0,0.0,19. Jan. 383,Contrat de location d’un terrain,0,0
+11244,p.gen.1.2ed.69,p.gen,archiv des aurelius hol (tm arch 35),Arsinoites,386.0,0.0,Jan. - Sept. 386,Contrat de location d’un terrain,0,0
+11246,p.gen.1.2ed.70,p.gen,col:p.gen,Arsinoites,380.0,0.0,Jan. - Sept. 380,Contrat de location de terrain,0,0
+11287,p.giss.29,p.giss,col:p.giss,Arsinoites,150.0,0.0,10. Juni 150,Bescheinigung über Empfang von Pachtzins,0,0
+11317,p.grenf.1.47,p.grenf,col:p.grenf,Arsinoites,148.0,0.0,21. Apr. 148,keiner,0,0
+11320,p.grenf.1.54,p.grenf,col:p.grenf,Arsinoites,378.0,0.0,10. Nov. 378,keiner,0,0
+11376,p.hamb.1.20,p.hamb,col:p.hamb,Arsinoites,258.0,0.0,23. Aug. 258,Pachtvertrag über einen Katökenkleros,0,0
+11377,p.hamb.1.3,p.hamb,col:p.hamb,Arsinoites,74.0,0.0,24. Juni 74,Quittungen über Zahlungen rückständigen Pachtzinses von Domanialbauern,0,0
+11396,p.hamb.1.5,p.hamb,col:p.hamb,Arsinoites,89.0,0.0,89,Pachtangebot auf Dattelpalmernte,0,0
+11406,p.hamb.1.64,p.hamb,col:p.hamb,Arsinoites,103.0,0.0,7. Sept. 103,Privatpacht - Angebot an einen Grossgrundbesitzer,0,0
+11413,p.hamb.1.8,p.hamb,col:p.hamb,Arsinoites,136.0,0.0,16. März 136,Pachtzinsquittung für ehemalige Pächter einer Privatdomäne,0,0
+11437,p.hamb.3.219,p.hamb,col:p.hamb,Arsinoites,107.0,0.0,24. Juni 107,Pachtzinsquittung,0,0
+11479,p.heid.4.329,p.heid,col:p.heid,Arsinoites,105.0,1.0,105 - 106 (?),Pachtangebot (Hypomnema),0,0
+11492,p.ifao.1.1,p.ifao,col:p.ifao,Arsinoites,27.0,0.0,24. Okt. 27,Location de terre,0,0
+11495,p.ifao.1.22,p.ifao,col:p.ifao,Arsinoites,113.0,0.0,29. Sept. 113,Location de terre,0,0
+11512,p.ifao.3.31,p.ifao,col:p.ifao,Arsinoites,73.0,1.0,73 - 74,Contrat de location de terres,0,0
+11546,p.kron.25,p.kron,col:p.kron,Arsinoites,110.0,0.0,17. März 110,Rescissione di affitto,0,0
+11547,p.kron.26,p.kron,col:p.kron,Arsinoites,122.0,0.0,23. Aug. 122,Subaffitto,0,0
+11548,p.kron.27,p.kron,col:p.kron,Arsinoites,123.0,0.0,26. Mai - 24. Juni 123,Ricevuta di canoni di affitto,0,0
+11549,p.kron.28,p.kron,gehört wahrscheinlich nicht zum kronion - archiv,Arsinoites,125.0,0.0,31. Aug. 125,Ricevuta di affitto,0,0
+11550,p.kron.29,p.kron,col:p.kron,Arsinoites,126.0,0.0,27. März - 26. Aug. 126,Rescissione di affitto,0,0
+11555,p.kron.33,p.kron,gehört vielleicht nicht zum kronion - archiv,Arsinoites,130.0,1.0,130 - 131,Ricevuta di affitto,0,0
+11556,p.kron.34,p.kron,col:p.kron,Arsinoites,135.0,0.0,13. Sept. 135,Affitto di terreno,0,0
+11557,p.kron.35,p.kron,col:p.kron,Arsinoites,135.0,1.0,135 - 136,Rescissione di affitto,0,0
+11559,p.kron.38,p.kron,col:p.kron,Arsinoites,137.0,0.0,31. Aug. 137,Subaffitto con obbligo di indennizzo,0,0
+11560,p.kron.39,p.kron,col:p.kron,Arsinoites,139.0,0.0,26. Mai 139,Ricevuta di affitto,0,0
+11563,p.kron.41,p.kron,col:p.kron,Arsinoites,140.0,0.0,4. Sept. 140,Affitto di terreno,0,0
+11564,p.kron.42dupl,p.kron,col:p.kron,Arsinoites,148.0,0.0,3. Mai 148,Rescissione di affitto,0,0
+11567,p.kron.45,p.kron,col:p.kron,Arsinoites,150.0,1.0,150 - 151,Rescissione di affitto,0,0
+11568,p.kron.46,p.kron,col:p.kron,Arsinoites,153.0,0.0,6. Nov. 153,Affitto di terreno,0,0
+11693,chrest.wilck.356,chrest.wilck,col:chrest.wilck,Arsinoites,149.0,0.0,19. Okt. 149,keiner,0,0
+11901,p.mert.1.10,p.mert,col:p.mert,Arsinoites,21.0,0.0,28. Juli 21,Lease of Land,0,0
+11917,p.mert.2.68,p.mert,col:p.mert,Arsinoites,136.0,0.0,5. Juli 136,Application for Lease,0,0
+11939,p.mert.2.91dupl,p.mert,archiv des aurelius isidoros,Arsinoites,316.0,0.0,31. Jan. 316,Petition to the Strategus,0,0
+11949,p.mert.3.123,p.mert,col:p.mert,Arsinoites,151.0,0.0,27. Juni 151,Lease of Land,0,0
+11952,p.meyer.12,p.meyer,col:p.meyer,Arsinoites,115.0,0.0,17. Febr. 115,Hingabe eines Staatspachtgrundstückes an Erfüllungsstatt in Form einer Kaufhomol,0,0
+11987,p.mich.3.184,p.mich,gehört zum horos - archiv,Arsinoites,121.0,0.0,18. Jan. 121,Application for a Lease of Grain Land,0,0
+11988,p.mich.3.185,p.mich,gehört zum horos - archiv,Arsinoites,122.0,0.0,24. Aug. - 28. Aug. 122,Lease of Grain Land,0,0
+112442,112442,p.oxy,col:p.oxy,Oxyrhynchites,173.0,0.0,ca. Sept. - Dez. 173,Lease of Land,1,0
+112448,112448,p.oxy,col:p.oxy,Oxyrhynchites,516.0,0.0,17. Okt. 516,Top of a Lease,0,0
+114281,114281,p.oxy,col:p.oxy,Oxyrhynchites,393.0,0.0,12. Okt. 393,Lease of Land,0,0
+114296,114296,p.oxy,col:p.oxy,Oxyrhynchites,467.0,0.0,10. Okt. 467 (Jahr unsicher),Lease of Land,0,0
+114315,114315,psi,col:psi,Arsinoites,34.0,0.0,15. Okt. 34 (Monat und Tag unsicher),Affitto di terreno,0,0
+115566,115566,p.worp,col:p.worp,Herakleopolites,620.0,0.0,4. Okt. 620 (Jahr unsicher),Pacht von Getreideland und Neupflanzung von Wein,1,0
+12050,p.mich.9.557,p.mich,col:p.mich,Arsinoites,116.0,0.0,27. Aug. 116,Division of Leasehold,0,0
+12052,p.mich.9.560,p.mich,col:p.mich,Arsinoites,46.0,0.0,31. Okt. 46,Lease of Land,0,0
+12053,p.mich.9.561,p.mich,col:p.mich,Arsinoites,102.0,0.0,29. Aug. - 26. Dez. 102,Application for Lease of Olive Crop,0,0
+12054,p.mich.9.562,p.mich,col:p.mich,Arsinoites,119.0,0.0,1. Sept. 119,Lease of Grain Land and Olive Groves,0,0
+12055,p.mich.9.563,p.mich,col:p.mich,Arsinoites,128.0,1.0,128 - 129,Lease of Land,0,0
+12056,p.mich.9.564,p.mich,col:p.mich,Arsinoites,150.0,0.0,29. Nov. 150,Application for Lease of a Palm Grove,0,0
+12057,p.mich.9.565,p.mich,col:p.mich,Arsinoites,215.0,1.0,215 - 216,Application for Lease of Land,0,0
+12120,p.mich.5.310,p.mich,col:p.mich,Arsinoites,26.0,1.0,26 - 27,Lease of a Reed Bed on Waste Land,0,0
+12123,p.mich.5.313,p.mich,col:p.mich,Arsinoites,37.0,0.0,5. Dez. 37,Lease of Public Land,0,0
+12124,p.mich.5.315,p.mich,col:p.mich,Arsinoites,44.0,2.0,43 - 45,Lease of Farm Land,0,0
+12160,p.mich.5.350,p.mich,col:p.mich,Arsinoites,37.0,0.0,24. Aug. 37,Release of Claims on Property,0,0
+12284,p.mich.11.609,p.mich,col:p.mich,Arsinoites,244.0,0.0,4. Nov. 244,Lease of Land,0,0
+12295,p.mich.12.630,p.mich,col:p.mich,Arsinoites,38.0,0.0,26. Sept. 38,Application to Sublease Date Crop,0,0
+12296,p.mich.12.632,p.mich,gehört vielleicht zum familien - archiv,Arsinoites,26.0,0.0,10. Aug. 26,Sublease of Land,0,0
+12297,p.mich.12.633,p.mich,col:p.mich,Arsinoites,30.0,0.0,ca. 30,Lease of Land,0,0
+12298,p.mich.12.634,p.mich,col:p.mich,Arsinoites,25.0,1.0,25 - 26,Lease of Land,0,0
+12339,p.mich.18.791,p.mich,archiv des marcus lucretius diogenes,Arsinoites,212.0,1.0,212 - 213,Application for a Lease,0,0
+12342,p.michael.24,p.michael,col:p.michael,Arsinoites,297.0,0.0,2. Dez. 297,"Lease of land, dated by reign of L. Domitius Domitianus",0,0
+12350,p.mil.vogl.2.104,p.mil.vogl,gehört zum laches - archiv,Arsinoites,127.0,0.0,8. Juni 127,Affitto di terreno,0,0
+12351,p.mil.vogl.2.105,p.mil.vogl,col:p.mil.vogl,Arsinoites,132.0,1.0,vor 132 - 133,Affitto di pascoli da parte dei πρεσβύτεροι del villaggio,0,0
+12353,p.mil.vogl.2.107,p.mil.vogl,col:p.mil.vogl,Arsinoites,153.0,1.0,153 - 154,Affitto di terreno,0,0
+12358,p.mil.vogl.2.54,p.mil.vogl,gehört zum laches - archiv,Arsinoites,144.0,0.0,13. Apr. 144,Quietanza di canoni di affitto,0,0
+12362,p.mil.vogl.2.67,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,0.0,165,Affitto di terreno,0,0
+12369,p.mil.vogl.2.88dupl,p.mil.vogl,col:p.mil.vogl,Arsinoites,150.0,1.0,150 - 151,Risoluzione consensuale di un contratto d’affitto,0,0
+12373,p.mil.vogl.3.130,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,0.0,16. Nov. 165,Affitto di Nicario e X,0,0
+12374,p.mil.vogl.3.131,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,0.0,7. Okt. 165,Affitto di Nicario e X,0,0
+12375,p.mil.vogl.3.132,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,0.0,18. Aug. 165,Affitto di Tolemeo e altri,0,0
+12376,p.mil.vogl.3.133,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,0.0,18. Aug. 165,Affitto di Tolemeo e altri,0,0
+12377,p.mil.vogl.3.134,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,1.0,165 - 166,Affitto di Onnofri ed Eudaimon,0,0
+12378,p.mil.vogl.3.135,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,1.0,165 - 166,Affitto di Onnofri ed Eudaimon,0,0
+12379,p.mil.vogl.3.136,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,1.0,165 - 166 (?),Affitto di Patron e X,0,0
+12380,p.mil.vogl.3.137,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,1.0,165 - 166,Affitto di X e Y,0,0
+12381,p.mil.vogl.3.138dupl,p.mil.vogl,gehört zum laches - archiv,Arsinoites,169.0,0.0,7. Nov. 169,Affitto di Satiro e Polione,0,0
+12382,p.mil.vogl.3.139rpdupl,p.mil.vogl,gehört zum laches - archiv,Arsinoites,169.0,0.0,7. Nov. 169,Affitto di Satiro e Polione,0,0
+12383,p.mil.vogl.3.140,p.mil.vogl,gehört zum laches - archiv,Arsinoites,176.0,0.0,1. Mai 176,Affitto di Orsenufi,0,0
+12386,p.mil.vogl.3.144,p.mil.vogl,gehört zum laches - archiv,Arsinoites,166.0,0.0,28. Okt. - 26. Nov. 166,Affitto di terreno,0,0
+12390,p.mil.vogl.3.181rpdupl,p.mil.vogl,gehört zum harmiysis - archiv,Arsinoites,148.0,0.0,3. Mai 148,Copia del documento precedente,0,0
+12401,p.mil.vogl.3.195dupl,p.mil.vogl,col:p.mil.vogl,Arsinoites,170.0,0.0,25. Aug. 170,Affitto di terreno,0,0
+12402,p.mil.vogl.3.196,p.mil.vogl,col:p.mil.vogl,Arsinoites,140.0,0.0,1. Okt. 140,Disdetta di affitto,0,0
+12411,p.mil.vogl.4.220,p.mil.vogl,gehört zum pakebkis - archiv,Arsinoites,132.0,1.0,132 - 133,Affitto di terreno,0,0
+12419,p.mil.vogl.4.238,p.mil.vogl,col:p.mil.vogl,Arsinoites,143.0,1.0,143 - 144,Affitto di terreno,0,0
+12420,p.mil.vogl.4.239,p.mil.vogl,col:p.mil.vogl,Arsinoites,156.0,0.0,28. Sept. - 27. Okt. 156,Affitto di terreno,0,0
+12432,p.mil.vogl.6.267,p.mil.vogl,gehört zum laches - archiv,Arsinoites,125.0,1.0,125 - 126,Affitto di terreno,0,0
+12433,p.mil.vogl.6.268,p.mil.vogl,gehört zum laches - archiv,Arsinoites,114.0,0.0,20. Jan. 114,Affitto di terreno con anticipo dei canoni,0,0
+12434,p.mil.vogl.6.269,p.mil.vogl,gehört zum laches - archiv,Arsinoites,124.0,0.0,124,Subaffitto di terreno incluso nell’ οἶκος τῶν Ἀλεξανδρέων,0,0
+12435,p.mil.vogl.6.270,p.mil.vogl,gehört zum laches - archiv,Arsinoites,129.0,0.0,24. Mai 129,Affitto di terreno,0,0
+12436,p.mil.vogl.6.271,p.mil.vogl,gehört zum laches - archiv,Arsinoites,141.0,0.0,141,Affitto di terreno,0,0
+12437,p.mil.vogl.6.272,p.mil.vogl,gehört zum laches - archiv,Arsinoites,165.0,0.0,16. Nov. 165,Affitto di terreno,0,0
+12438,p.mil.vogl.6.273,p.mil.vogl,gehört zum laches - archiv,Arsinoites,168.0,0.0,168,Affitto di terreno,0,0
+12443,p.mil.vogl.6.284,p.mil.vogl,gehört zum pakebkis - archiv,Arsinoites,162.0,0.0,162,Subaffitto di terreno in duplice copia,0,0
+12444,p.mil.vogl.6.285,p.mil.vogl,gehört zum pakebkis - archiv,Arsinoites,162.0,0.0,162,Subaffitto di terreno in duplice copia,0,0
+12445,p.mil.vogl.6.286,p.mil.vogl,archiv der familie des harmiysis,Arsinoites,139.0,0.0,29. Apr. 139,Affitto di terreno,0,0
+12446,p.mil.vogl.6.288,p.mil.vogl,col:p.mil.vogl,Arsinoites,155.0,0.0,25. Aug. 155,Affitto di terreno,0,0
+12559,p.oslo.2.32,p.oslo,col:p.oslo,Arsinoites,1.0,0.0,23. Aug. 1,Sub - lease of Public Land,0,0
+12560,12560a,p.oslo,col:p.oslo,Arsinoites,29.0,0.0,6. Okt. 29,Lease of Land,0,0
+12561,12561,p.oslo,col:p.oslo,Arsinoites,34.0,0.0,12. Okt. 34,Lease of Land,0,0
+12562,p.oslo.2.34,p.oslo,col:p.oslo,Arsinoites,188.0,1.0,188 - 189,Lease of Land,0,0
+12563,p.oslo.2.36,p.oslo,col:p.oslo,Arsinoites,145.0,0.0,19. Juli 145,Contract for building a Mud - Wall around a Palm - Grove,0,0
+12585,p.oxf.13,p.oxf,col:p.oxf,Arsinoites,154.0,1.0,154 - 155,Lease of a palm - grove with subjacent culture and a sterile vineyard,0,0
+12716,p.phil.12dupl,p.phil,col:p.phil,Arsinoites,150.0,1.0,150 - 151 (?),Proposition de bail pour la location d’une palmeraie-olivette,0,0
+12718,p.phil.13,p.phil,col:p.phil,Arsinoites,155.0,0.0,12. Juli 155,Proposition de bail pour la location de la récolte d’une palmeraie,0,0
+12719,p.phil.14,p.phil,col:p.phil,Arsinoites,155.0,0.0,29. Okt. - 27. Nov. 155,Proposition de bail pour la location d’une terre de 15 aroures,0,0
+12720,p.phil.15,p.phil,col:p.phil,Arsinoites,153.0,1.0,153 - 154,Proposition de sous-location de 37 aroures de terre royale et domaniale,0,0
+12758,p.prag.1.117,p.prag,gehört zum heroninos - archiv,Arsinoites,289.0,1.0,289 - 290,Ricevuta di canone d’affitto,0,0
+12832,p.princ.2.37,p.princ,col:p.princ,Arsinoites,255.0,0.0,29. Aug. 255,Receipts for Payment of Rent on Leased Land,0,0
+12891,p.ross.georg.2.28,p.ross.georg,col:p.ross.georg,Arsinoites,163.0,1.0,"nach
+                163 -
+             ",Übersicht über verpachtetes Staatsgelände,0,0
+12951,p.ryl.2.166,p.ryl,col:p.ryl,Arsinoites,26.0,0.0,1. Dez. 26,Offer to Lease Land,0,0
+12953,p.ryl.2.171,p.ryl,col:p.ryl,Arsinoites,55.0,1.0,55 - 56,Application for Lease of Land,0,0
+12954,p.ryl.2.172,p.ryl,col:p.ryl,Arsinoites,208.0,0.0,14. Sept. 208,Offer to Lease a Palm - garden,0,0
+128474,128474,sb,col:sb,Arsinoites,566.0,0.0,19. Nov. 566,Bodenpacht,0,0
+128573,128573,p.monts.roca,col:p.monts.roca,Arsinoites,-148.0,0.0,9. Dez. 148 v.Chr.,Ptolemaic Contract of Lease,0,0
+13020,p.ryl.4.601,p.ryl,col:p.ryl,Arsinoites,-26.0,0.0,1. Aug. 26 v.Chr.,Lease of Cleruchic Land,1,0
+13084,p.sakaon.67,p.sakaon,col:p.sakaon,Arsinoites,321.0,0.0,29. Aug. - 31. Dez. 321,Lease of Land,0,0
+13085,p.sakaon.68,p.sakaon,col:p.sakaon,Arsinoites,325.0,0.0,2. Okt. 325,Lease of Land,0,0
+13086,p.sakaon.69,p.sakaon,col:p.sakaon,Arsinoites,331.0,0.0,14. Jan. 331,Lease of Land,0,0
+13088,p.sakaon.70,p.sakaon,col:p.sakaon,Arsinoites,338.0,0.0,28. Okt. - 26. Nov. 338,Lease of Land,0,0
+13089,p.sakaon.71,p.sakaon,col:p.sakaon,Arsinoites,306.0,0.0,6. März 306,Lease of Sheep and Goats,0,0
+13123,p.soter.1,p.soter,col:p.soter,Arsinoites,69.0,0.0,5. Aug. 69,Staatsnotarielle Teilpachtverträge von Weingärten,0,0
+13124,p.soter.10,p.soter,col:p.soter,Arsinoites,75.0,0.0,6. Juli 75,Quittung über Pachtzins (Cheirographon),0,0
+13125,p.soter.11,p.soter,col:p.soter,Arsinoites,77.0,0.0,17. Aug. 77,Quittung über Pachtzins (Cheirographon),0,0
+13126,p.soter.12,p.soter,col:p.soter,Arsinoites,83.0,0.0,26. März 83,Quittung über Pachtzins (Cheirographon),0,0
+13127,p.soter.13,p.soter,col:p.soter,Arsinoites,83.0,0.0,1. Hälfte 83,Quittung über Pachtzins (Cheirographon),0,0
+13129,p.soter.15,p.soter,col:p.soter,Arsinoites,85.0,1.0,85 - 86,Quittung über Pachtzins (Cheirographon),0,0
+13130,p.soter.16,p.soter,col:p.soter,Arsinoites,87.0,0.0,11. Apr. 87,Quittung über Pachtzins (Cheirographon),0,0
+13132,p.soter.18,p.soter,col:p.soter,Arsinoites,127.0,1.0,127 - 128,Quittung über Pachtzins (Cheirographon),0,0
+13133,p.soter.19,p.soter,col:p.soter,Arsinoites,128.0,1.0,128 - 129,Quittung über Pachtzins (Cheirographon),0,0
+13134,p.soter.2,p.soter,col:p.soter,Arsinoites,71.0,0.0,18. Aug. 71,Staatsnotarielle Teilpachtverträge von Weingärten,0,0
+13135,p.soter.20,p.soter,col:p.soter,Arsinoites,130.0,0.0,10. Okt. 130,Quittung über Pachtzins (Cheirographon),0,0
+13136,p.soter.21,p.soter,col:p.soter,Arsinoites,133.0,0.0,22. März 133,Quittung über Pachtzins (Cheirographon),0,0
+13144,p.soter.3,p.soter,col:p.soter,Arsinoites,89.0,1.0,89 - 90,Vertrag über Teilpacht von Wein- und Vollpacht von Ackerland (Hypomnema),0,1
+13145,p.soter.4,p.soter,col:p.soter,Arsinoites,87.0,0.0,30. Aug. - 28. Okt. 87,Teilpachtvertrag für einen Dattelpalmengarten (Hypomnema),0,0
+13146,p.soter.5,p.soter,col:p.soter,Arsinoites,94.0,1.0,94 - 95,Staatsnotarieller prodomatischer Afterpachtvertrag auf Staatsland (Erntekauf),0,0
+13147,p.soter.6,p.soter,col:p.soter,Arsinoites,88.0,0.0,4. Nov. 88,Staatsnotarielle Quittung über Pachtzins,0,0
+13148,p.soter.7,p.soter,col:p.soter,Arsinoites,91.0,0.0,3. Mai 91,Staatsnotarielle Quittung über vorausbezahlten Pachtzins,0,0
+13150,p.soter.8,p.soter,col:p.soter,Arsinoites,92.0,1.0,92 - 93 (?),Quittung über Pachtzins (Cheirographon),0,0
+13151,p.soter.9,p.soter,col:p.soter,Arsinoites,66.0,1.0,66 - 67 (?),Quittung über Pachtzins (Cheirographon),0,0
+13203,p.stras.4.218,p.stras,col:p.stras,Arsinoites,150.0,0.0,8. Sept. 150,Location de terre publique,0,0
+13228,p.stras.4.267,p.stras,col:p.stras,Arsinoites,127.0,2.0,126 - 128,Offre de bail (palmeraie),0,0
+13235,p.stras.4.298,p.stras,col:p.stras,Arsinoites,65.0,0.0,9. Okt. 65,Location d’une vigne,0,0
+13280,p.stras.5.336a,p.stras,col:p.stras,Arsinoites,212.0,1.0,212 - 213,Location d’une palmeraie,0,0
+13281,p.stras.5.336b,p.stras,col:p.stras,Arsinoites,212.0,1.0,212 - 213,Location d’une palmeraie,0,0
+13286,p.stras.5.362,p.stras,col:p.stras,Arsinoites,149.0,1.0,149 - 150,Offre de participation à un bail,0,0
+13371,p.stras.5.465,p.stras,col:p.stras,Arsinoites,230.0,0.0,8. Okt. 230 (Monat und Tag unsicher),Location de terre,0,0
+13404,p.stras.6.571,p.stras,col:p.stras,Arsinoites,175.0,0.0,29. Sept. 175,Location d’une palmeraie,0,0
+13407,p.stras.6.584,p.stras,col:p.stras,Arsinoites,141.0,0.0,141,Offre de location de terres,0,0
+13469,p.tebt.2.309,p.tebt,col:p.tebt,Arsinoites,116.0,1.0,116 - 117,Resignation of a Lease of Temple Land,0,0
+13470,p.tebt.2.310,p.tebt,col:p.tebt,Arsinoites,186.0,0.0,13. Aug. 186,Surrender of a Lease,0,0
+13471,p.tebt.2.311,p.tebt,col:p.tebt,Arsinoites,134.0,0.0,27. Aug. 134,Lease of Temple Land,0,0
+13484,p.tebt.2.325,p.tebt,col:p.tebt,Arsinoites,145.0,1.0,"nach (?)
+                         145 - ",Application concerning a Lease,0,0
+13529,p.tebt.2.373,p.tebt,col:p.tebt,Arsinoites,110.0,1.0,110 - 111,Sub - Lease of Crown Land,0,0
+13530,p.tebt.2.374,p.tebt,col:p.tebt,Arsinoites,131.0,0.0,31. Jan. 131,Lease of Crown Land,1,0
+13531,p.tebt.2.375,p.tebt,col:p.tebt,Arsinoites,140.0,0.0,8. Sept. 140,Lease of Catoecic Land,0,0
+13532,p.tebt.2.376,p.tebt,col:p.tebt,Arsinoites,162.0,0.0,16. Dez. 162,Sub - Lease of Crown Land,0,0
+13533,p.tebt.2.377,p.tebt,col:p.tebt,Arsinoites,210.0,0.0,2. Sept. 210,Lease of Catoecic Land,0,0
+13534,p.tebt.2.378,p.tebt,col:p.tebt,Arsinoites,265.0,0.0,18. Okt. 265,Lease of Land,0,0
+13600,13600,basp,col:basp,Arsinoites,111.0,0.0,5. Okt. 111,Afterpacht von Königsland,0,0
+13699,p.warr.11,p.warr,col:p.warr,Arsinoites,98.0,0.0,16. Sept. 98,Lease of land,0,0
+13717,p.wisc.2.52,p.wisc,col:p.wisc,Arsinoites,32.0,0.0,4. Okt. 32,Lease of Land,0,0
+13731,p.wuerzb.1.11,p.wuerzb,col:p.wuerzb,Arsinoites,99.0,0.0,99,Ein Afterpacht - Angebot auf Winterweide,0,0
+13739,p.yale.1.67,p.yale,col:p.yale,Arsinoites,31.0,0.0,1. Febr. 31,Lease of Land,0,0
+13744,psi.congr.xx.7,psi.congr.xx,col:psi.congr.xx,Arsinoites,104.0,0.0,19. Nov. 104,Richiesta d’affitto di un lotto di ἐναφειμένη γῆ,0,0
+13746,psi.1.31,psi,col:psi,Arsinoites,163.0,1.0,163 - 164,Affitto di terreno,0,0
+13747,psi.1.33dupl,psi,col:psi,Arsinoites,150.0,1.0,150 - 151 (?),Affitto di un uliveto,0,0
+13750,psi.1.57,psi,col:psi,Arsinoites,51.0,0.0,28. Jan. 51,Notificazione allo stratego,0,0
+13760,psi.9.1043,psi,col:psi,Arsinoites,103.0,0.0,29. Mai 103,Subaffitto o dilazione di subaffitto di αἰγιαλός,0,0
+13796,psi.8.877,psi,col:psi,Arsinoites,152.0,0.0,25. Juni - 24. Juli 152,Ricevuta di affitto di terreno,0,0
+13797,psi.8.879,psi,col:psi,Arsinoites,99.0,0.0,17. Juni 99,Subaffitto di terreno (pubblico?) e quietanza di canone d’affitto,0,0
+13815,psi.8.923,psi,col:psi,Arsinoites,147.0,0.0,15. Juli 147,Quietanza di affitto di terreno,0,0
+13836,psi.10.1124,psi,col:psi,Arsinoites,150.0,0.0,13. Aug. 150,Affitto di terreno,0,0
+13837,psi.10.1129,psi,col:psi,Arsinoites,-24.0,1.0,24 - 23 v.Chr.,Affitto di terreno catecico,0,0
+13842,psi.10.1134,psi,col:psi,Arsinoites,91.0,0.0,23. Okt. 91,Subaffitto di terreno pubblico,0,0
+13843,psi.10.1135,psi,col:psi,Arsinoites,97.0,0.0,27. Nov. - 26. Dez. 97,Subaffitto di terreno pubblico,0,0
+13855,psi.10.1143,psi,col:psi,Arsinoites,164.0,0.0,4. Nov. 164,Affitto di γῆ βασιλικὴ ἱερευτική,0,0
+13856,psi.10.1144,psi,col:psi,Arsinoites,99.0,0.0,10. Juni 99 (Jahr unsicher),Cessione di affitto di βασιλικὴ γῆ,0,0
+130570,130570,zpe,col:zpe,Arsinoites,141.0,0.0,141,A Lease of a Palm Grove in Duplicate,0,0
+131738,131738,p.vet.aelii,col:p.vet.aelii,Herakleopolites,223.0,1.0,nach 223 - 224 (?),Pachtvertrag,0,0
+131744,131744,p.vet.aelii,col:p.vet.aelii,Herakleopolites,223.0,0.0,ca. Mai - Juni 223,Pachthypomnema,0,0
+132374,132374,zpe,col:zpe,Arsinoites,14.0,0.0,14,An early Roman application for lease of a date crop,0,0
+135961,135961,psi.com,col:psi.com,Oxyrhynchites,404.0,1.0,404 - 405,Contratto di affitto di terreno,0,0
+139888,139888,tyche,col:tyche,Arsinoites,510.0,0.0,2. Dez. 510,Lease of land,0,0
+14024,sb.4.7468,sb,col:sb,Arsinoites,221.0,0.0,24. Febr. 221,Eingabe an den Strategen wegen Rücktritts von der Bestellung eines gepachteten A,0,0
+14026,sb.4.7474,sb,col:sb,Arsinoites,252.0,0.0,252,Pachtangebot,0,0
+14033,sb.5.7665,sb,col:sb,Arsinoites,225.0,0.0,12. Nov. 225,Pachtangebot auf Ackerland,0,0
+14051,sb.5.8086,p.chept,col:p.chept,Arsinoites,268.0,0.0,27. Nov. - 26. Dez. 268,Pachtangebot auf Vieh,0,0
+14110,sb.6.9110,sb,col:sb,Arsinoites,26.0,0.0,15. Sept. 26,Verpachtung von Getreideland,0,0
+14130,sb.6.9243,sb,col:sb,Arsinoites,218.0,0.0,19. Okt. 218,Pachtzinsquittung,0,0
+14134,sb.6.9269,sb,col:sb,Arsinoites,304.0,0.0,18. Sept. 304,Pachtvertrag,0,0
+14231,sb.6.9433,sb,col:sb,Arsinoites,163.0,0.0,6. Aug. 163,Bescheinigung über den Empfang von Natural - Pachtzinsen für Domänenland,0,0
+14237,sb.6.9461,sb,col:sb,Arsinoites,632.0,0.0,14. Okt. 632,Landpachtvertrag mit einem kirchlichen Gutsverwalter,0,0
+14266,sb.6.9562,sb,col:sb,Arsinoites,214.0,0.0,9. Okt. 214,Landpachthypomnema,0,0
+14287,sb.8.9783,sb,col:sb,Arsinoites,209.0,0.0,14. Juni 209,Pachtzinsquittung,0,0
+14296,14296,p.chept,col:p.chept,Arsinoites,271.0,0.0,23. Mai 271,Bescheinigung über die Transferierung einer Herde in einen anderen Gau,0,0
+14298,sb.8.9922,sb,col:sb,Arsinoites,159.0,0.0,27. Aug. 159,Afterpacht über Ackerland unter Vorausleistung des Pachtzinses,0,0
+14314,sb.10.10531,sb,col:sb,Arsinoites,36.0,0.0,1. Apr. 36,Landpachtvertrag,0,0
+14363,sb.12.10920,sb,col:sb,Arsinoites,151.0,0.0,16. Dez. 151,Quittung für eine Abschlagszahlung auf den Pachtzins,0,0
+14384,sb.12.10982,sb,archiv des cornelius (tm arch 642),Arsinoites,288.0,0.0,10. Okt. 288,Landpachtvertrag,0,0
+14430,p.mil.congr.xiv.pg64,p.mil.congr.xiv,gehört zum harthotes - archiv,Arsinoites,44.0,0.0,16. Sept. 44,Bodenpachtvertrag,0,0
+14447,sb.14.11431,sb,col:sb,Arsinoites,95.0,1.0,95 - 96 (?),Bodenpacht,0,0
+14448,sb.14.11436,sb,col:sb,Arsinoites,198.0,1.0,198 - 199,Pachtzinsquittung,0,0
+14463,sb.14.11487,sb,col:sb,Arsinoites,91.0,1.0,91 - 92,Landpachtvertrag,0,0
+14495,sb.14.11595,sb,col:sb,Arsinoites,158.0,1.0,158 - 159 (?),Pachthypomnema,0,0
+14498,sb.14.11603,sb,col:sb,Arsinoites,158.0,2.0,157 - 159,Pachthypomnema,0,0
+14514,sb.14.11718,sb,col:sb,Arsinoites,141.0,0.0,9. Apr. 141,Bodenpachthypomnema,0,0
+14516,sb.14.11720,sb,col:sb,Arsinoites,170.0,0.0,170,Bodenpachthypomnema,0,0
+14517,sb.14.11843,sb,col:sb,Arsinoites,95.0,0.0,29. Sept. - 28. Okt. 95,Pachtvertrag mit Pachtzinsvorauszahlung,0,0
+14529,sb.14.11911,sb,col:sb,Arsinoites,224.0,0.0,10. Okt. 224,Bodenpachthypomnema,0,0
+14532,psi.corr.1150,psi.corr,col:psi.corr,Arsinoites,-27.0,0.0,19. Nov. 27 v.Chr.,Pachtvertrag,0,0
+14557,sb.14.12192,sb,col:sb,Arsinoites,92.0,0.0,92 (?),Bodenpachtvertrag,0,0
+14584,sb.16.12323,sb,col:sb,Arsinoites,218.0,0.0,6. Nov. 218,Pachtzinsquittung,0,0
+14610,sb.16.12539,sb,col:sb,Arsinoites,26.0,0.0,22. Sept. 26,Bodenpachtvertrag,0,0
+14640,sb.16.12672,sb,col:sb,Arsinoites,145.0,1.0,145 - 146,Pachtzinsquittung,0,0
+14691,sb.16.13006dupl,sb,col:sb,Arsinoites,144.0,0.0,144,Bodenpacht,0,0
+14692,sb.16.13007dupl,sb,col:sb,Arsinoites,144.0,0.0,144,Bodenpacht,0,0
+14693,sb.16.13008dupl,sb,col:sb,Arsinoites,144.0,0.0,4. - 23. Juni 144,Teilpacht,0,0
+14695,sb.16.13010,sb,col:sb,Arsinoites,144.0,0.0,144,Bodenpacht,0,0
+14697,sb.16.13012,sb,col:sb,Arsinoites,42.0,0.0,42,Pacht einer Olivenernte,0,0
+14698,sb.16.13017,sb,col:sb,Arsinoites,-24.0,0.0,5. Juli 24 v.Chr.,Bodenpacht,1,0
+14714,sb.18.13089,sb,col:sb,Arsinoites,37.0,0.0,37,Amtliche Pachtzinsquittung,0,0
+14716,p.mil.congr.xviii.pg44,p.mil.congr.xviii,col:p.mil.congr.xviii,Arsinoites,-20.0,1.0,20 - 19 v.Chr.,Bodenpachtfragment,0,0
+14761,sb.18.13850,sb,col:sb,Arsinoites,141.0,0.0,141 (?),Ölgarten - Pacht (Hypomnema),0,0
+14811,sb.20.14116,sb,col:sb,Arsinoites,212.0,1.0,212 - 213 (?),Bodenpacht,0,0
+14864,sb.20.14315,sb,col:sb,Arsinoites,32.0,1.0,32 - 33,Entwurf eines Bodenpachtvertrages,0,0
+14912,sb.20.14971,sb,col:sb,Arsinoites,-2.0,0.0,24. Juli 2 v.Chr.,Pachtzinsquittung,0,0
+140307,140307,zpe,col:zpe,Oxyrhynchites,230.0,1.0,230 - 231,Lease of agricultural land,0,0
+143375,143375,p.scholl,col:p.scholl,Hermopolites,515.0,0.0,18. Sept. 515,Der Notar Pinution in einem Pachtvertrag aus Hermupolis,0,0
+15027,stud.pal.20.70,stud.pal,col:stud.pal,Arsinoites,261.0,0.0,1. März 261,keiner,0,0
+15149,sb.24.16294,sb,col:sb,Arsinoites,54.0,0.0,27. Nov. - 23. Dez. 54 (Monat und Tag un,Eingabe um die Pacht von Staatsland,0,0
+15162,p.mich.5.311,p.mich,col:p.mich,Arsinoites,34.0,0.0,27. Aug. 34,Lease of Public Estates,0,0
+15230,p.harr.2.238,p.harr,col:p.harr,Oxyrhynchites,539.0,0.0,4. Apr. 539,Contratto d’affitto di un symposium,0,0
+15300,p.prag.1.36,p.prag,col:p.prag,Hermopolites,88.0,0.0,4. Jan. 88,Affitto di terreno,0,0
+15401,p.oxy.50.3582,p.oxy,col:p.oxy,Oxyrhynchites,442.0,0.0,442,Fragment of a Lease,0,0
+15404,p.oxy.50.3591,p.oxy,col:p.oxy,Oxyrhynchites,219.0,0.0,18. Sept. 219,Lease of Land,1,0
+15446,p.rain.cent.113,p.rain.cent,col:p.rain.cent,Herakleopolites,525.0,1.0,525 - 526,Neue Wiener Papyri zur byzantinischen Chronologie,0,0
+15462,p.vind.tand.28,p.vind.tand,col:p.vind.tand,Hermopolites,576.0,1.0,576 - 577,Pachturkunde,0,0
+15527,sb.14.12050,sb,col:sb,Hermopolites,498.0,0.0,498,Landpachtvertrag,1,0
+15528,sb.14.12051,sb,col:sb,Hermopolites,541.0,0.0,541,Landpachtvertrag,0,0
+15529,sb.14.12052,sb,col:sb,Hermopolites,545.0,0.0,2. Nov. 545 (Jahr unsicher),Landpachtvertrag,1,0
+15557,p.charite.1,p.charite,col:p.charite,Hermopolites,314.0,0.0,ca. 314 (?),Fragment einer Pachtofferte,0,0
+15559,p.charite.3,p.charite,col:p.charite,Hermopolites,317.0,0.0,Ende 317 (?),Pachtofferte,0,0
+15563,p.charite.7,p.charite,col:p.charite,Hermopolites,347.0,0.0,22. Okt. 347,Pachtofferte,0,0
+15564,p.charite.8,p.charite,col:p.charite,Hermopolites,348.0,0.0,27. Mai 348,Quittung für bezahlte Pacht,0,0
+15645,p.oxy.49.3488,p.oxy,col:p.oxy,Oxyrhynchites,70.0,1.0,70 - 71,Lease of Land,0,0
+15646,p.oxy.49.3489,p.oxy,col:p.oxy,Oxyrhynchites,72.0,1.0,72 - 73,Lease of Land,1,0
+15683,p.vat.aphrod.1,p.vat.aphrod,col:p.vat.aphrod,Antaiopolites,598.0,0.0,23. Apr. 598 (Jahr unsicher),Affitto di terreno,1,0
+15693,p.turner.25,p.turner,col:p.turner,Oxyrhynchites,161.0,0.0,28. Dez. 161,Lease of Fishing Rights,0,0
+15821,p.oxy.hels.41,p.oxy.hels,col:p.oxy.hels,Oxyrhynchites,223.0,1.0,223 - 224,Lease of Land,1,0
+15843,cpr.7.43,cpr,col:cpr,Hermopolites,513.0,0.0,19. Sept. 513,Landpachtvertrag,0,0
+15919,p.oxy.45.3256,p.oxy,gehört zum leonides - archiv,Oxyrhynchites,317.0,1.0,317 - 318,Application for Lease,0,0
+15920,p.oxy.45.3257,p.oxy,gehört zum leonides - archiv,Oxyrhynchites,318.0,0.0,10. Nov. 318,Application for Lease,0,0
+15922,p.oxy.45.3259,p.oxy,gehört zum leonides - archiv,Oxyrhynchites,319.0,0.0,319,Lease of Land,0,0
+15923,p.oxy.45.3260,p.oxy,gehört zum leonides - archiv,Oxyrhynchites,323.0,0.0,323,Sub - lease of Land,0,0
+16030,cpr.5.8,cpr,col:cpr,Hermopolites,320.0,0.0,320,Lease of Canal Bed,0,0
+16036,cpr.5.16,cpr,col:cpr,Hermopolites,486.0,0.0,16. Sept. 486,Lease of Land,0,0
+16062,sb.12.10780,sb,col:sb,Oxyrhynchites,172.0,1.0,172 - 173,Landpachtvertrag,0,0
+16088,sb.12.10942,sb,col:sb,Oxyrhynchites,-4.0,0.0,30. Okt. 4 v.Chr.,Pachtvertrag über (mindestens) vier Landparzellen zu unterschiedlichen Bedingung,0,0
+16095,bgu.12.2138,bgu,gehört zum taurinos - archiv,Hermopolites,430.0,0.0,16. Nov. 430,Pachtangebot,0,0
+16101,bgu.12.2146,bgu,gehört zum taurinos - archiv,Hermopolites,457.0,0.0,3. Nov. 457 (Tag unsicher),Pachtvertrag,0,0
+16103,bgu.12.2147,bgu,gehört zum taurinos - archiv,Hermopolites,464.0,0.0,7. Okt. 464,Pachtvertrag,0,0
+16104,bgu.12.2148,bgu,col:bgu,Hermopolites,375.0,0.0,30. Aug. - 31. Dez. 375,Pachtangebot,0,0
+16105,bgu.12.2149,bgu,gehört wahrscheinlich zum taurinos - archiv,Hermopolites,470.0,0.0,19. Sept. 470,Pachtvertrag,0,0
+16106,bgu.12.2150,bgu,gehört zum taurinos - archiv,Hermopolites,472.0,0.0,8. Nov. 472,Pacht eines verpfändeten Grundstücks,0,0
+16107,bgu.12.2151,bgu,gehört zum taurinos - archiv,Hermopolites,476.0,0.0,19. Okt. 476,Pachtvertrag,0,0
+16108,bgu.12.2152,bgu,gehört zum taurinos - archiv,Hermopolites,512.0,0.0,512 (?),Pachtvertrag,0,0
+16109,bgu.12.2153,bgu,gehört zum taurinos - archiv,Hermopolites,493.0,0.0,493 (?),Pachtvertrag,0,0
+16110,bgu.12.2155,bgu,gehört zum taurinos - archiv,Hermopolites,481.0,0.0,18. Okt. 481 (Jahr unsicher),Pachtvertrag,0,0
+16111,bgu.12.2156,bgu,gehört zum taurinos - archiv,Hermopolites,483.0,0.0,27. Aug. 483,Pachtvertrag,0,0
+16112,bgu.12.2157,bgu,gehört wahrscheinlich zum taurinos - archiv,Hermopolites,485.0,0.0,21. Sept. 485,Pachtvertrag,0,0
+16113,bgu.12.2158,bgu,gehört wahrscheinlich zum taurinos - archiv,Hermopolites,485.0,0.0,485 (?),Pachtvertrag,0,0
+16114,bgu.12.2159,bgu,col:bgu,Hermopolites,485.0,0.0,4. Dez. 485,Pachtvertrag,0,0
+16115,bgu.12.2160,bgu,gehört zum taurinos - archiv,Hermopolites,488.0,0.0,21. Sept. 488,Pachtvertrag,0,0
+16118,bgu.12.2164,bgu,gehört zum taurinos - archiv,Hermopolites,494.0,0.0,13. Dez. 494,Pachtvertrag,0,0
+16124,bgu.12.2172,bgu,gehört zum taurinos - archiv,Hermopolites,498.0,0.0,498 (?),Pachtvertrag,0,0
+16126,bgu.12.2174,bgu,gehört zum taurinos - archiv,Hermopolites,501.0,0.0,23. Sept. 501,Pachtvertrag,0,0
+16128,bgu.12.2181,bgu,col:bgu,Hermopolites,509.0,0.0,4. Mai 509 (Tag unsicher),Pacht eines verpfändeten Grundstücks,0,0
+16130,bgu.12.2185,bgu,col:bgu,Hermopolites,512.0,0.0,27. Juni 512 (Jahr unsicher),Schuldanerkenntnis über Pachtzins,0,0
+16131,bgu.12.2186,bgu,col:bgu,Hermopolites,514.0,0.0,514 (?),Pachtvertrag,0,0
+16147,p.panop.1,p.panop,col:p.panop,Panopolites,298.0,1.0,298 - 299,Landpacht,0,0
+16148,p.panop.2,p.panop,col:p.panop,Panopolites,308.0,0.0,22. Okt. 308,Landpacht,0,0
+16149,p.panop.3,p.panop,col:p.panop,Panopolites,310.0,0.0,28. Okt. - 26. Nov. 310,Pacht eines Oliven- und Dattelhaines,0,0
+16150,p.panop.4,p.panop,col:p.panop,Panopolites,314.0,0.0,19. Okt. 314,Landpacht,0,0
+16151,p.panop.5,p.panop,col:p.panop,Panopolites,334.0,0.0,12. Nov. 334 (Tag unsicher),Landpacht,0,0
+16152,p.panop.6,p.panop,col:p.panop,Panopolites,336.0,0.0,336,Landpacht,0,0
+16153,p.panop.7,p.panop,col:p.panop,Panopolites,338.0,1.0,ca. 338 - 339,Pacht eines Dattelpalmengartens,0,0
+16154,p.panop.8,p.panop,col:p.panop,Panopolites,338.0,0.0,7. Sept. 338,Pacht eines Oliven- und Dattelhaines,0,0
+16155,p.panop.9,p.panop,col:p.panop,Panopolites,339.0,0.0,20. März 339,Pacht eines Dattelpalmenhaines,0,0
+16156,p.panop.10,p.panop,col:p.panop,Panopolites,341.0,0.0,21. Sept. 341,Pacht eines Olivenhaines,0,0
+16228,sb.16.12378,sb,col:sb,Hermopolites,504.0,0.0,12. Okt. 504,Bodenpachtvertrag,0,0
+16307,16307,p.vet.aelii,col:p.vet.aelii,Herakleopolites,225.0,0.0,7. - 16. Okt. 225,Pachtvertrag,0,0
+16310,sb.16.12865,sb,col:sb,Hermopolites,576.0,0.0,25. Sept. 576,Anfang einer μίσθωσις,0,0
+16311,sb.16.12866,sb,col:sb,Hermopolites,583.0,0.0,26. Apr. 583,Anfang eines Bodenpachtvertrages,0,0
+16312,sb.16.12867,sb,col:sb,Hermopolites,584.0,0.0,13. Aug. 584,Anfang einer Pachturkunde,0,0
+16324,sb.16.12948,sb,col:sb,Arsinoites,448.0,0.0,10. Okt. 448,Reblandpacht,0,0
+16344,sb.16.13004,sb,col:sb,Delta_Alexandria,314.0,0.0,17. Sept. 314,Bodenpacht,0,0
+16349,sb.16.13035,sb,col:sb,Oxyrhynchites,341.0,0.0,25. Juni - 24. Juli 341,Buchführung eines Landgutes über Pachteinkünfte,0,0
+16376,sb.12.11062,sb,col:sb,Unknown,168.0,0.0,5. - 23. Juli 168,Pachtzinsquittung,0,0
+16385,p.oxy.67.4595,p.oxy,col:p.oxy,Oxyrhynchites,261.0,0.0,15. Okt. 261,Lease of Land,1,0
+16400,sb.12.11228,sb,col:sb,Oxyrhynchites,204.0,0.0,16. Nov. 204,Pachtantichrese,0,0
+16403,sb.12.11234,sb,col:sb,Oxyrhynchites,210.0,1.0,210 - 211,Pachtangebot für Fischereirechte,0,0
+16497,p.stras.7.649,p.stras,col:p.stras,Unknown,157.0,0.0,25. Juli - 28. Aug. 157,Reçu de loyers,0,0
+16503,p.stras.7.656,p.stras,col:p.stras,Hermopolites,506.0,0.0,30. Aug. 506,Location de terre,0,0
+16537,p.oxy.41.2973,p.oxy,col:p.oxy,Oxyrhynchites,103.0,0.0,25. Sept. 103,Synchoresis of Lease,0,0
+16538,p.oxy.41.2974,p.oxy,col:p.oxy,Oxyrhynchites,162.0,0.0,9. Sept. 162,Sublease of Land,0,0
+16566,p.oxy.36.2776,p.oxy,col:p.oxy,Oxyrhynchites,118.0,1.0,118 - 119,Lease of Land,0,0
+16574,p.oxy.36.2795,p.oxy,col:p.oxy,Oxyrhynchites,250.0,0.0,11. Okt. 250,Lease of Land,0,0
+16585,p.oxy.34.2712,p.oxy,col:p.oxy,Oxyrhynchites,292.0,1.0,292 - 293,Petition to a Deputy - Strategus,0,0
+16690,sb.10.10263,sb,col:sb,Oxyrhynchites,204.0,0.0,25. Okt. 204,Pachtvertrag,1,0
+16751,sb.10.10274,sb,col:sb,Oxyrhynchites,98.0,0.0,28. Sept. - 27. Okt. 98,Pachtvertrag über Getreideland,0,0
+16773,p.stras.6.507,p.stras,col:p.stras,Hermopolites,138.0,0.0,28. Okt. 138,Locations de terres,0,0
+16783,p.stras.6.539,p.stras,col:p.stras,Hermopolites,290.0,1.0,290 - 291,Bail de terres,0,0
+16790,p.stras.6.557,p.stras,col:p.stras,Hermopolites,291.0,0.0,7. Okt. 291,Bail de terres,0,0
+16801,p.stras.6.579,p.stras,col:p.stras,Hermopolites,521.0,0.0,24. Mai 521,Location de terre,0,1
+16809,p.stras.6.597,p.stras,col:p.stras,Hermopolites,541.0,0.0,ca. Sept. - Dez. 541,Location,0,0
+16810,p.stras.6.598,p.stras,col:p.stras,Hermopolites,541.0,0.0,10. Sept. 541 (Jahr unsicher),Location de terre,1,0
+16815,pap.choix.21,pap.choix,col:pap.choix,Oxyrhynchites,259.0,1.0,259 - 260,Lease of Land,1,0
+16843,p.yale.1.70,p.yale,col:p.yale,Oxyrhynchites,229.0,1.0,229 - 230 (?),Fragment of a Lease,0,0
+16881,p.oxy.33.2676,p.oxy,col:p.oxy,Oxyrhynchites,151.0,0.0,14. Okt. 151,Lease of Land,1,0
+16898,p.oxy.31.2584,p.oxy,col:p.oxy,Oxyrhynchites,211.0,0.0,25. Mai 211,Lease of Land,1,0
+16899,p.oxy.31.2585,p.oxy,gehört zum leonides - archiv,Oxyrhynchites,315.0,0.0,28. Okt. - 26. Nov. 315,Lease of Fallow Land,0,0
+16943,p.stras.3.137,p.stras,col:p.stras,Hermopolites,325.0,0.0,27. Sept. 325,Bail de terre,0,0
+17002,p.stras.4.291,p.stras,col:p.stras,Hermopolites,124.0,0.0,124,Offre de location de terres,0,0
+17016,p.sarap.2,p.sarap,col:p.sarap,Hermopolites,126.0,0.0,26. Jan. - 24. Febr. 126,Dénonciation d’un bail de terres,0,0
+17038,p.sarap.22,p.sarap,col:p.sarap,Hermopolites,114.0,1.0,114 - 115,Bail de terre publique,0,0
+17039,p.sarap.22a,p.sarap,col:p.sarap,Hermopolites,102.0,1.0,102 - 103,Bail de terre,0,0
+17040,p.sarap.23,p.sarap,col:p.sarap,Hermopolites,121.0,0.0,31. Aug. 121,Bail de terres,0,0
+17041,p.sarap.24,p.sarap,col:p.sarap,Hermopolites,123.0,0.0,18. Sept. 123,Bail de terres,0,0
+17042,p.sarap.25,p.sarap,col:p.sarap,Hermopolites,124.0,0.0,17. Sept. 124,Bail de terres,0,0
+17043,p.sarap.26,p.sarap,col:p.sarap,Arsinoites,125.0,0.0,15. Sept. 125,Bail de terres,0,0
+17044,p.sarap.27,p.sarap,col:p.sarap,Hermopolites,125.0,0.0,29. Aug. - 27. Sept. 125,Bail de terres,0,0
+17045,p.sarap.28,p.sarap,col:p.sarap,Hermopolites,125.0,0.0,29. Aug. - 27. Sept. 125 (Monat unsicher,Bail de terres,0,0
+17060,p.sarap.43,p.sarap,col:p.sarap,Arsinoites,118.0,0.0,3. Nov. 118,Offre de sous - location de terres,0,0
+17061,p.sarap.44,p.sarap,col:p.sarap,Hermopolites,123.0,0.0,28. Okt. 123,Offre de location de terres,0,0
+17062,p.sarap.45,p.sarap,col:p.sarap,Hermopolites,127.0,0.0,18. Sept. 127,Offre de sous - location de terres,0,0
+17063,p.sarap.46,p.sarap,col:p.sarap,Hermopolites,128.0,0.0,8. Sept. 128,Offre de sous - location de terres,0,0
+17064,p.sarap.47,p.sarap,col:p.sarap,Hermopolites,128.0,0.0,10. Okt. 128,Offre de location de terres,0,0
+17130,p.sarap.28bis,p.sarap,col:p.sarap,Arsinoites,122.0,0.0,18. Nov. 122,Offre de location,0,0
+17131,p.sarap.28ter,p.sarap,col:p.sarap,Arsinoites,132.0,0.0,19. Okt. 132,Offre de location,0,0
+17132,p.sarap.47bis,p.sarap,col:p.sarap,Hermopolites,131.0,0.0,14. Okt. 131,Offre de location,0,0
+17133,p.sarap.48bis,p.sarap,col:p.sarap,Hermopolites,123.0,0.0,2. Nov. 123,Bail des terres,0,0
+17134,p.sarap.48a,p.sarap,col:p.sarap,Hermopolites,123.0,0.0,22. Sept. 123,Bail de terres,0,0
+17135,p.sarap.48b,p.sarap,col:p.sarap,Arsinoites,124.0,0.0,29. Sept. - 27. Okt. 124 (Monat unsicher,Offre de location de terres,0,0
+17144,p.sarap.48ter,p.sarap,col:p.sarap,Arsinoites,123.0,0.0,Sept. - Okt. 123 (Monat unsicher),Offre de location de terres,0,0
+17170,p.vind.sijp.8,p.vind.sijp,gehört zum sarapion - archiv,Hermopolites,127.0,0.0,1. Nov. 127,Pachturkunde,0,0
+17287,p.berl.zill.7,p.berl.zill,col:p.berl.zill,Oxyrhynchites,574.0,0.0,5. Aug. 574,Pachturkunde aus Oxyrhynchos,1,0
+17291,p.vind.sal.8,p.vind.sal,col:p.vind.sal,Hermopolites,323.0,0.0,1. Jan. 323,Werkvertrag und Pacht eines Obstgartens,0,0
+17292,p.vind.sal.9,p.vind.sal,col:p.vind.sal,Hermopolites,509.0,0.0,25. Sept. 509,Arbeitsvertrag und Pacht von 3 Aruren Sähland,0,0
+17326,p.ryl.4.683,p.ryl,col:p.ryl,Oxyrhynchites,244.0,0.0,30. Okt. 244,Lease,0,0
+17381,p.cair.isid.143coli,p.cair.isid,col:p.cair.isid,Unknown,269.0,0.0,25. Juli - 23. Aug. 269 (Jahr unsicher),Lease of Land and Receipt for Rent,0,0
+17402,psi.12.1233,psi,col:psi,Panopolites,323.0,0.0,323 (?),Affitto di terreno,0,0
+17425,sb.10.10533,sb,col:sb,Unknown,171.0,0.0,20. Sept. 171,Antrag auf Abschluß eines Landpachtvertrages,1,0
+17449,sb.16.12693,sb,col:sb,Oxyrhynchites,140.0,1.0,140 - 141,Anfang eines Bodenpachtvertrages,0,0
+17461,psi.9.1029,psi,col:psi,Oxyrhynchites,52.0,1.0,52 - 53,Affitto di terreno,0,0
+17466,psi.9.1036,psi,col:psi,Oxyrhynchites,192.0,0.0,11. Okt. 192,Affitto di terreno,0,0
+17477,psi.9.1069,psi,col:psi,Oxyrhynchites,247.0,1.0,247 - 248,Affitto di terreno,0,0
+17478,psi.9.1070,psi,col:psi,Oxyrhynchites,260.0,1.0,260 - 261 (?),Affitto di terreno della città di Oxyrhynchos,0,0
+17480,psi.9.1071,psi,col:psi,Oxyrhynchites,296.0,0.0,29. Aug. - 31. Dez. 296,Affitto di terreno,0,0
+17486,psi.9.1078,psi,col:psi,Oxyrhynchites,356.0,0.0,25. Nov. 356,Affitto di terreno,0,1
+17518,p.oxy.17.2137,p.oxy,col:p.oxy,Oxyrhynchites,226.0,0.0,27. Nov. 226,Lease of Land,0,0
+17534,p.ross.georg.5.42,p.ross.georg,col:p.ross.georg,Hermopolites,602.0,0.0,602,Pachtung eines Landstücks,0,0
+17576,p.oxy.57.3911,p.oxy,col:p.oxy,Oxyrhynchites,199.0,0.0,199,Lease of Land,1,0
+17583,psi.8.880,psi,col:psi,Oxyrhynchites,254.0,1.0,254 - 255,Affitto di terreno,0,0
+17592,psi.8.931,psi,gehört zum dioskoros - archiv,Antaiopolites,524.0,0.0,6. Okt. 524,Affitto di terreno,0,0
+17595,psi.8.935,psi,gehört zum dioskoros - archiv,Antaiopolites,538.0,1.0,538 - 539 (?),Ricevuta di affitto di terreno,0,0
+17640,p.heid.5.351,p.heid,gehört wahrscheinlich zum dioskoros - archiv,Antaiopolites,534.0,1.0,534 - 535,Teilpachtvertrag,0,0
+17641,p.heid.5.352,p.heid,col:p.heid,Hermopolites,558.0,0.0,10. Jan. 558,Teilpachtvertrag,0,0
+17649,psi.7.739,psi,col:psi,Oxyrhynchites,163.0,0.0,14. Sept. 163,Affitto di terreno,0,0
+17667,psi.7.788,psi,col:psi,Hermopolites,125.0,0.0,27. Nov. - 26. Dez. 125 (Monat unsicher),Affitto di terreno,0,0
+17681,p.berl.frisk.5,p.berl.frisk,col:p.berl.frisk,Hermopolites,510.0,0.0,14. Mai 510,Pachtvertrag über Ackerland,0,0
+17687,p.ross.georg.2.19,p.ross.georg,col:p.ross.georg,Oxyrhynchites,141.0,0.0,7. Nov. 141,Pacht eines Weingartens,0,0
+17695,cpr.17A.2,cpr,archiv des aurelius adelphios,Hermopolites,313.0,0.0,Ende 313,Pachtangebot,0,0
+17697,cpr.17A.4,cpr,archiv des aurelius adelphios,Hermopolites,314.0,0.0,314,Pachtangebot,0,0
+17700,cpr.17A.6,cpr,archiv des aurelius adelphios,Hermopolites,316.0,0.0,316 (?),Bittschrift an einen Strategen / Exaktor,0,0
+17707,cpr.17A.10,cpr,archiv des aurelius adelphios,Hermopolites,320.0,0.0,Ende 320,Fragment eines Pachtangebotes,0,0
+17708,cpr.17A.11,cpr,archiv des aurelius adelphios,Hermopolites,320.0,0.0,Ende 320,Pachtangebot,0,0
+17845,sb.6.9085inv16048,sb,col:sb,Hermopolites,565.0,0.0,15. Sept. 565,Vertrag über Landpacht,0,0
+17846,sb.6.9085inv16050,sb,col:sb,Hermopolites,579.0,0.0,16. Sept. 579,Vertrag über Landpacht,0,0
+17847,sb.6.9085inv16055,sb,col:sb,Hermopolites,589.0,0.0,12. Sept. 589,Vertrag über Landpacht,0,0
+17915,p.oxy.58.3934,p.oxy,col:p.oxy,Oxyrhynchites,588.0,0.0,14. Aug. 588,Fragment of Lease,0,0
+17936,p.oxy.58.3955,p.oxy,col:p.oxy,Oxyrhynchites,611.0,0.0,23. Sept. 611,Lease of Land,1,0
+17959,p.ross.georg.3.33,p.ross.georg,gehört zum dioskoros - archiv,Antaiopolites,522.0,0.0,522,Pacht eines Landstücks,0,0
+17962,p.ross.georg.3.36,p.ross.georg,gehört zum dioskoros - archiv,Antaiopolites,537.0,0.0,7. Okt. 537,Pachtung eines Landstücks,1,0
+17965,p.ross.georg.3.40,p.ross.georg,col:p.ross.georg,Hermopolites,588.0,0.0,26. Apr. - 24. Juni 588,Pachtung eines Landstücks,0,0
+17966,p.ross.georg.3.49,p.ross.georg,col:p.ross.georg,Hermopolites,604.0,1.0,604 - 605,Pachtung eines Landstücks,0,0
+18036,sb.4.7369,sb,gehört zum taurinos - archiv,Hermopolites,512.0,0.0,29. Aug. - 27. Sept. 512,Pachtvertrag über Rebenland,0,0
+18051,sb.4.7441,sb,col:sb,Unknown,230.0,0.0,230 (?),Pachtangebot auf einen Palmgarten,0,0
+18053,sb.4.7443,sb,col:sb,Oxyrhynchites,285.0,0.0,30. Dez. 285,Verpachtung eines Ackers,0,0
+18111,p.mil.congr.xiv.pg72,p.mil.congr.xiv,col:p.mil.congr.xiv,Oxyrhynchites,108.0,1.0,108 - 109,Anfang eines Pachtvertrages über öffentliches Land,0,0
+18112,p.mil.congr.xiv.pg74,p.mil.congr.xiv,col:p.mil.congr.xiv,Oxyrhynchites,172.0,0.0,28. Sept. - 27. Okt. 172,Bodenpachtvertrag,1,0
+18122,bgu.17.2683,bgu,col:bgu,Hermopolites,513.0,0.0,19. Sept. 513,Bodenpachtvertrag,0,0
+18129,sb.14.11403,sb,col:sb,Oxyrhynchites,232.0,1.0,232 - 233,Pachthypomnema,0,0
+18176,sb.14.11711,sb,col:sb,Hermopolites,332.0,0.0,27. Jan. - 25. Febr. 332,Pachtvertrag über eine Oliven- und drei Dattelpalmen-Plantagen,0,0
+18179,p.berl.brash.17,p.berl.brash,gehört zum dioskoros - archiv,Antaiopolites,547.0,0.0,547 (?),Bodenpacht,0,0
+18191,sb.14.12131,sb,col:sb,Hermopolites,553.0,0.0,11. Febr. 553,Landpachtvertrag,0,1
+18202,sb.14.12186,sb,col:sb,Hermopolites,366.0,0.0,366,Pacht eines Weingartens,0,0
+18204,sb.14.12197,sb,col:sb,Unknown,211.0,0.0,25. Juni - 24. Juli 211,Pachtzinsquittung,0,0
+18291,p.lips.2.136,p.lips,gehört zum apollonios - archiv,Upper_Egypt_Thebaid,118.0,0.0,9. Jan. 118,Pachtangebot auf Staatsland,0,1
+18316,o.erem.33,o.erem,col:o.erem,Upper_Egypt_Thebaid,161.0,1.0,161 - 162 (?),Pachtzinsquittung,0,0
+18329,sb.18.13582,sb,col:sb,Unknown,184.0,0.0,19. Sept. 184,Obstbaumpacht,0,0
+18392,sb.18.13583,sb,col:sb,Hermopolites,547.0,0.0,30. Apr. 547,Anfang einer Bodenpacht,0,0
+18395,sb.18.13587,sb,col:sb,Hermopolites,556.0,1.0,556 - Anfang 557,Anfang eines Bodenpachtvertrages,1,0
+18427,p.cair.masp.3.67300,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,527.0,0.0,12. Juni 527,Location de terrain,1,0
+18428,p.cair.masp.3.67301,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,530.0,0.0,20. Aug. 530,Location de terrain,1,0
+18430,p.cair.masp.3.67303,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,553.0,0.0,27. Apr. 553,Location d’un chariot,0,0
+18529,bgu.4.1091,bgu,col:bgu,Oxyrhynchites,212.0,0.0,ca. 29. Aug. - Nov. 212,Pachtangebot auf ἄπρατα τῆς τοῦ ἰδίου λόγου ἐπιτροπῆς,0,0
+18530,bgu.4.1092,bgu,col:bgu,Hermopolites,372.0,0.0,1. Sept. 372,Pachtangebot auf Privatland,0,0
+18561,bgu.4.1119,bgu,col:bgu,Delta_Alexandria,-6.0,1.0,6 - 5 v.Chr.,"Pacht eines Grundstücks, Alexandrien",0,0
+18562,bgu.4.1120,bgu,col:bgu,Delta_Alexandria,-5.0,0.0,24. Nov. 5 v.Chr.,"Pacht von Gärten, Alexandrien",0,0
+18661,p.stras.1.2,p.stras,col:p.stras,Hermopolites,217.0,0.0,11. Apr. - 28. Aug. 217,Ackerpachtung,0,0
+18662,p.stras.1.4,p.stras,col:p.stras,Hermopolites,551.0,0.0,13. Febr. 551,Wohnungsmietung,0,0
+18664,p.stras.1.10,p.stras,col:p.stras,Hermopolites,268.0,0.0,16. Okt. 268,Ackerpachtung,0,1
+18752,stud.pal.20.218,stud.pal,col:stud.pal,Hermopolites,624.0,0.0,28. Aug. 624 (Jahr unsicher),keiner,0,0
+18767,18767,p.worp,col:p.worp,Herakleopolites,596.0,0.0,19. Sept. 596,P.Stras. V 318 complété: la grande philoponia d'Héracléopolis et les protocoles ,0,0
+18797,p.stras.5.398,p.stras,col:p.stras,Hermopolites,553.0,0.0,4. Okt. 553,Locatio - conductio rei suae,0,0
+18801,p.stras.5.470,p.stras,col:p.stras,Hermopolites,497.0,0.0,1. Hälfte 497 (?),Location de terre,0,0
+18804,p.stras.5.472,p.stras,col:p.stras,Hermopolites,533.0,0.0,16. Dez. 533 (Jahr und Tag unsicher),Location de terre,0,1
+18805,p.stras.5.473,p.stras,col:p.stras,Hermopolites,537.0,0.0,17. Sept. 537,Location de terre,0,0
+18806,p.stras.5.474,p.stras,col:p.stras,Hermopolites,553.0,0.0,11. Okt. 553 (Jahr unsicher),Location de terre,0,0
+18807,p.stras.5.475,p.stras,col:p.stras,Hermopolites,507.0,1.0,507 - 508 (?),Location de terre,0,0
+18810,p.stras.5.482,p.stras,col:p.stras,Hermopolites,542.0,0.0,27. Nov. - 26. Dez. 542,Location de terre,1,0
+18811,p.stras.5.483,p.stras,col:p.stras,Hermopolites,512.0,0.0,512,Location de terre,0,0
+18813,p.stras.5.485,p.stras,col:p.stras,Hermopolites,549.0,0.0,18. Aug. 549,Location de terre,0,0
+18814,p.stras.5.486,p.stras,col:p.stras,Hermopolites,504.0,1.0,504 - 505,Location de terre et de vignoble (métayage),0,0
+18857,18857,p.jena,col:p.jena,Hermopolites,477.0,0.0,4. Okt. 477,Lease of a Farm,1,0
+18926,p.cair.masp.2.67170,p.cair.masp,gehört zum dioskoros - archiv,Panopolites,562.0,0.0,15. - 24. Apr. 562 (Jahr unsicher),Location de terrain,0,0
+18939,p.cair.masp.2.67235,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,544.0,1.0,544 - 545 (?),Fragments d’un contrat,0,0
+19029,p.cair.masp.1.67100,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,506.0,0.0,27. Juli 506,Location,0,0
+19030,p.cair.masp.1.67101,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,511.0,0.0,29. Okt. 511,Location,0,0
+19033,p.cair.masp.1.67104,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,530.0,0.0,19. Aug. 530,Location de terrain,0,0
+19034,p.cair.masp.1.67105,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,532.0,0.0,28. Sept. - 27. Okt. 532,Location de terrain,0,0
+19035,p.cair.masp.1.67106,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,539.0,0.0,10. Okt. 539,Location de terrain,0,0
+19036,p.cair.masp.1.67107,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,525.0,0.0,Mai - Dez. 525 (Jahr unsicher),Location de terrain,1,0
+19038,p.cair.masp.1.67108,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,547.0,0.0,Jan. - Apr. 547,Location de terrain,0,0
+19039,p.cair.masp.1.67109,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,565.0,0.0,18. Juli 565,Location de terrain,1,0
+19042,p.cair.masp.1.67112,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,544.0,1.0,544 - 545,Location,0,0
+19043,p.cair.masp.1.67113,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,525.0,1.0,525 - 526 (?),Fragment,0,0
+19278,psi.4.283,psi,col:psi,Antaiopolites,550.0,0.0,20. Dez. 550,Affitto di terreno,1,0
+19283,psi.4.296,psi,col:psi,Hermopolites,520.0,0.0,520,Affitto di terreno,0,0
+19287,psi.4.315,psi,col:psi,Oxyrhynchites,136.0,1.0,136 - 137,Affitto di terreno,0,0
+19288,psi.4.316,psi,col:psi,Oxyrhynchites,328.0,0.0,28. Sept. - 27. Okt. 328,Subaffitto di terreno,0,0
+19308,psi.5.468,psi,col:psi,Oxyrhynchites,200.0,0.0,16. Nov. 200,Affitto di terreno,0,0
+19309,psi.5.469,psi,gehört zum leonides - archiv,Oxyrhynchites,334.0,0.0,18. Sept. 334,Affitto di terreno,0,0
+19314,p.bad.2.18,p.bad,col:p.bad,Hermopolites,61.0,1.0,61 - 62,Ackerpacht,0,0
+19316,p.bad.2.19B,p.bad,col:p.bad,Hermopolites,109.0,0.0,20. Dez. 109,Abrechnung zwischen Ackerpachtgenossen,0,0
+19340,p.bad.4.91b,p.bad,col:p.bad,Hermopolites,471.0,0.0,24. März 471,Wohnungsmiete,0,0
+19341,p.flor.3.279,p.flor,gehört zum dioskoros - archiv,Antaiopolites,514.0,0.0,15. Okt. 514,Affitto di terreno,0,0
+19343,p.flor.3.281,p.flor,gehört zum dioskoros - archiv,Antaiopolites,517.0,0.0,14. Sept. 517,Affitto di terreno,0,0
+19344,p.flor.3.282,p.flor,gehört zum dioskoros - archiv,Antaiopolites,520.0,0.0,31. Aug. 520,Affitto di terreno,0,0
+19345,p.flor.3.283,p.flor,gehört zum dioskoros - archiv,Antaiopolites,536.0,0.0,9. Dez. 536,Affitto di terreno,0,0
+19348,p.flor.3.286,p.flor,gehört zum dioskoros - archiv,Antaiopolites,552.0,0.0,1. Okt. 552,Affitto di terreno,1,0
+19362,sb.22.15493,sb,col:sb,Hermopolites,435.0,0.0,29. Sept. - 28. Okt. 435 (Monat und Tag ,Bodenpachthypomnema,0,0
+19364,p.flor.3.320,p.flor,col:p.flor,Hermopolites,373.0,0.0,373,Affitto di terreno,0,0
+19366,p.flor.3.325,p.flor,col:p.flor,Oxyrhynchites,489.0,0.0,20. Mai 489,Contratto d’affitto di terreno,0,1
+19375,p.flor.3.342,p.flor,gehört zum dioskoros - archiv,Antaiopolites,524.0,0.0,5. Okt. 524,Affitto di terreno,0,0
+19382,p.flor.3.368r,p.flor,col:p.flor,Hermopolites,96.0,0.0,Aug. - Sept. 96,Contratto d’affitto,0,1
+19384,p.flor.3.369,p.flor,col:p.flor,Hermopolites,139.0,0.0,20. Aug. 139 (Jahr unsicher),Contratto d’affitto,0,0
+19386,p.flor.3.370,p.flor,col:p.flor,Hermopolites,132.0,0.0,4. Dez. 132,Contratto di società in subaffitto di terreno pubblico,0,0
+19395,p.flor.3.383lin39_71,p.flor,col:p.flor,Antinoites,234.0,0.0,3. Nov. 234,Affitto di terreni pubblici,0,0
+19404,p.giss.4,p.giss,archiv des strategen apollonios,Upper_Egypt_Thebaid,118.0,0.0,10. Jan. 118,Pachtangebot auf Staatsland auf Grund eines Gnadenerlasses Kaiser Hadrians vom J,0,0
+19405,p.giss.5,p.giss,archiv des strategen apollonios,Upper_Egypt_Thebaid,117.0,0.0,29. Dez. 117,Pachtangebot auf Staatsland auf Grund eines Gnadenerlasses Kaiser Hadrians vom J,0,0
+19406,p.giss.6coli,p.giss,archiv des strategen apollonios,Upper_Egypt_Thebaid,117.0,0.0,27. Nov. - 26. Dez. 117,Pachtangebot auf Staatsland auf Grund eines Gnadenerlasses Kaiser Hadrians vom J,0,0
+19407,p.giss.6colii,p.giss,archiv des strategen apollonios,Upper_Egypt_Thebaid,117.0,0.0,1. Dez. 117,Pachtangebot auf Staatsland auf Grund eines Gnadenerlasses Kaiser Hadrians vom J,0,1
+19408,p.giss.6coliii,p.giss,archiv des strategen apollonios,Upper_Egypt_Thebaid,118.0,0.0,15. Jan. 118 (Tag unsicher),Pachtangebot auf Staatsland auf Grund eines Gnadenerlasses Kaiser Hadrians vom J,0,0
+19409,p.giss.7,p.giss,archiv des strategen apollonios,Upper_Egypt_Thebaid,117.0,0.0,Sept. - Okt. 117,Pachtangebot auf Staatsland auf Grund eines Gnadenerlasses Kaiser Hadrians vom J,0,0
+19470,p.giss.82,p.giss,archiv des strategen apollonios,Upper_Egypt_Thebaid,117.0,0.0,27. März - 25. Apr. 117,Eingabe von Staatsbauern an den Strategen Apollonios,0,0
+19496,p.ryl.2.100,p.ryl,col:p.ryl,Arsinoites,238.0,0.0,12. Okt. 238,Application for a Lease,0,0
+19511,p.ryl.2.157,p.ryl,col:p.ryl,Hermopolites,135.0,0.0,18. Juli 135,Division of Property held on Lease,0,0
+19516,p.ryl.2.168,p.ryl,col:p.ryl,Hermopolites,120.0,0.0,9. Okt. 120,Sublease of Imperial Estates,0,0
+19517,p.ryl.2.169,p.ryl,col:p.ryl,Hermopolites,197.0,0.0,197,Application for Lease of Land,0,0
+19518,p.ryl.2.170,p.ryl,col:p.ryl,Hermopolites,202.0,1.0,202 - 203,Application for Lease of Land,0,0
+19620,p.brem.36,p.brem,archiv des strategen apollonios,Hermopolites,117.0,0.0,28. Dez. 117,Domanialpachtangebot auf Grund eines Erlasses Hadrians,0,1
+19705,p.lond.5.1688,p.lond,gehört zum dioskoros - archiv,Antaiopolites,523.0,0.0,25. Dez. 523,Lease. Land,0,0
+19706,p.lond.5.1689,p.lond,gehört zum dioskoros - archiv,Antaiopolites,527.0,0.0,13. Juni 527,Lease. Land,1,0
+19707,p.lond.5.1690,p.lond,gehört zum dioskoros - archiv,Antaiopolites,527.0,0.0,30. Aug. 527,Lease. Land,0,0
+19709,p.lond.5.1692a,p.lond,gehört zum dioskoros - archiv,Antaiopolites,555.0,0.0,3. Mai 555,Lease. Land,0,0
+19710,p.lond.5.1692b,p.lond,gehört zum dioskoros - archiv,Antaiopolites,556.0,0.0,3. Mai 556 (Monat und Tag unsicher),Lease. Land,0,0
+19711,p.lond.5.1693,p.lond,gehört zum dioskoros - archiv,Antaiopolites,523.0,1.0,523 - 524 (?),Lease. Land,0,1
+19712,p.lond.5.1694,p.lond,gehört zum dioskoros - archiv,Antaiopolites,516.0,1.0,516 - 517 (?),Lease. Land (métayage),0,0
+19714,p.lond.5.1695,p.lond,gehört zum dioskoros - archiv,Antaiopolites,530.0,1.0,530 - 531 (?),Lease. Land,1,0
+19715,19715,cde,gehört zum dioskoros - archiv,Antaiopolites,526.0,0.0,26. Okt. 526,Bodenpacht,0,0
+19756,p.lond.5.1765,p.lond,col:p.lond,Hermopolites,554.0,0.0,25. Juni - 24. Juli 554 (Monat unsicher),Land,0,0
+19759,p.lond.5.1767,p.lond,col:p.lond,Hermopolites,561.0,1.0,27. Dez. 561 - 25. Jan. 562,Lease uncertain,0,0
+19760,p.lond.5.1770,p.lond,col:p.lond,Hermopolites,562.0,0.0,27. Nov. - 26. Dez. 562 (Jahr unsicher),Lease. Land,1,0
+19776,p.lond.5.1841,p.lond,gehört zum dioskoros - archiv,Antaiopolites,536.0,0.0,10. Sept. 536,Lease. Land (métagage),1,0
+19781,19781,sb,col:sb,Hermopolites,616.0,0.0,1. Mai - 30. Apr. 616 (Jahr unsicher),Fragment eines Vertrags (viell. Bodenpacht),0,0
+2069,psi.4.385,psi,gehört zum zenon - archiv,Arsinoites,-246.0,1.0,246 - 245 v.Chr.,Affitto di terreno,0,0
+2074,psi.4.390,psi,gehört zum zenon - archiv,Arsinoites,-243.0,1.0,243 - 242 v.Chr.,Ricevuta d’affitto,0,0
+2545,2545,sb,col:sb,Hermopolites,187.0,1.0,187 - 188,Aufstellung von Pachtzinszahlungen,0,0
+2622,p.tebt.1.61b,p.tebt,col:p.tebt,Arsinoites,-117.0,0.0,März - Apr. 117 v.Chr.,Report on the Crops at Kerkeosiris,0,1
+2665,bgu.6.1262,bgu,col:bgu,Oxyrhynchites,-216.0,1.0,216 - 215 v.Chr.,Antichretischer Pachtvertrag,1,0
+2666,bgu.6.1264tripl,bgu,col:bgu,Oxyrhynchites,-215.0,1.0,215 - 214 v.Chr.,Pachtvertrag,0,0
+2667,bgu.6.1266,bgu,col:bgu,Oxyrhynchites,-203.0,1.0,203 - 202 v.Chr.,Verpachtung eines Kleros,0,0
+2668,bgu.6.1272,bgu,col:bgu,Arsinoites,-173.0,0.0,24. Sept. 173 v.Chr.,Pachtvertrag? Darlehen?,0,0
+2676,bgu.10.1943,bgu,col:bgu,Oxyrhynchites,-215.0,1.0,215 - 214 v.Chr.,Pachtvertrag,1,0
+2677,bgu.10.1944,bgu,col:bgu,Oxyrhynchites,-214.0,1.0,214 - 213 v.Chr.,Pachtvertrag,0,0
+2678,bgu.10.1945,bgu,col:bgu,Oxyrhynchites,-214.0,1.0,214 - 213 v.Chr.,Pachtvertrag? Getreidedarlehen?,0,0
+2679,bgu.10.1946,bgu,col:bgu,Oxyrhynchites,-213.0,1.0,213 - 212 v.Chr.,Pachtvertrag,0,0
+2683,bgu.10.1959,bgu,col:bgu,Oxyrhynchites,-215.0,1.0,215 - 214 v.Chr.,Quittung über vorausbezahlten Pachtzins,0,0
+2702,bgu.14.2390,bgu,col:bgu,Herakleopolites,-160.0,1.0,160 - 159 v.Chr.,Pachtvertrag,0,0
+2705,bgu.14.2397,bgu,col:bgu,Oxyrhynchites,-214.0,1.0,214 - 213 v.Chr.,Vereinbarung bezüglich Pachtzins,0,0
+2790,p.frankf.1,p.frankf,col:p.frankf,Oxyrhynchites,-213.0,0.0,14. Jan. - 12. Febr. 213 v.Chr.,Antichretischer Pachtvertrag aus dem 9. Jahr des Philopator 214/3 a. Chr.,1,0
+2791,p.frankf.2tripl,p.frankf,col:p.frankf,Oxyrhynchites,-215.0,1.0,215 - 214 v.Chr.,Pachtvertrag aus dem 8. Jahr des Philopator 215/4 a. Chr.,0,0
+2792,p.frankf.4,p.frankf,col:p.frankf,Oxyrhynchites,-216.0,1.0,216 - 215 v.Chr.,Fragment eines Pachtvertrags aus dem 7. Jahr des Philopator 216/5 a. Chr.,0,0
+2794,p.freib.3.34,p.freib,col:p.freib,Arsinoites,-173.0,0.0,4. Sept. 173 v.Chr.,keiner,1,0
+2800,bgu.10.1958,bgu,col:bgu,Oxyrhynchites,-216.0,1.0,216 - 215 v.Chr.,Quittung über vorausbezahlten Pachtzins,0,0
+2820,p.hib.1.90,p.hib,col:p.hib,Oxyrhynchites,-222.0,0.0,8. Febr. - 8. März 222 v.Chr.,Lease of Land,0,0
+2902,p.petr.2.44,p.petr,col:p.petr,Arsinoites,-241.0,0.0,7. Apr. - 6. Mai 241 v.Chr.,Lease of a Farm and Pumpkin Ground,0,0
+2946,p.tebt.3.1.819,p.tebt,col:p.tebt,Arsinoites,-171.0,0.0,26. Juli 171 v.Chr.,Lease of Land,0,0
+2974,p.yale.1.51,p.yale,col:p.yale,Arsinoites,-184.0,0.0,11. Apr. 184 v.Chr.,Lease of Land,1,0
+20022,psi.3.187,psi,col:psi,Oxyrhynchites,280.0,1.0,280 - 281 (?),Affitto di terreno pubblico,0,0
+20023,psi.3.188,psi,col:psi,Hermopolites,540.0,0.0,1. Jan. - 30. Apr. 540,Affitto di terreno,1,0
+20073,bgu.3.900,bgu,col:bgu,Hermopolites,582.0,1.0,1. Mai 582 - 1. Mai 583,keiner,0,0
+20085,bgu.3.938,bgu,col:bgu,Herakleopolites,385.0,0.0,26. Apr. - 28. Aug. 385 (Tag unsicher),Ein Pachtcontract,0,0
+20108,p.berl.leihg.1.20,p.berl.leihg,col:p.berl.leihg,Hermopolites,149.0,0.0,11. Okt. 149,Pachtvertrag aus dem Oxyrhynchites,0,0
+20121,psi.1.30,psi,col:psi,Hermopolites,82.0,0.0,27. Sept. 82,Affitto di terreno,0,0
+20122,psi.1.32,psi,col:psi,Herakleopolites,208.0,0.0,24. März 208,Affitto de terreno,0,0
+20123,psi.1.34,psi,col:psi,Hermopolites,397.0,0.0,2. Sept. 397,Affitto di terreno,0,0
+20144,psi.1.77,psi,col:psi,Oxyrhynchites,551.0,0.0,31. Juli 551,Affitto di terreno,0,1
+20147,psi.1.82,psi,col:psi,Oxyrhynchites,65.0,0.0,6. Okt. 65,Quietanza di affitto di terreno,0,0
+20373,p.oxy.6.910,p.oxy,col:p.oxy,Oxyrhynchites,197.0,0.0,4. Nov. 197,Lease of Land,1,0
+20377,p.oxy.6.913,p.oxy,col:p.oxy,Oxyrhynchites,443.0,0.0,16. Okt. 443,Lease of Land,0,0
+20429,p.oxy.4.729,p.oxy,col:p.oxy,Oxyrhynchites,138.0,0.0,17. Okt. 138,Lease of a Vineyard,0,0
+20430,p.oxy.4.730,p.oxy,col:p.oxy,Oxyrhynchites,130.0,0.0,15. Nov. 130,Lease of Domain Land,0,0
+20548,p.oxy.2.277,p.oxy,col:p.oxy,Oxyrhynchites,-19.0,0.0,6. Sept. 19 v.Chr.,Lease of Land,0,0
+20550,p.oxy.2.279,p.oxy,col:p.oxy,Oxyrhynchites,44.0,1.0,44 - 45,Lease of Domain Land,0,0
+20551,p.oxy.2.280,p.oxy,col:p.oxy,Oxyrhynchites,88.0,1.0,88 - 89,Lease of Land,0,0
+20594,20594,zpe,col:zpe,Oxyrhynchites,6.0,0.0,10. Okt. 6,Lease of land,0,0
+20633,p.oxy.3.499,p.oxy,col:p.oxy,Oxyrhynchites,121.0,0.0,22. Sept. 121,Lease of Land,0,0
+20634,p.oxy.3.500,p.oxy,col:p.oxy,Egypt_Unspecified,130.0,0.0,2. Okt. 130,Lease of Domain Land,0,0
+20635,p.oxy.3.501,p.oxy,col:p.oxy,Oxyrhynchites,186.0,0.0,11. Okt. 186,Lease of Land,1,0
+20695,20695,stud.pal,col:stud.pal,Oxyrhynchites,43.0,1.0,43 - 44,keiner,0,0
+20760,p.oxy.1.101,p.oxy,col:p.oxy,Oxyrhynchites,142.0,0.0,2. Okt. 142,Lease of Land,1,0
+20761,p.oxy.1.102,p.oxy,col:p.oxy,Oxyrhynchites,306.0,0.0,13. Okt. 306,Lease of Land,0,0
+20825,cpr.9.26,cpr,col:cpr,Hermopolites,545.0,1.0,545 - 546,Pachtvertrag über eine Saatfläche von 16 Aruren,0,0
+20887,p.coll.youtie.2.68,p.coll.youtie,col:p.coll.youtie,Oxyrhynchites,266.0,0.0,8. Sept. 266 (Tag unsicher),Lease of Flax-Land,0,0
+20890,p.coll.youtie.2.70,p.coll.youtie,col:p.coll.youtie,Oxyrhynchites,272.0,1.0,272 - 273 (?),Lease of Land: Two Gymnasiarchs of Oxyrhynchus and Six Arouras Near Mermertha,0,0
+20895,p.oxy.45.3255,p.oxy,gehört zum leonides - archiv,Oxyrhynchites,315.0,0.0,7. Nov. 315,Lease of Land,0,0
+20900,p.coll.youtie.2.90,p.coll.youtie,col:p.coll.youtie,Hermopolites,513.0,0.0,4. Sept. 513,Contrat byzantin d’Hermoupolis,0,0
+20953,p.erl.75,p.erl,col:p.erl,Hermopolites,535.0,0.0,535,Pachtvertrag,0,0
+20989,p.fouad.1.43,p.fouad,col:p.fouad,Oxyrhynchites,189.0,1.0,189 - 190,Lease of Land,1,0
+21044,p.hamb.1.23,p.hamb,gehört zum dioskoros - archiv,Antinoites,569.0,0.0,4. Sept. 569,Pachtvertrag über Rebenland,0,0
+21049,p.hamb.1.68,p.hamb,col:p.hamb,Antaiopolites,548.0,1.0,548 - 549 (?),Grundstücks - Pachtvertrag,1,0
+21068,p.harr.1.80,p.harr,col:p.harr,Oxyrhynchites,249.0,0.0,22. Sept. 249,Lease of Land,1,0
+21114,p.heid.4.336,p.heid,col:p.heid,Hermopolites,141.0,1.0,141 - 142,Bericht an einen Exegeten,0,0
+21130,p.herm.22,p.herm,col:p.herm,Hermopolites,394.0,0.0,394,Lease of Land,0,0
+21267,p.laur.4.165,p.laur,col:p.laur,Oxyrhynchites,305.0,0.0,24. Okt. 305,Affitto di terreno,0,0
+21268,p.laur.4.166,p.laur,col:p.laur,Oxyrhynchites,289.0,1.0,289 - 290,Contratto di affitto di ἀμπελικὰ ἔργα,0,0
+21295,p.mert.1.17,p.mert,col:p.mert,Oxyrhynchites,158.0,0.0,4. Okt. 158,Lease of Land,0,0
+21362,p.mich.11.610,p.mich,col:p.mich,Oxyrhynchites,282.0,0.0,28. Sept. - 27. Okt. 282,Lease of Land,0,0
+21363,p.mich.11.611,p.mich,col:p.mich,Oxyrhynchites,412.0,0.0,27. Sept. 412,Lease of Land,0,0
+21370,p.mich.12.631,p.mich,col:p.mich,Unknown,185.0,0.0,13. Aug. 185,Application to Lease Date Crop,0,0
+21378,p.mich.13.666,p.mich,col:p.mich,Antaiopolites,616.0,0.0,5. Nov. 616 (Jahr unsicher),Lease of Land,1,0
+21404,p.michael.13,p.michael,col:p.michael,Hermopolites,159.0,1.0,159 - 160,Lease specifying alternation of crops,0,0
+21405,p.michael.14,p.michael,col:p.michael,Hermopolites,164.0,1.0,164 - 165,Fragment of a lease,0,0
+21407,p.michael.23,p.michael,col:p.michael,Oxyrhynchites,296.0,0.0,9. Sept. 296,Two fragments of a lease,0,0
+21417,p.michael.42a,p.michael,gehört zum dioskoros - archiv,Antaiopolites,566.0,0.0,ca. 30. Dez. 566,"Two documents on the same roll (A) I.O.U. and mortgage, (B) Lease, together form",0,0
+21419,p.michael.43,p.michael,gehört zum dioskoros - archiv,Antaiopolites,526.0,0.0,8. Juni 526,"Lease of farm to Phoibammon, Triadelphos’ son, and loan of gold and grain made b",1,0
+21422,p.michael.46,p.michael,gehört zum dioskoros - archiv,Antaiopolites,559.0,0.0,16. Aug. 559,"Lease of share of farm from Phoibammon, Triadelphos’ son, and his partner Victor",1,0
+21423,p.michael.47,p.michael,gehört zum dioskoros - archiv,Antaiopolites,570.0,0.0,1. Mai - 14. Nov. 570,"Fragment of lease of land (?) from Phoibammon, Triadelphos’ son",0,0
+21433,p.mil.vogl.4.242,p.mil.vogl,col:p.mil.vogl,Unknown,165.0,1.0,165 - 166,Affitto di terreno,0,0
+21442,p.muench.3.1.89,p.muench,col:p.muench,Hermopolites,339.0,0.0,28. Sept. 339,Pachtangebot,0,0
+21461,p.ness.3.15,p.ness,col:p.ness,Unknown,511.0,0.0,30. Mai 511,Release,0,0
+21516,21516,sb,col:sb,Oxyrhynchites,426.0,0.0,8. Okt. 426,Bodenpacht,0,0
+21622,p.oxy.61.4121,p.oxy,col:p.oxy,Oxyrhynchites,289.0,1.0,29. Aug. 289 - 10. Jan. 290,Undertaking to Lease Land,0,0
+21660,p.batav.16,p.batav,col:p.batav,Oxyrhynchites,346.0,1.0,346 - 347,Afterpacht von Getreideland,0,0
+21668,p.heid.7.405,p.heid,col:p.heid,Hermopolites,577.0,0.0,23. Okt. 577,Landpacht,0,0
+21683,p.amh.2.85,p.amh,col:p.amh,Hermopolites,78.0,0.0,19. März 78,Application for Lease,1,0
+21685,chrest.wilck.347,chrest.wilck,col:chrest.wilck,Hermopolites,208.0,0.0,29. Aug. 208,Contract of Partnership,0,0
+21744,21744,p.oxy,col:p.oxy,Oxyrhynchites,26.0,0.0,27. Okt. 26,Lease of Land (Incorporating VIII 1124),0,0
+21771,p.oxy.10.1279,p.oxy,col:p.oxy,Oxyrhynchites,139.0,0.0,8. Nov. 139,Lease of State Land,1,0
+21941,p.oxy.14.1630,p.oxy,col:p.oxy,Oxyrhynchites,226.0,0.0,25. Jan. 226 (Jahr unsicher),Lease of Land at an increased Rent,0,0
+21943,p.oxy.14.1631,p.oxy,col:p.oxy,Oxyrhynchites,280.0,0.0,21. Dez. 280,Contract for Labour in a Vineyard and Lease of a Fruit - Garden,0,0
+21967,p.oxy.14.1686,p.oxy,col:p.oxy,Oxyrhynchites,165.0,1.0,165 - 166,Lease of Land,0,0
+21968,p.oxy.14.1687,p.oxy,col:p.oxy,Oxyrhynchites,184.0,1.0,184 - 185,Lease of Land,0,0
+21969,p.oxy.14.1689,p.oxy,col:p.oxy,Oxyrhynchites,266.0,0.0,24. Sept. 266,Lease of Land,1,0
+21970,p.oxy.14.1690,p.oxy,col:p.oxy,Oxyrhynchites,287.0,0.0,19. Sept. 287,Lease of Land,0,0
+21971,p.oxy.14.1691,p.oxy,col:p.oxy,Oxyrhynchites,291.0,1.0,291 - 292,Lease of Land,0,0
+21972,p.oxy.14.1692,p.oxy,col:p.oxy,Oxyrhynchites,188.0,0.0,29. Aug. - 27. Okt. 188,Contract for Labour in a Vineyard,0,0
+22089,p.oxy.16.1995,p.oxy,col:p.oxy,Oxyrhynchites,542.0,0.0,9. Jan. 542,Beginning of a Contract (Lease?),0,0
+22142,p.oxy.63.4379,p.oxy,col:p.oxy,Oxyrhynchites,369.0,0.0,3. Sept. 369,Lease of Land,0,0
+22146,p.oxy.63.4383,p.oxy,col:p.oxy,Oxyrhynchites,384.0,0.0,24. Okt. 384,Lease of Land,0,0
+22147,p.oxy.63.4384,p.oxy,col:p.oxy,Oxyrhynchites,385.0,0.0,26. Nov. 385,Lease of Land,0,0
+22153,p.oxy.63.4390,p.oxy,col:p.oxy,Oxyrhynchites,469.0,0.0,14. Dez. 469,Lease of Land,0,0
+22167,p.oxy.18.2188,p.oxy,col:p.oxy,Oxyrhynchites,107.0,0.0,8. Okt. 107,Lease of Land,0,0
+22168,p.oxy.18.2189,p.oxy,col:p.oxy,Oxyrhynchites,219.0,0.0,11. Okt. 219,Lease of Land,1,0
+22197,p.mich.18.792,p.mich,col:p.mich,Oxyrhynchites,221.0,0.0,29. Okt. 221,Receipt for Advances Occasioned by the Lease of Vineyard Properties,0,0
+22222,p.oxy.22.2351,p.oxy,col:p.oxy,Oxyrhynchites,112.0,0.0,7. Okt. 112,Lease of Private Land,0,0
+22257,p.oxy.38.2873,p.oxy,col:p.oxy,Oxyrhynchites,62.0,0.0,25. Okt. 62,Withdrawal from Lease,0,0
+22258,p.oxy.38.2874,p.oxy,col:p.oxy,Oxyrhynchites,108.0,0.0,12. Okt. 108,Lease of Land,1,0
+22269,p.col.10.273r,p.col,col:p.col,Oxyrhynchites,204.0,0.0,28. Sept. - 27. Okt. 204,Lease of Part of an Estate,0,0
+22273,p.col.10.280,p.col,col:p.col,Oxyrhynchites,269.0,1.0,269 - 270 (?),Lease of a Vineyard,0,0
+22276,p.col.10.284,p.col,col:p.col,Oxyrhynchites,311.0,0.0,24. - 29. Aug. 311,Application for a Lease of Vineyard Irrigation,0,0
+22281,p.bad.6.172,p.bad,col:p.bad,Oxyrhynchites,547.0,0.0,12. Apr. 547,Miete einer Heuscheuer,0,0
+22336,chrest.mitt.276,chrest.mitt,col:chrest.mitt,Hermopolites,320.0,0.0,25. Okt. 320,Pachtung von Feldern,0,0
+22337,p.lips.1.20,p.lips,col:p.lips,Hermopolites,381.0,0.0,2. Apr. 381,Pachtung eines Feldes,0,0
+22338,p.lips.1.21,p.lips,col:p.lips,Hermopolites,382.0,0.0,382,Pachtung von Feldern,0,0
+22339,chrest.mitt.277,chrest.mitt,col:chrest.mitt,Hermopolites,388.0,0.0,1. Okt. 388,Teilpachtung von Feldern,0,0
+22340,p.lips.1.23,p.lips,col:p.lips,Hermopolites,374.0,0.0,24. Sept. 374,Pachtung von Feldern,0,0
+22440,p.lips.1.118,p.lips,col:p.lips,Oxyrhynchites,160.0,1.0,160 - 161,Pachtvertrag,0,0
+22467,p.oxy.47.3352,p.oxy,col:p.oxy,Oxyrhynchites,68.0,0.0,26. Febr. - 26. März 68,Lease of Land,0,0
+22522,p.oxy.55.3800,p.oxy,col:p.oxy,Oxyrhynchites,219.0,0.0,29. Sept. - 28. Okt. 219,Lease of Land,1,0
+22524,p.oxy.55.3802,p.oxy,col:p.oxy,Oxyrhynchites,296.0,0.0,31. Okt. 296,Lease of Land,0,0
+22525,p.oxy.55.3803,p.oxy,col:p.oxy,Oxyrhynchites,411.0,0.0,16. Aug. 411,Lease of Land,0,0
+22572,p.oxy.60.4092,p.oxy,col:p.oxy,Oxyrhynchites,355.0,0.0,1. Okt. 355,Lease of Land,0,0
+22590,p.bodl.1.60,p.bodl,col:p.bodl,Hermopolites,553.0,0.0,5. Nov. 553,Lease of Land,0,0
+22620,p.grenf.1.56,p.grenf,col:p.grenf,Hermopolites,537.0,0.0,20. Apr. 537,keiner,1,0
+22621,p.grenf.1.57,p.grenf,col:p.grenf,Hermopolites,561.0,0.0,16. Sept. 561,keiner,1,0
+22622,p.grenf.1.58,p.grenf,col:p.grenf,Hermopolites,561.0,0.0,ca. 561,keiner,0,0
+22650,p.gron.9,p.gron,col:p.gron,Arsinoites,392.0,0.0,20. Apr. 392,Pachturkunde,0,0
+22774,p.lond.3.1003,p.lond,col:p.lond,Hermopolites,562.0,1.0,ca. 1. Mai 562 - Febr. 563,keine,0,0
+22776,p.lond.3.1006,p.lond,col:p.lond,Hermopolites,555.0,0.0,31. Okt. 555,keiner,0,0
+22778,22778,p.lond,col:p.lond,Antaiopolites,558.0,0.0,8. Mai 558,keiner,0,0
+22784,p.lond.3.1012,p.lond,col:p.lond,Hermopolites,633.0,0.0,7. Sept. 633,keiner,0,0
+22880,22880,zpe,col:zpe,Hermopolites,509.0,0.0,30. Sept. 509,Lease of land,0,0
+22923,sb.8.9876,sb,col:sb,Herakleopolites,534.0,0.0,16. Juli 534,Pachtvertrag,0,0
+22929,sb.8.9907,sb,col:sb,Hermopolites,388.0,0.0,19. Sept. 388,Pachtangebot auf einen Obstgarten,0,0
+22930,sb.8.9918,sb,col:sb,Oxyrhynchites,179.0,1.0,179 - 180,Landpachtvertrag (ὑπόμνημα),0,0
+220377,220377,psi.com,col:psi.com,Arsinoites,226.0,1.0,226 - 227,Contratto di affitto di terreno,0,0
+23000,23000,cpr,col:cpr,Hermopolites,266.0,0.0,26. Nov. 266,Offre de prise à bail d'une terre municipale,0,0
+23002,23002,cpr,col:cpr,Hermopolites,266.0,0.0,29. Nov. 266,Offre de prise à bail d'une terre municipale,1,0
+23020,p.rein.2.100,p.rein,col:p.rein,Antaiopolites,212.0,0.0,26. Apr. - 25. Mai 212 (Jahr unsicher),Bail de terre à blé,0,0
+23263,sb.1.5806,sb,col:sb,Oxyrhynchites,235.0,0.0,2. Sept. 235,Pachtquittung,0,0
+23324,23324,zpe,gehört zum athenodoros - archiv,Herakleopolites,-12.0,1.0,12 - 11 v.Chr.,keiner,0,0
+23545,p.flor.1.17,p.flor,col:p.flor,Hermopolites,341.0,0.0,30. Mai 341 (Monat und Tag unsicher),Affitto di terreno,0,0
+23546,p.flor.1.23,p.flor,col:p.flor,Hermopolites,145.0,0.0,20. Juli 145,Ricevuta di affitto di terreno,0,0
+23557,p.flor.1.41,p.flor,col:p.flor,Hermopolites,140.0,0.0,28. Okt. - 26. Nov. 140,Affitto di terreno,0,1
+23584,p.flor.1.85,p.flor,col:p.flor,Hermopolites,91.0,0.0,11. Nov. 91,Affitto di terreno,0,0
+23617,p.palau.rib.7,p.palau.rib,col:p.palau.rib,Oxyrhynchites,137.0,1.0,137 - 138 (?),Affitto di terreno,0,0
+23699,sb.20.14241,sb,gehört zum dioskoros - archiv,Antaiopolites,566.0,1.0,ca. 566 - 567 (?),Familienbrief aus dem Dioskoros - Archiv in verschiedenen geschäftlichen Angeleg,0,0
+23712,sb.20.14294,sb,gehört zum dioskoros - archiv,Antaiopolites,538.0,1.0,538 - 539 (?),Pachtzinsquittung,0,0
+23719,sb.20.14337,sb,col:sb,Oxyrhynchites,103.0,0.0,28. Dez. 103,Pacht eines Olivengartens,0,0
+23720,sb.20.14338,sb,col:sb,Oxyrhynchites,120.0,0.0,28. Okt. - 26. Nov. 120,Bodenpacht,1,0
+23744,sb.20.14457,sb,gehört zum silvanus - archiv,Hermopolites,541.0,1.0,541 - 542 (?),Pachtzinsquittung,0,0
+23853,sb.20.15035,sb,col:sb,Hermopolites,369.0,0.0,369,Anfang eines Bodenpachthypomnema,0,0
+23889,sb.20.15136,sb,col:sb,Hermopolites,558.0,1.0,558 - Anfang 559,Bodenpachtvertrag,0,0
+23901,sb.20.15144,sb,col:sb,Unknown,4.0,1.0,nach 4 - 5,Klageschrift (?) in einer Pacht- oder Eigentumsstreitigkeit,0,0
+24377,o.brux.12,o.brux,col:o.brux,Upper_Egypt_Thebaid,123.0,0.0,19. Juli 123,Reçu de loyer,0,0
+24822,o.leid.315,o.leid,col:o.leid,Unknown,100.0,1.0,100 - 101,Offer to Lease,0,0
+28009,28009,basp,col:basp,Arsinoites,87.0,1.0,87 - 88 (?),Rent receipt,0,0
+3205,p.koeln.6.275,p.koeln,col:p.koeln,Arsinoites,-104.0,1.0,104 - 103 v.Chr. (?),Ackerpacht,0,0
+3212,p.lille.1.5,p.lille,col:p.lille,Arsinoites,-259.0,0.0,25. Jan. 259 v.Chr. (Tag unsicher),Ordre de distribution de semences,0,0
+3330,p.enteux.55,p.enteux,col:p.enteux,Arsinoites,-222.0,0.0,28. Jan. 222 v.Chr.,Jouissance sans bail d’une tenure,0,0
+3331,p.enteux.56,p.enteux,col:p.enteux,Arsinoites,-218.0,0.0,13. Jan. 218 v.Chr.,Plainte à propos d’un bail de terre,0,0
+3332,p.enteux.57,p.enteux,col:p.enteux,Arsinoites,-218.0,0.0,13. Jan. 218 v.Chr.,Exécution d’un bail de terre,0,0
+3333,p.enteux.58,p.enteux,col:p.enteux,Arsinoites,-222.0,0.0,28. Jan. 222 v.Chr.,Exécution d’un bail en commun,0,0
+3334,p.enteux.59,p.enteux,col:p.enteux,Arsinoites,-222.0,0.0,28. Jan. 222 v.Chr.,Exécution des clauses d’un bail,1,0
+3337,p.enteux.62,p.enteux,col:p.enteux,Arsinoites,-221.0,0.0,27. Febr. 221 v.Chr.,Affaire de bail,0,0
+3642,p.tebt.1.6,p.tebt,col:p.tebt,Arsinoites,-139.0,0.0,nach 3. - 12. Febr. 139 v.Chr.,Decree of Euergetes II.,0,0
+3741,p.tebt.1.105,p.tebt,col:p.tebt,Arsinoites,-103.0,0.0,10. Nov. 103 v.Chr.,Lease of Land,0,0
+3742,p.tebt.1.106,p.tebt,col:p.tebt,Arsinoites,-101.0,0.0,30. Okt. 101 v.Chr.,Lease of Land,0,1
+3743,p.tebt.1.107,p.tebt,col:p.tebt,Arsinoites,-112.0,0.0,19. Nov. - 18. Dez. 112 v.Chr.,Lease of Land,0,0
+3744,p.tebt.1.108,p.tebt,col:p.tebt,Arsinoites,-93.0,0.0,12. Juli - 10. Aug. 93 v.Chr. (Jahr unsi,Lease of Land,0,0
+3941,p.stras.2.114,p.stras,col:p.stras,Unknown,-139.0,0.0,11. März 139 v.Chr. (Jahr unsicher),Lösung einer Ackerpacht,0,0
+3966,p.stras.8.741,p.stras,col:p.stras,Panopolites,-113.0,0.0,30. Sept. 113 v.Chr.,keiner,0,0
+316329,316329,sb,col:sb,Herakleopolites,439.0,0.0,439,Landpachtvertrag,0,0
+35263,35263,sb,archiv der nachkommen des flavius eulogios,Oxyrhynchites,498.0,1.0,498 - 499 (?),Fragment eines Bodenpachtvertrages,0,0
+36203,36203,sb,col:sb,Arsinoites,621.0,1.0,621 - 622 (?),Pachtvertrag,0,0
+36280,36280,p.bas,col:p.bas,Hermopolites,538.0,0.0,8. Okt. 538,Lease of land,1,0
+36540,p.cair.masp.3.67325,p.cair.masp,gehört zum dioskoros - archiv,Antaiopolites,585.0,0.0,5. Apr. 585,Livre de comptes,0,0
+36843,p.harrauer.59,p.harrauer,col:p.harrauer,Arsinoites,604.0,0.0,26. Febr. - 26. März 604,Lease of a Vineyard and Work-Contract,0,0
+38268,38268,sb,col:sb,Hermopolites,614.0,1.0,1. Mai 614 - 30. Apr. 615,Bodenpacht,0,0
+38343,38343,sb,col:sb,Arsinoites,630.0,0.0,24. Apr. 630,Pachtung eines Obstgartens,0,0
+38719,sb.6.9085inv16166,sb,col:sb,Hermopolites,628.0,0.0,11. Aug. 628 (Jahr unsicher),Vertrag über Landpacht,0,0
+388509,388509,tyche,col:tyche,Hermopolites,498.0,0.0,3. Febr. 498,A lease of crops by a soldier of the Mauri Scutarii,0,0
+397544,397544,p.cair.mich,col:p.cair.mich,Arsinoites,164.0,0.0,Sept. - Nov. 164 (Monate unsicher),Application for a Lease of Catoecic Land,0,0
+398212,398212,sb,col:sb,Herakleopolites,464.0,0.0,464,Fragment einer Weinlandpacht,0,0
+4000,bgu.14.2383,bgu,col:bgu,Oxyrhynchites,-215.0,1.0,215 - 214 v.Chr.,Pachtvertrag,0,0
+4001,bgu.14.2384,bgu,col:bgu,Oxyrhynchites,-215.0,1.0,215 - 214 v.Chr.,Pachtvertrag,0,0
+4002,bgu.14.2385,bgu,col:bgu,Oxyrhynchites,-213.0,2.0,ca. 214 - 212 v.Chr.,Entwurf eines Pachtvertrages,0,0
+4005,bgu.14.2389,bgu,col:bgu,Herakleopolites,-72.0,0.0,9. Nov. - 8. Dez. 72 v.Chr.,Afterpachtvertrag,0,0
+4110,sb.16.12373,sb,col:sb,Arsinoites,-158.0,0.0,5. Aug. 158 v.Chr.,Bodenpachtvertrag,0,0
+4205,4205,p.iand.zen,col:p.iand.zen,Arsinoites,-256.0,0.0,ca. 256 v.Chr.,Pachtvertrag Zenons mit vier Ägyptern über 100 Aruren δωρεά -Landes: Neuedition ,0,0
+4209,sb.14.11307,sb,col:sb,Arsinoites,-234.0,0.0,19. Dez. 234 v.Chr. (Jahr unsicher),Pachtzinszahlung in Weizen,0,0
+4311,sb.14.12101,sb,col:sb,Arsinoites,-165.0,0.0,22. Juli 165 v.Chr. (Jahr unsicher),Pachtzinsquittung,0,0
+4344,sb.12.11061,sb,col:sb,Oxyrhynchites,-218.0,0.0,218 v.Chr.,Klerospachtvertrag,1,0
+4547,bgu.6.1263tripl,bgu,col:bgu,Oxyrhynchites,-215.0,1.0,215 - 214 v.Chr.,Pachtvertrag,0,0
+4548,bgu.6.1265,bgu,col:bgu,Oxyrhynchites,-214.0,1.0,214 - 213 v.Chr.,Pachtzinsquittung nebst Gewährleistung des Verpächters,0,0
+4549,bgu.6.1267,bgu,col:bgu,Oxyrhynchites,-286.0,1.0,vor 286 - 285 v.Chr. (?),Pachtvertrag,0,0
+4550,bgu.14.2388,bgu,col:bgu,Oxyrhynchites,-191.0,0.0,7. Juli - 5. Aug. 191 v.Chr.,Pachtvertrag,1,0
+4893,bgu.8.1814,bgu,col:bgu,Herakleopolites,-61.0,1.0,61 - 60 v.Chr.,Eingabe an Paniskos,0,0
+40944,p.prag.1.37,p.prag,col:p.prag,Arsinoites,466.0,0.0,14. Jan. 466,Affitto di terreno,0,0
+40961,cpr.8.61,cpr,col:cpr,Arsinoites,546.0,0.0,27. März - 25. Apr. 546,Miete einer Heu-Scheune,0,0
+40988,sb.6.9293,sb,col:sb,Arsinoites,573.0,0.0,28. Juni 573,Pachtvertrag über Saatland,0,0
+40989,p.ross.georg.3.32,p.ross.georg,col:p.ross.georg,Arsinoites,504.0,0.0,12. Sept. 504,Pachtung eines Landstücks,0,0
+40990,p.ross.georg.3.39,p.ross.georg,col:p.ross.georg,Arsinoites,584.0,0.0,27. Juni 584,Fragment einer Urkunde mit Erwähnung der Kündigung einer Landpacht durch den Ver,0,0
+40993,p.ross.georg.3.51,p.ross.georg,col:p.ross.georg,Arsinoites,630.0,0.0,25. Febr. - 26. März 630,Pachtvertrag über Rebenland,0,0
+41000,sb.18.13885,sb,col:sb,Arsinoites,547.0,0.0,10. Sept. 547 (Jahr unsicher),Bodenpacht,0,0
+41021,41021,p.lond,col:p.lond,Arsinoites,595.0,0.0,8. Juni 595,keiner,0,0
+41037,bgu.2.364,bgu,col:bgu,Arsinoites,553.0,0.0,11. Sept. 553,keiner,0,0
+41055,bgu.1.303,bgu,col:bgu,Arsinoites,586.0,0.0,22. Juni 586,keiner,0,0
+41299,p.bodl.1.37,p.bodl,col:p.bodl,Arsinoites,600.0,0.0,7. März 600,Lease of a Hayloft,0,0
+41311,sb.8.9777,sb,col:sb,Arsinoites,598.0,0.0,1. Jan. 598,Pachtvertrag,0,0
+41313,41313,sb,gehört zum iustus - archiv,Arsinoites,621.0,0.0,29. Mai 621,Pachtung eines Obstgartens,0,0
+41539,p.koeln.8.345,p.koeln,col:p.koeln,Arsinoites,-230.0,1.0,230 - 229 v.Chr.,"Erklärung unter Eid, Kleruchenland gepachtet zu haben",0,0
+41560,sb.22.15545,sb,col:sb,Arsinoites,-146.0,0.0,18. Apr. 146 v.Chr. (Monat und Tag unsic,Eingabe an einen Epimeleten wegen der Erhebung von überhöhtem Pachtzins,0,0
+41646,sb.22.15868,sb,col:sb,Arsinoites,231.0,1.0,231 - 232,Quittung über Teilpachtzins,0,0
+41682,sb.22.15837,sb,col:sb,Arsinoites,308.0,0.0,31. Mai 308,Pachtzinsquittung,0,0
+41683,sb.22.15838,sb,col:sb,Arsinoites,309.0,0.0,309,Pachtzinsquittung,0,0
+41807,41807,sb,col:sb,Arsinoites,82.0,0.0,25. Febr. - 26. März 82,Zwei Pachtzinsquittungen,0,0
+41814,psi.15.1531,psi,gehört zum laches - archiv,Arsinoites,194.0,1.0,194 - 195 (?),Affitto di terreno,0,0
+43116,p.bingen.59,p.bingen,archiv des grapheions von tebtynis,Arsinoites,33.0,0.0,22. Sept. 33 (Tag unsicher),A Lease of Land from the Tebtunis Grapheion Archive,0,0
+43188,sb.22.15346,sb,col:sb,Arsinoites,88.0,1.0,88 - 89,Pacht der Olivenernte,0,0
+43226,sb.22.15729,sb,col:sb,Arsinoites,639.0,0.0,13. Juli 639,Bodenpacht,0,0
+44412,p.lips.2.129,p.lips,col:p.lips,Arsinoites,8.0,0.0,6. Mai 8,Pachtvertrag,0,0
+44416,p.lips.2.139,p.lips,col:p.lips,Arsinoites,121.0,0.0,17. März 121,Beendigung einer Pacht,0,0
+44423,p.lips.2.148,p.lips,col:p.lips,Arsinoites,192.0,0.0,25. Juli 192,Entwurf zu einem Pachtvertrag,0,0
+44546,44546b,p.louvre,col:p.louvre,Arsinoites,156.0,0.0,8. Juli 156,Ein Rundschreiben des M. Sempronius Liberalis zur Verpachtung  von ὑπόλογος γῆ,0,0
+44628,p.polit.jud.12,p.polit.jud,col:p.polit.jud,Herakleopolites,-135.0,0.0,6. Juli 135 v.Chr.,An die Archonten wegen Pachtzins,0,0
+44733,p.diosk.18,p.diosk,col:p.diosk,Herakleopolites,-145.0,0.0,14. Nov. 145 v.Chr.,Pachtvertrag über einen Garten,0,0
+44825,p.batav.3,p.batav,col:p.batav,Upper_Egypt_Thebaid,-109.0,0.0,20. Okt. 109 v.Chr.,"Bail à ferme de la terre ""La Pointe""",0,0
+45292,p.oxy.1.103,p.oxy,gehört zum leonides - archiv,Oxyrhynchites,316.0,0.0,13. Okt. 316,Lease of Land,0,0
+45341,p.stras.8.704,p.stras,col:p.stras,Arsinoites,82.0,1.0,82 - 83,Location de terres,0,0
+47137,p.michael.22,p.michael,col:p.michael,Arsinoites,291.0,0.0,10. Okt. 291 (Tag unsicher),Lease of three cows,0,0
+47247,bgu.17.2675,bgu,gehört zum taurinos - archiv,Hermopolites,481.0,0.0,15. Sept. 481,Bodenpachtangebot,0,0
+47248,bgu.17.2676,bgu,gehört zum taurinos - archiv,Hermopolites,500.0,0.0,6. Jan. 500 (Jahr unsicher),Bodenpachtangebot,0,0
+47259,p.coll.youtie.2.89,p.coll.youtie,col:p.coll.youtie,Hermopolites,485.0,0.0,28. Juni 485,Contrat byzantin d’Hermoupolis,0,0
+47291,p.heid.8.413,p.heid,col:p.heid,Herakleopolites,-179.0,0.0,6. Juli 179 v.Chr.,Zeugenaussage,0,0
+47335,47335,p.gen,col:p.gen,Arsinoites,616.0,0.0,9. Juni 616,Contrat de location d'un terrain,0,0
+47554,p.lips.2.137,p.lips,gehört zum apollonios - archiv,Upper_Egypt_Thebaid,117.0,1.0,117 - 118,Pachtangebot auf Staatsland,0,0
+48931,p.oxy.67.4615,p.oxy,col:p.oxy,Oxyrhynchites,505.0,0.0,3. Sept. 505,Lease of Land,0,0
+5098,p.frankf.3,p.frankf,col:p.frankf,Oxyrhynchites,-212.0,0.0,nach 25. - 31. Mai 212 v.Chr.,Fragmente von Urkunden,0,0
+5110,p.freib.3.21,p.freib,col:p.freib,Arsinoites,-178.0,0.0,19. Sept. 178 v.Chr.,Urkundenfragmente einer Abschriftenrolle aus dem Dorfarchiv von Philadelphia,0,1
+5111,p.freib.3.22,p.freib,col:p.freib,Arsinoites,-178.0,0.0,20. Sept. 178 v.Chr.,Urkundenfragmente einer Abschriftenrolle aus dem Dorfarchiv von Philadelphia,0,1
+5112,p.freib.3.23,p.freib,col:p.freib,Arsinoites,-178.0,0.0,2. Sept. - 1. Okt. 178 v.Chr. (Monat uns,Urkundenfragmente einer Abschriftenrolle aus dem Dorfarchiv von Philadelphia,0,0
+5113,p.freib.3.24,p.freib,col:p.freib,Arsinoites,-178.0,0.0,2. Sept. - 1. Okt. 178 v.Chr. (Monat uns,Urkundenfragmente einer Abschriftenrolle aus dem Dorfarchiv von Philadelphia,0,0
+5114,p.freib.3.25,p.freib,col:p.freib,Arsinoites,-178.0,0.0,2. Sept. - 1. Okt. 178 v.Chr. (Monat uns,Urkundenfragmente einer Abschriftenrolle aus dem Dorfarchiv von Philadelphia,0,1
+5123,p.freib.3.35,p.freib,col:p.freib,Arsinoites,-177.0,1.0,vor 177 - 176 v.Chr.,keiner,1,0
+5219,p.hib.2.263,p.hib,col:p.hib,Unknown,-225.0,0.0,ca. 225 v.Chr.,Contract of Lease,0,0
+5254,p.oxy.14.1628,p.oxy,col:p.oxy,Oxyrhynchites,-73.0,0.0,24. Okt. 73 v.Chr.,Lease of Catoecic Land,0,0
+5255,p.oxy.14.1629,p.oxy,col:p.oxy,Oxyrhynchites,-44.0,0.0,26. Juli 44 v.Chr.,Lease of Catoecic Land,0,0
+5262,p.rain.cent.40,p.rain.cent,col:p.rain.cent,Herakleopolites,-223.0,0.0,20. Jan. 223 v.Chr. (Jahr unsicher),Amtliche Korrespondenz über staatliche Landpacht: I,0,0
+5263,p.rain.cent.41,p.rain.cent,col:p.rain.cent,Herakleopolites,-223.0,0.0,22. Jan. 223 v.Chr. (Jahr unsicher),Amtliche Korrespondenz über staatliche Landpacht: II,0,0
+5301,p.ryl.4.583,p.ryl,col:p.ryl,Arsinoites,-170.0,0.0,12. Nov. 170 v.Chr.,Lease of a Vineyard,0,0
+5323,p.tebt.3.1.714,p.tebt,col:p.tebt,Unknown,-181.0,0.0,6. Mai 181 v.Chr. (Jahr unsicher),Letter concerning Release of Crops,0,0
+5340,p.tebt.3.1.737,p.tebt,col:p.tebt,Arsinoites,-136.0,0.0,ca. 136 v.Chr.,Application of Priests for Land,0,0
+5390,p.tebt.3.1.807,p.tebt,col:p.tebt,Arsinoites,-152.0,1.0,152 - 151 v.Chr.,Application for Lease of Crown Land,0,0
+5454,p.tebt.3.2.918,p.tebt,col:p.tebt,Arsinoites,-176.0,0.0,3. Apr. 176 v.Chr. (Jahr unsicher),Document concerning a Lease of Land,0,0
+5578,psi.10.1097,psi,col:psi,Oxyrhynchites,-54.0,1.0,54 - 53 v.Chr.,Contratto d’affitto,0,0
+5579,psi.10.1098,psi,col:psi,Arsinoites,-51.0,0.0,29. Aug. 51 v.Chr.,Affitto di terreno,1,0
+5601,p.genova.3.108,p.genova,col:p.genova,Arsinoites,-229.0,1.0,nach 229 - 228 v.Chr.,Abbozzo di petizione al re da parte di Demetrios ed Asklepiades,0,0
+5656,sb.3.6303,sb,col:sb,Oxyrhynchites,-216.0,1.0,216 - 215 v.Chr.,Pachtvertrag,0,0
+5683,sb.3.7188,sb,col:sb,Arsinoites,-154.0,0.0,31. Okt. - 29. Nov. 154 v.Chr.,Vertrag über Verpachtung von Gartenland,0,0
+5703,sb.5.7632,sb,col:sb,Hermopolites,-159.0,0.0,21. Dez. 159 v.Chr.,Urkundenfragment [Klerosverpachtung?] (Doppelurkunde),0,0
+5725,sb.6.9092,sb,col:sb,Oxyrhynchites,-73.0,0.0,10. Okt. - 8. Nov. 73 v.Chr.,Pachtvertrag (?) über Katökenland,0,0
+5789,sb.6.9612,sb,col:sb,Arsinoites,-88.0,1.0,88 - 87 v.Chr. (?),"Pachtvertrag, geschlossen von 4 Πέρσαι τῆς ἐπιγονῆς mit dem Vorsteher der Landes",0,0
+5848,p.eleph.14,p.eleph,archiv des praktors milon,Upper_Egypt_Thebaid,-223.0,1.0,223 - 222 v.Chr.,Amtliche Pacht- und Auktionsordnung,0,0
+5853,p.eleph.20,p.eleph,archiv des praktors milon,Upper_Egypt_Thebaid,-223.0,1.0,13. Dez. 223 - 222 v.Chr.,Pachtangebot des Xenon,0,0
+5854,p.eleph.21,p.eleph,archiv des praktors milon,Upper_Egypt_Thebaid,-223.0,0.0,22. Dez. 223 v.Chr.,Pachtangebot,0,0
+51670,p.cair.isid.74dupl,p.cair.isid,col:p.cair.isid,Arsinoites,315.0,0.0,27. Dez. 315,Petition to a Praeses of Aegyptus Herculia,0,0
+69754,bgu.17.2682,bgu,col:bgu,Hermopolites,481.0,0.0,29. Aug. - 27. Sept. 481,Pachtvertrag über Rebenland,0,0
+69756,bgu.17.2685,bgu,col:bgu,Hermopolites,585.0,0.0,13. Aug. 585,Bodenpachtvertrag,0,0
+69767,bgu.17.2696,bgu,col:bgu,Hermopolites,616.0,0.0,27. Mai 616,Arbeitsvertrag in Form einer Pacht,0,0
+7559,p.petr.3.104,p.petr,col:p.petr,Arsinoites,-244.0,1.0,244 - 243 v.Chr.,Confiscated Farms,0,0
+7560,p.petr.3.105,p.petr,col:p.petr,Arsinoites,-244.0,1.0,244 - 243 v.Chr.,Confiscated Farms,0,0
+7561,p.petr.3.106v,p.petr,col:p.petr,Arsinoites,-244.0,1.0,244 - 243 v.Chr. (?),Confiscated Farms,0,0
+7752,p.tebt.3.1.815,p.tebt,col:p.tebt,Arsinoites,-223.0,1.0,223 - 222 v.Chr.,List of Abstracts of Contracts,0,0
+7755,cpr.18.32,cpr,col:cpr,Arsinoites,-232.0,1.0,232 - 231 v.Chr. (?),Pachtvertrag,0,0
+7761,cpr.18.3,cpr,col:cpr,Arsinoites,-231.0,0.0,18. Mai - 16. Juni 231 v.Chr. (Jahr unsi,Pachtvertrag,1,0
+7789,cpr.18.2,cpr,col:cpr,Arsinoites,-231.0,0.0,18. Mai - 16. Juni 231 v.Chr. (Jahr unsi,Pachtvertrag,1,0
+7793,cpr.18.7,cpr,col:cpr,Arsinoites,-231.0,0.0,18. Mai - 16. Juni 231 v.Chr. (Jahr unsi,Pacht eines Weingartens,0,0
+7796,cpr.18.10,cpr,col:cpr,Arsinoites,-231.0,0.0,18. Mai - 16. Juni 231 v.Chr. (Jahr unsi,Quittung für die Vorauszahlung von Pachtzins,0,0
+7797,cpr.18.11,cpr,col:cpr,Arsinoites,-231.0,0.0,18. Mai - 16. Juni 231 v.Chr. (Jahr unsi,Pachtvertrag über Gartenland,0,0
+7800,cpr.18.15,cpr,col:cpr,Arsinoites,-231.0,0.0,18. Mai - 16. Juni 231 v.Chr. (Jahr unsi,Pachtvertrag,0,0
+7802,cpr.18.19,cpr,col:cpr,Arsinoites,-231.0,0.0,18. Mai - 16. Juni 231 v.Chr. (Jahr unsi,Pachtvertrag,0,0
+7809,cpr.18.33,cpr,col:cpr,Arsinoites,-232.0,1.0,232 - 231 v.Chr. (?),Pachtvertrag,1,0
+7822,p.hib.1.91,p.hib,col:p.hib,Oxyrhynchites,-244.0,1.0,244 - 243 v.Chr.,Lease of Land,0,0
+7903,7903,p.sorb,archiv des nomarchen aristarchos,Arsinoites,-248.0,0.0,27. Apr. 248 v.Chr.,Bail de terre avec serment royal,0,0
+70188,70188,cpr,col:cpr,Hermopolites,496.0,0.0,12. Nov. 496,Fragment einer Pacht- oder Mieturkunde,0,0
+70344,cpr.24.26,cpr,col:cpr,Arsinoites,602.0,1.0,ca. Juni 602 - Juni 603,Pachtvertrag über Getreideland mit Nennung des Flavius Strategios Paneuphemos,0,0
+702461,702461,p.oxy,col:p.oxy,Oxyrhynchites,227.0,1.0,227 - 228,Lease of irrigation works,0,0
+702465,702465,p.oxy,col:p.oxy,Oxyrhynchites,437.0,0.0,3. Apr. 437 (Jahr unsicher),Lease of land,0,0
+702466,702466,p.oxy,col:p.oxy,Oxyrhynchites,437.0,0.0,3. Juli 437,Lease of land,1,0
+702467,702467,p.oxy,col:p.oxy,Oxyrhynchites,437.0,1.0,437 - 438,Lease of land,0,1
+702472,702472,p.oxy,col:p.oxy,Oxyrhynchites,474.0,0.0,27. Sept. 474,Lease of land,0,1
+702473,702473,p.oxy,col:p.oxy,Oxyrhynchites,480.0,0.0,8. Okt. 480,Lease of land,0,0
+702474,702474,p.oxy,col:p.oxy,Oxyrhynchites,493.0,0.0,10. Juni 493,Lease of land,0,0
+702542,702542,p.louvre,col:p.louvre,Hermopolites,556.0,0.0,19. Sept. 556,Pachtvertrag über Ländereien der Südkirche von Hermupolis,0,0
+703115,703115,zpe,col:zpe,Oxyrhynchites,163.0,0.0,163,Afterpachtvertrag,0,0
+703249,703249,p.trier,col:p.trier,Herakleopolites,-179.0,0.0,26. Aug. 179 v.Chr.,Prodomatischer Pachtvertrag zwischen Bakchios und Pyrrhos,0,1
+704973,704973,basp,col:basp,Arsinoites,616.0,0.0,20. Febr. 616,An Orchard Lease from the Reign of Heraclius,0,0
+73872,o.deiss.58,o.deiss,col:o.deiss,Upper_Egypt_Thebaid,-155.0,0.0,15. Sept. 155 v.Chr. (Jahr unsicher),Pachtzinsquittung,0,0
+73873,o.deiss.59,o.deiss,col:o.deiss,Unknown,70.0,0.0,16. Okt. 70,Pachtvertrag,0,0
+765546,765546,zpe,col:zpe,Arsinoites,91.0,0.0,91,Lease of a date-palm grove,0,0
+78366,p.horak.10,p.horak,col:p.horak,Hermopolites,555.0,0.0,Mai - Dez. 555,Lease of land,0,0
+78637,p.oxy.67.4594,p.oxy,col:p.oxy,Oxyrhynchites,228.0,0.0,ca. 29. Aug. - 27. Okt. 228,Lease of Land,0,0
+78674,p.oxy.68.4677,p.oxy,col:p.oxy,Oxyrhynchites,408.0,0.0,26. Sept. 408,Lease of Land,0,0
+78679,p.oxy.68.4682,p.oxy,col:p.oxy,Oxyrhynchites,421.0,0.0,9. Okt. 421 (Tag unsicher),Lease of Land (?),0,0
+78683,p.oxy.68.4687,p.oxy,col:p.oxy,Oxyrhynchites,441.0,0.0,26. Mai 441,Lease of Land,0,0
+78688,p.oxy.68.4692,p.oxy,col:p.oxy,Oxyrhynchites,453.0,0.0,31. Juli 453,Fragment of a Lease,0,0
+78713,p.paramone.18,p.paramone,col:p.paramone,Hermopolites,641.0,0.0,29. Aug. - 27. Sept. 641 (Jahr unsicher),Die römischen Kaiser als Vasallen des persischen Großkönigs. Eine Teilpacht über,0,0
+78807,p.thomas.30,p.thomas,col:p.thomas,Hermopolites,603.0,0.0,30. Aug. - 28. Sept. 603,An Early Dating by Phocas: A Hermopolite Land Lease of 603,0,0
+786141,786141,p.oxy,col:p.oxy,Oxyrhynchites,537.0,0.0,537,Lease of Land,1,0
+786148,786148,p.oxy,col:p.oxy,Oxyrhynchites,552.0,1.0,552 - 553,Lease of Land,0,0
+786154,786154,p.oxy,col:p.oxy,Oxyrhynchites,580.0,0.0,5. Nov. 580,Lease of Land,1,0
+786157,786157,p.oxy,col:p.oxy,Oxyrhynchites,583.0,0.0,24. Sept. 583,Lease of Land,0,0
+79329,sb.24.16127,sb,col:sb,Oxyrhynchites,501.0,1.0,501 - 502,Fragment einer Bodenpacht,0,0
+8225,p.hib.1.76,p.hib,col:p.hib,Oxyrhynchites,-248.0,0.0,7. Nov. 248 v.Chr.,Order for Payment,0,0
+8733,sb.10.10532,sb,col:sb,Oxyrhynchites,87.0,1.0,87 - 88,Landpachtvertrag,0,0
+8873,sb.6.9596,sb,col:sb,Arsinoites,579.0,0.0,29. Juli 579,Pachtvertrag,0,0
+8958,bgu.1.197,bgu,col:bgu,Arsinoites,17.0,0.0,14. Okt. 17,keiner,0,0
+8991,bgu.1.227,bgu,col:bgu,Arsinoites,151.0,0.0,5. Aug. 151,keiner,0,0
+80724,80724,p.oxy,col:p.oxy,Oxyrhynchites,127.0,0.0,15. Aug. 127,Lease of Land,1,0
+80730,80730,p.oxy,col:p.oxy,Oxyrhynchites,202.0,0.0,29. Sept. 202 (Tag unsicher),Lease of Land,1,0
+80732,80732,p.oxy,col:p.oxy,Oxyrhynchites,296.0,0.0,26. Okt. 296,Lease of Land,0,0
+80738,80738,p.oxy,col:p.oxy,Oxyrhynchites,341.0,0.0,19. Okt. 341,Lease of Land,0,0
+869386,869386,p.berl.monte,col:p.berl.monte,Arsinoites,202.0,0.0,5. Apr. 202,Pachtzinsquittung,0,0
+88780,88780,p.louvre,col:p.louvre,Arsinoites,159.0,0.0,1. Jan. 159,Angebot auf Pacht des Ölvertriebs,0,0
+9258,bgu.2.606,bgu,col:bgu,Arsinoites,306.0,0.0,15. März 306,keiner,0,0
+9283,bgu.2.644,bgu,col:bgu,Arsinoites,69.0,0.0,12. Sept. 69,keiner,0,0
+9308,bgu.3.708,bgu,col:bgu,Arsinoites,165.0,0.0,29. Juni 165,keiner,0,0
+9417,bgu.3.920,bgu,col:bgu,Arsinoites,212.0,0.0,6. Aug. 212,keiner,0,0
+9471,bgu.9.1900,bgu,col:bgu,Arsinoites,197.0,2.0,ca. 196 - 198,Liste von Pachtgenossenschaften von γεωργοί,0,0
+9476,bgu.7.1570,bgu,col:bgu,Arsinoites,90.0,1.0,90 - 91,Bericht über den Natural - Pachtzins der γῆ προσόδου von Philadelphia und die Rü,0,0
+9528,bgu.7.1645,bgu,col:bgu,Arsinoites,245.0,0.0,29. Aug. - 26. Dez. 245,Afterpachtangebot auf zwangsweise gepachtetes Staatsland,0,0
+9543,bgu.7.1665,bgu,col:bgu,Arsinoites,248.0,0.0,18. Juni 248,Quittung über Naturalzins aus Privatpacht,0,0
+9572,bgu.11.2036,bgu,col:bgu,Arsinoites,162.0,1.0,27. Dez. 162 - 25. Jan. 163,Pachtvertrag über Staatsland,0,0
+9573,bgu.11.2039,bgu,col:bgu,Arsinoites,211.0,0.0,26. Jan. - 24. Febr. 211,Quittung über Pachtzins,0,0
+9574,bgu.11.2040,bgu,col:bgu,Arsinoites,223.0,0.0,25. Juni 223,Quittung über Pachtzins,0,0
+9611,bgu.11.2101coli,bgu,col:bgu,Arsinoites,209.0,0.0,26. Jan. - 24. Febr. 209,Zwei Deklarationen von überflutetem Land,0,0
+9623,bgu.11.2123,bgu,col:bgu,Arsinoites,85.0,0.0,29. Sept. 85,Pachtangebot auf Land,0,0
+901307,901307,p.messeri,col:p.messeri,Arsinoites,212.0,0.0,28. Jan. 212,Lease of shore land,1,0
+91713,91713,bgu,gehört zum taurinos - archiv,Hermopolites,488.0,0.0,1. Mai 488 (Jahr unsicher),Pachtvertrag,1,0
+91716,91716,bgu,gehört zum taurinos - archiv,Hermopolites,508.0,0.0,508 (?),Pachtvertrag,0,0
+91717,91717,bgu,col:bgu,Hermopolites,528.0,0.0,27. Sept. 528,Pachtvertrag,1,0
+91718,91718,bgu,col:bgu,Hermopolites,533.0,0.0,29. Apr. 533,Pachtvertrag,0,0
+91719,91719,bgu,col:bgu,Hermopolites,559.0,1.0,559 - 560,Pachtvertrag,1,0
+91726,91726,bgu,col:bgu,Hermopolites,500.0,0.0,12. Nov. 500,Pacht einer Ölpresse,0,0
+91732,91732,bgu,col:bgu,Hermopolites,568.0,1.0,568 - 569 (?),Mietvertrag,0,0
+957675,957675,p.cair.mich,col:p.cair.mich,Arsinoites,126.0,0.0,3. Juli 126,Offer to Lease Land,0,0
+957698,957698,p.cair.mich,col:p.cair.mich,Arsinoites,192.0,0.0,25. Juni - 28. Aug. 192 (Tag und Monat u,Offer to Lease Grain Land,0,0
+969594,969594,zpe,col:zpe,Arsinoites,141.0,0.0,141,A Lease of a Palm Grove in Duplicate,0,0
+97065,97065,sb,col:sb,Arsinoites,92.0,0.0,31. März 92,Zwei Pachtzinsquittungen,0,0
+97143,97143,sb,col:sb,Hermopolites,332.0,0.0,332,Bodenpacht,0,0
+97152,97152,sb,col:sb,Arsinoites,62.0,0.0,4. Sept. 62 (Jahr unsicher),Weingarten-Teilpacht,0,0
+978740,978740,p.louvre,col:p.louvre,Arsinoites,-120.0,0.0,120 v.Chr.,Fragment eines ptolemäischen Pachtvertrages,0,0
+978755,978755,p.louvre,col:p.louvre,Unknown,377.0,0.0,377,Pachtvertrag,0,0
+981663,981663,basp,col:basp,Arsinoites,92.0,0.0,29. Mai 92,Sublease of Public Land (?),0,0
+981685,981685,basp,col:basp,Hermopolites,593.0,0.0,25. Juli - 12. Aug. 593,Lease of a Vineyard,0,0
+997962,997962,bgu,col:bgu,Hermopolites,556.0,1.0,556 - 557,Bail Agricole,0,1
+998114,998114,ddbdp,col:ddbdp,Arsinoites,592.0,0.0,24. Febr. 592,Ein neuer Teilpachtvertrag aus dem spätantiken Ägypten,0,0
