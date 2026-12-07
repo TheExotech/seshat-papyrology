@@ -1,0 +1,26 @@
+Subject: Two unrecognized source identifications in Oxyrhynchus papyri (P.Oxy. LIII 3703 = DCLP 64760; P.Oxy. III 468 = DCLP 64017)
+
+Dear DCLP / HGV / ZPE Editorial Team,
+
+While cross-indexing DCLP EpiDoc XML texts against Greek literary corpora (First1KGreek and Perseus) and checking prior literature (P.Oxy., MP3, CPP, Marganne, LDAB), two previously unattributed Oxyrhynchus fragments showed tight multi-line correspondences that appear unrecorded in current editions and databases:
+
+1. P.Oxy. LIII 3703 (DCLP 64760, MP3 02548.010, CPP 0383) and Demosthenes, Or. 8.73-75
+Edited by M. W. Haslam (1986) as "Rhetorical declamation?" (with a tentative Sphacteria suggestion by P. J. Parsons), lines 3-10 follow the exact clause order of Timotheus' 357 BCE Euboean speech in Demosthenes, On the Chersonese (Or. 8.73-75):
+- l. 3: [ὑ]μεῖν ἐδημ[ηγόρησε] (~ 8.73 ἐν ὑμῖν ἐδημηγόρησεν)
+- l. 4: [Θη]βαῖοι (~ Θηβαῖοι; settles Haslam's app. crit. against [βέ]βαιοι and rules out Sphacteria)
+- l. 6: [Θηβ]αίους ἔχοντες ἐν νήσωι τί χρήσας καὶ τί (~ 8.74 Θηβαίους ἔχοντες ἐν νήσῳ, τί χρήσεσθε καὶ τί δεῖ ποιεῖν;)
+- l. 7: [τ]ὴν θάλατ'ταν τριήρων οὐκ ἀναστήσεται ἤ[δη] (~ τὴν θάλατταν ... τριήρων; οὐκ ἀναστάντες ἤδη πορεύσεσθ'; cf. Hermogenes, Peri Ideon 2.7.2 οὐκ ἀναστήσεσθε;)
+- ll. 8-10: καθέλκεσθαι τὰς ναῦς. οὐκουν εἶπέ<ν> μοι / ]σποιησαν[.]ε ὑμεῖς ἐκ τῶν ἀμφοτέρων / ]επραθη (~ 8.74-75 οὐ καθέλξετε τὰς ναῦς; οὐκοῦν εἶπε μὲν ... ἐποιήσατε δ' ὑμεῖς· ἐκ δὲ τούτων ἀμφοτέρων τὸ πρᾶγμ' ἐπράχθη).
+Seven wording shifts show this is a 5th-century CE rhetorical paraphrase or school declamation rather than a straight copy of Or. 8, yet the sequential match removes the Sphacteria hypothesis and resolves line 4.
+
+2. P.Oxy. III 468 (DCLP 64017, MP3 02360.000, Marganne 133) and Hippocrates, De natura hominis 12
+Cataloged since Grenfell and Hunt (1903) simply as an anonymous medical fragment on dysuria, lines 1-6 adapt Hippocrates' pediatric bladder-stone etiology (Nat. hom. 12) to pediatric dysuria (οἱ παῖδες δυσουροῦσιν), converting Ionic ἡμερέων into Attic (ἐπειδὴ ἄνθρωπος τῇ πρώτῃ τῶν ἡμερῶν θερμότατος). Crucially, the papyrus drops Hippocrates' innate-heat qualifier (τῷ ἐμφύτῳ), preserving an independent 3rd-century CE witness to the exact unqualified interpretation attacked by Galen in In Hippocratis De natura hominis 2.12 (ἁπλῶς τῶν λεγόντων θερμότατον, ἄνευ διορισμοῦ, τῇ πρώτῃ τῶν ἡμερῶν εἶναι τὸν ἄνθρωπον). Lines 9-12 on sea-watered wine (τεθαλασσωμένος: useful for κοιλίας ὑποφορά, unsuitable for οὔρησις) also match the dietetic doctrine in Dioscorides, MM 5.6.3 (εὐκοίλιος vs diuretic) and Galen, In Hipp. De victu acut. 4.1, 4.3.
+
+3. Ephemeris note on P.Narm. 2006 22 (DDB 128764, "II-III")
+PyEphem computation across 100 BCE - 500 CE (and inside 101-300 CE, minimax error 15.36 deg on 148-01-01 CE) confirms zero astronomical solutions for Saturn = Taurus, Mars = Leo, Mercury = Sagittarius, and [Jupiter/Venus/Sun/Moon] = Pisces, quantitatively supporting Nachtergael's HGV query Schultext (?).
+
+Full diplomatic tables, corpus rarity data, and reproducible code are available at:
+https://github.com/TheExotech/seshat-papyrology
+
+With best regards,
+Andrei Tsygankov

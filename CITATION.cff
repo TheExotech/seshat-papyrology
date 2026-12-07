@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "If you reference these concordances, metadata notes, or scripts, please cite this repository as below."
-title: "Seshat Papyrology: Cross-Collection Concordances and Dossier Notes across papyri/idp.data"
+message: "If you reference these identifications, concordances, or scripts, please cite this repository as below."
+title: "Seshat Papyrology: Cross-Collection Concordances and Literary Identifications in papyri/idp.data"
 authors:
   - family-names: Tsygankov
     given-names: Andrei
-version: 1.0.0
-date-released: 2026-12-06
+version: 2.0.0
+date-released: 2026-12-07
 license: CC-BY-4.0
 url: "https://github.com/TheExotech/seshat-papyrology"
 repository-code: "https://github.com/TheExotech/seshat-papyrology"
@@ -13,17 +13,20 @@ keywords:
   - papyrology
   - digital-humanities
   - ancient-egypt
+  - dclp
+  - oxyrhynchus
   - epidoc
-  - hgv
-  - trismegistos
-  - prosopography
+  - hippocrates
+  - demosthenes
+  - archaeoastronomy
 abstract: >-
-  Cross-collection lexical indexing and philological verification across 67,965
-  documentary papyri and ostraca in papyri/idp.data, documenting three unrecorded
-  correspondences: (1) a parallel/duplicate wine-delivery order and mutual
-  restoration between SB I 4905 (TM 33947) and Stud.Pal. VIII 1110 (TM 38052);
-  (2) a six-ostracon Tiberian tax-receipt dossier of Psemenophis son of Pikos
-  (25-32 CE) assigning O.Camb. 52 (TM 73531) and O.Minor A 2 (TM 74985) to Thebes
-  and narrowing O.Ont.Mus. II 78 (TM 75095) to ca. 29-32 CE; and (3) an onomastic-
-  cluster provenance and date note for BGU II 533 (TM 28176) connecting it to
-  Syron Kome / Ptolemais Hormu (ca. 160-190 CE).
+  Cross-collection lexical indexing and philological verification across 14,843 DCLP
+  literary papyri, 67,965 DDbDP documentary texts, and 1,940 Ancient Greek literary
+  editions (33.7M words). Documents six verified findings: (1) P.Oxy. LIII 3703
+  (DCLP 64760) as a declamatory paraphrase of Demosthenes Or. 8.73-75 resolving the
+  line 4 crux [The]baioi; (2) P.Oxy. III 468 (DCLP 64017) as an Atticized adaptation
+  of Hippocrates De natura hominis 12 witnessing the unqualified tradition critiqued
+  in Galen 2.12, with Dioscorides MM 5.6.3 wine doctrine; (3) PyEphem falsification
+  of P.Narm. 2006 22 (DDB 128764) as a school horoscope; (4) parallel/duplicate wine
+  order SB I 4905 and Stud.Pal. VIII 1110; (5) six-ostracon Tiberian dossier of
+  Psemenophis son of Pikos; and (6) onomastic provenance note on BGU II 533.

@@ -1,30 +1,40 @@
 # Evaluation Notes and Certainty Review
 
 **Author:** Andrei Tsygankov  
-**Checked against:** `HGV_meta_EpiDoc`, `DDB_EpiDoc_XML`, `Biblio`, Trismegistos (`trismegistos.org`), Papyri.info, PapPal.info, BerlPap (`berlpap.smb.museum`), and Louvre online collections (`collections.louvre.fr`).
+**Checked against:** `DCLP`, `HGV_meta_EpiDoc`, `DDB_EpiDoc_XML`, `Biblio`, Trismegistos (`trismegistos.org`), Papyri.info, CEDOPAL `MP3`, `CPP`, Marganne (1981), *P.Oxy.* III (1903) and LIII (1986) on Archive.org, PapPal.info, BerlPap (`berlpap.smb.museum`), and Louvre online collections (`collections.louvre.fr`).
 
-Not all three items carry the same level of certainty, and it helps editors to separate near-certain textual matches from probabilistic inferences.
-
----
-
-## 1. `SB I 4905` (TM 33947) and `Stud.Pal. VIII 1110` (TM 38052)
-
-- **Strength:** Strongest item in the set (near-certain textual match).
-- **Basis:** All five lines share the exact same sender (`Κοσμᾶς`), recipient (`Θετουοῖ` / `Θ[gap:4c]`), beneficiary (`Γε[ροντίῳ]` / `Γ[gap]`), title (`περιχύτῃ τοῦ βαλανείου`), formula (`ἀπὸ συνηθείας`), indiction (`θ`), quantity (`οἴνου κούρια ϛ μόνα`), and month (`Φαμενώθ`). Across 67,965 DDbDP texts, `Θετουοῖ` appears only in `SB I 4905`.
-- **Open Question:** Neither `Paris, Louvre AF 6580` nor `Stud.Pal. VIII 1110` currently has digitized photography available in `collections.louvre.fr` or HGV. Because Carl Wessely published Louvre papyri alongside Vienna papyri in *SPP* VIII, checking the physical inventory of `Stud.Pal. VIII 1110` is needed to confirm whether `TM 38052` is a duplicate edition of `Louvre AF 6580` (`TM 33947`) or a second contemporary copy.
+The six findings in this repository carry distinct certainty tiers and editorial scopes.
 
 ---
 
-## 2. Tiberian Dossier of `Ψεμενῶφις Πικῶτος` (25 to 32 CE)
+## Part I: Literary, Medical, and Astronomical Studies (`v2.0.0`)
 
-- **Strength:** Solid prosopographical and formulaic link across six ostraca.
-- **Basis:** Searching all 67,965 DDbDP texts turns up only 14 occurrences of `Ψεμενῶφις` in total. Six belong to `Ψεμενῶφις Πικῶτος` under Tiberius (`O.Bodl. II 1978`, `O.Camb. 52`, `O.Bodl. II 1049`, `O.Bodl. II 1050`, `O.Minor A 2`, `O.Ont.Mus. II 78`). Four already have a secure Theban provenance, while `O.Camb. 52` (TM 73531) and `O.Minor A 2` (TM 74985) are still listed as `unbekannt` in HGV, and `O.Ont.Mus. II 78` (TM 75095) carries the full reign span `14-37 CE`.
-- **Caveat:** *Trismegistos People* (`trismegistos.org/person`) requires an institutional login, so it could not be checked from public records whether an internal `TM_Per` entry already links these attestations. Even if so, public HGV and Papyri.info metadata have not yet been updated for provenance, date narrowing, or archive grouping.
+### 1. `P.Oxy. LIII 3703` (`DCLP 64760`) and Demosthenes, *Or.* 8.73-75 (Study 4)
+- **Strength:** High philological certainty for source dependence; important classification caveat.
+- **Basis:** Lines 3 to 10 preserve seven consecutive clauses matching Demosthenes *On the Chersonese* (*Or.* 8.73-75) in sequence (`ἐδημηγόρησε`, `[Θη]βαῖοι`, `ἔχοντες ἐν νήσωι`, `τὴν θάλατταν τριήρων`, `καθέλκεσθαι τὰς ναῦς`, `ὑμεῖς ἐκ τῶν ἀμφοτέρων`, `ἐπρά[χ]θη`). Across 33.7 million words of surviving Greek literature, `νησω + τριηρων` returns only 6 chunks, with Demosthenes *Or.* 8.74 as the sole Attic orator match.
+- **Caveat:** Seven cumulative divergences (`τί χρήσας` vs `τί χρήσεσθε`, omitted vocative, `ἀναστήσεται` vs `ἀναστάντες ... πορεύσεσθ'`, infinitive `καθέλκεσθαι`, `εἶπέν μοι`, `ἐπράθη`) show this is a late-antique rhetorical paraphrase or school declamation (*melete*), not a straight manuscript copy of *Or.* 8. Even so, it resolves Haslam's line 4 crux (`[Θη]βαῖοι` over `[βέ]βαιοι`) and refutes the Sphacteria hypothesis.
+
+### 2. `P.Oxy. III 468` (`DCLP 64017`) and Hippocrates *De natura hominis* 12 (Study 5)
+- **Strength:** High certainty for Hippocratic adaptation and Galenic doctrinal link; doctrinal (not verbatim) parallel for Dioscorides.
+- **Basis:** `ἄνθρωπος τῇ πρώτῃ τῶν ἡμερῶν θερμότατος` occurs across 1.35 million Greek chunks only in Hippocrates *Nat. hom.* 12 and Galen *In Hipp. De nat. hom.* 2.12. Crucially, the papyrus transfers the pediatric stone argument to dysuria, converts Ionic `-έων` into Attic `-ῶν`, and omits `τῷ ἐμφύτῳ`, directly instantiating the simplified view Galen 2.12 refutes.
+- **Caveat:** Lines 9 to 12 on *tethalassomenos* wine share doctrine and contrast (*purging belly vs unsuitability for urination*) with Dioscorides *MM* 5.6.3 and Galen *In Hipp. De victu acut.* 4.1, 4.3, rather than quoting them verbatim.
+
+### 3. `P.Narm. 2006 22` (`DDB 128764`) Ephemeris Audit (Study 6)
+- **Strength:** High mathematical certainty inside `100 BCE - 500 CE` and `"II - III"` (`101-300 CE`).
+- **Caveat:** A post-dated `527-12-15..16 CE` near-miss (`Jupiter = 328.38 deg` tropical, `1.62 deg` shy of Pisces) passes only under positive sidereal offsets and sits 227+ years after the `"II - III"` script.
 
 ---
 
-## 3. `BGU II 533` (`P.Berol. 7105 Ro`, TM 28176) and the `P.Petaus` Village Cluster
+## Part II: Documentary Concordances (`v1.0.0`)
 
-- **Strength:** Probabilistic provenance and date suggestion rather than a physical join.
-- **Basis:** In `BGU II 533`, three uncommon names (`Πιῶλις`, `Ἀβίλλας`, `Ἰσχυριαίνη`) co-occur within eight lines alongside `Πετενοῦπις`. Corpus-wide, `Πιῶλις` (7 texts) and `Ἀβίλλας` (7 texts) each appear four times in `P.Petaus` (Syron Kome / Ptolemais Hormu, 182 to 187 CE) and never appear at Soknopaiou Nesos.
-- **Self-Correction:** An earlier automated candidate matched `Πιῶλις υἱὸς μητρὸς Ἰσχυριαίνης` (`BGU II 533`, l. 7) directly to `[....]ρ[..] Πιώλεως μη(τρὸς) Ἰσ[χ]υρια[ί]νης` (`P.Petaus 68`, l. 15) as the same person. Manual reading caught the generational inversion (in `BGU II 533` Piolis is the son; in `P.Petaus 68` Piolis is the father), so that 1:1 personal identification was dropped. What remains is a reasonable village-level onomastic link pointing away from Soknopaiou Nesos toward the Herakleides meris.
+### 4. `SB I 4905` (TM 33947) and `Stud.Pal. VIII 1110` (TM 38052) (Study 1)
+- **Strength:** Near-certain five-line textual match (`Θετουοῖ` `df = 1/67,965`).
+- **Caveat:** Neither `Louvre AF 6580` nor `Stud.Pal. VIII 1110` currently has public museum images online, so physical inspection is needed to decide between a duplicate edition of the same sheet or a twin copy.
+
+### 5. Tiberian Dossier of `Ψεμενῶφις Πικῶτος` (Study 2)
+- **Strength:** Solid prosopographical and formulaic lock across six ostraca (`Ψεμενῶφις` in 14/67,965 texts total).
+- **Caveat:** *Trismegistos People* (`TM_Per`) is login-gated since 2020, so internal person-ID linking cannot be checked publicly; public HGV and Papyri.info metadata still list `O.Camb. 52` and `O.Minor A 2` as `unbekannt` and date `O.Ont.Mus. II 78` to `14-37 CE`.
+
+### 6. `BGU II 533` (`P.Berol. 7105 Ro`, TM 28176) and `P.Petaus` (Study 3)
+- **Strength:** Probabilistic village-cluster attribution (`Πιῶλις` `7/67,965`, `Ἀβίλλας` `7/67,965`, `Ἰσχυριαίνη` `25/67,965`), not a physical join.
+- **Self-Correction:** An earlier 1:1 person match between `BGU II 533` l. 7 and `P.Petaus 68` l. 15 was retracted due to generational inversion (son vs father).

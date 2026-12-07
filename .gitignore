@@ -1,5 +1,6 @@
-# Upstream corpus & large local database (reproducible via scripts)
+# Upstream corpora & large local databases (reproducible via scripts)
 idp_data/
+greek_lit/
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal

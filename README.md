@@ -1,42 +1,63 @@
-# Seshat Papyrology: Cross-Collection Concordances in `papyri/idp.data`
+# Seshat Papyrology: Cross-Collection Concordances and Literary Identifications in `papyri/idp.data`
 
 **Author:** Andrei Tsygankov  
 **Code License:** MIT (`scripts/`)  
 **Text, Plates & Data License:** CC BY 4.0 (`studies/`, `notes/`, `submissions/`, `plates/`, `data/`)  
-**Source Corpus:** [`papyri/idp.data`](https://github.com/papyri/idp.data) (67,965 documentary texts from DDbDP, HGV, and APIS)
+**Upstream Corpora:** [`papyri/idp.data`](https://github.com/papyri/idp.data) (14,843 DCLP literary texts + 67,965 DDbDP documentary texts), [`First1KGreek`](https://github.com/OpenGreekAndLatin/First1KGreek), and [`canonical-greekLit`](https://github.com/PerseusDL/canonical-greekLit)
 
 ---
 
 ## Overview
 
-Digital papyrology already gives us clean EpiDoc XML transcriptions for nearly 68,000 Greek and Latin documentary texts from Egypt, yet cross-references between older editions remain uneven. Duplicate publications still sit under separate Trismegistos numbers, ostraca split across nineteenth- and twentieth-century museum acquisitions lack shared provenance tags, and personal dossiers remain ungrouped outside formal archive lists.
+Digital papyrology now makes tens of thousands of Greek documentary and paraliterary papyri searchable in EpiDoc XML, yet cross-links between anonymous Oxyrhynchus fragments, classical Greek prose/medical corpora, and scattered museum collections remain incomplete.
 
-This repository holds a set of Python indexing and lexical-matching tools built to search for unrecorded cross-collection links across all 67,965 texts in `papyri/idp.data`, paired with manual philological and bibliographic verification. Three specific findings survived manual checking against `HGV_meta_EpiDoc`, the *Berichtigungsliste* (BL) concordances, Trismegistos, Papyri.info, PapPal, and BerlPap.
+This repository brings together computational indexing across **14,843** texts in the Digital Corpus of Literary Papyri (`DCLP`), **67,965** documentary texts in `DDbDP` / `HGV`, and **1,940** surviving Ancient Greek literary editions (**33.7 million words**), followed by manual philological verification against *P.Oxy.* printed editions, *Berichtigungsliste* concordances, Mertens-Pack 3 (`MP3`), LDAB, Trismegistos, and BerlPap.
+
+Six specific findings survived manual verification and falsification checks: two previously unattributed Oxyrhynchus literary/medical identifications (`P.Oxy. LIII 3703` and `P.Oxy. III 468`), three cross-collection documentary concordances/dossier reconstructions, and one astronomical verification of an ostracon horoscope from Narmouthis.
 
 ---
 
 ## Summary of Findings
 
-1. **Unrecognized Parallel or Duplicate Wine Order (`SB I 4905` / `Stud.Pal. VIII 1110`)**  
-   `SB I 4905` (= `SB I 5296`, `Louvre AF 6580`, TM 33947) and `Stud.Pal. VIII 1110` (TM 38052) preserve the exact same five-line Byzantine delivery order from Kosmas for six *kouria* of wine issued to the bath attendant Gerontios. Neither HGV record mentions the other. Comparing the two editions restores `[οἰνοπράτῃ]` in `SB I 4905` line 1 and `Θ[ετουοῖ]` / `Γ[εροντίῳ]` in `Stud.Pal. VIII 1110` lines 1 to 2, while narrowing `SB I 4905` from `IV-VII` to `VI-VII`. See [Study 1](studies/01_sb1_4905_spp8_1110.md).
+### Part I: Literary and Medical Identifications (`DCLP`)
 
-2. **Tiberian Tax-Collector Dossier of Psemenophis son of Pikos (Thebes, 25 to 32 CE)**  
-   Across all 67,965 DDbDP texts, `Ψεμενῶφις Πικῶτος` under Tiberius appears in six ostraca split across Oxford (`O.Bodl. II 1049, 1050, 1978`), Cambridge (`O.Camb. 52`, TM 73531), Toronto (`O.Ont.Mus. II 78`, TM 75095), and Tait's minor ostraca (`O.Minor A 2`, TM 74985). Two of these (`O.Camb. 52` and `O.Minor A 2`) are still listed as `unbekannt` in HGV and can be assigned to Thebes, while `O.Ont.Mus. II 78` can be narrowed from `14-37 CE` to `ca. 29-32 CE`. See [Study 2](studies/02_psemenophis_pikos_dossier.md).
+1. **`P.Oxy. LIII 3703` (`DCLP 64760`, 5th c. CE, `MP3 02548.010`, `CPP 0383`) as a Declamatory Adaptation of Demosthenes, *On the Chersonese* (*Or.* 8.73-75)**  
+   Published by M. W. Haslam (1986) solely as *"Rhetorical declamation?"* and linked tentatively by P. J. Parsons to Sphacteria, lines 3 to 10 follow the exact clause sequence of Timotheus' 357 BCE Euboea speech in Demosthenes *Or.* 8.73-75 (`ἐδημηγόρησε`, `[Θη]βαίους ἔχοντες ἐν νήσῳ`, `τὴν θάλατταν τριήρων`, `καθέλκεσθαι τὰς ναῦς`, `ὑμεῖς ἐκ τῶν ἀμφοτέρων`, `ἐπρά[χ]θη`). Seven cumulative wording shifts show that the papyrus is a late-antique rhetorical paraphrase rather than a direct Demosthenes copy (comparable to Hermogenes, *Peri Ideon* 2.7.2), but the alignment settles Haslam's line 4 crux in favor of `[Θη]βαῖοι` (against `[βέ]βαιοι`) and refutes the Sphacteria hypothesis. See [Study 4](studies/04_poxy53_3703_demosthenes.md).
 
-3. **Onomastic-Cluster Provenance Note for `BGU II 533` (`P.Berol. 7105 Ro`, TM 28176)**  
-   HGV currently places `BGU II 533` broadly in the `Arsinoites`, `II`, linking it by its verso (`BGU I 175`) to Soknopaiou Nesos. Because `BGU I 175` was copied *ek bibliothekes demosion logon* (the central nome archive, which routinely reused discarded rolls from other districts), the verso does not fix the recto's village. Meanwhile, `BGU II 533` concentrates three rare Arsinoite names (`Πιῶλις`, `Ἀβίλλας`, `Ἰσχυριαίνη`, each in 7 to 25 texts corpus-wide) that cluster strongly in the Syron Kome / Ptolemais Hormu registers of Petaus (`P.Petaus`, 182 to 187 CE) and do not occur at Soknopaiou Nesos. See [Study 3](studies/03_bgu2_533_petaus_cluster.md).
+2. **`P.Oxy. III 468` (`DCLP 64017`, 3rd c. CE, `MP3 02360.000`, `Marganne 133`) as an Atticized Adaptation of Hippocrates, *De natura hominis* ch. 12**  
+   Cataloged since Grenfell and Hunt (1903) simply as an anonymous medical fragment on dysuria, lines 1 to 6 adapt Hippocrates' pediatric bladder-stone etiology (*Nat. hom.* 12) to pediatric dysuria and render his Ionic maxim into Attic (`ἄνθρωπος τῇ πρώτῃ τῶν ἡμερῶν θερμότατος`). Crucially, the papyrus omits Hippocrates' innate-heat qualifier (`τῷ ἐμφύτῳ`), preserving an independent Roman-period witness to the exact unqualified reading attacked by Galen (*In Hippocratis De natura hominis* 2.12). Lines 9 to 12 on sea-watered wine (`τεθαλασσωμένος`) share the dietetic doctrine of Dioscorides *De materia medica* 5.6.3 and Galen *In Hipp. De victu acut.* 4.1, 4.3. See [Study 5](studies/05_poxy3_468_hippocrates_galen.md).
 
-A candid assessment of certainty levels, caveats, and false positives caught during verification is documented in [Evaluation Notes](studies/evaluation_notes.md) and [Excluded Parallels](notes/excluded_parallels.md).
+3. **Ephemeris Falsification of `P.Narm. 2006 22` (`DDB 128764`, 2nd-3rd c. CE)**  
+   PyEphem computation across 100 BCE to 500 CE (including the paleographic `101-300 CE` window, minimax error `15.36 deg` on `148-01-01 CE`) yields zero astronomical solutions for `Saturn = Taurus`, `Mars = Leo`, `Mercury = Sagittarius`, and `[Jupiter/Venus/Sun/Moon] = Pisces`, quantitatively confirming Georges Nachtergael's cautious HGV note `Schultext (?)` as a school planetary exercise. See [Study 6](studies/06_pnarm_2006_22_ephemeris.md).
+
+### Part II: Documentary Cross-Collection Concordances (`DDbDP` / `HGV`)
+
+4. **Unrecognized Parallel or Duplicate Wine Order (`SB I 4905` / `Stud.Pal. VIII 1110`)**  
+   `SB I 4905` (`Louvre AF 6580`, TM 33947) and `Stud.Pal. VIII 1110` (TM 38052) preserve the same five-line wine-delivery order from Kosmas to Thetouois (`Θετουοῖ`, 1 occurrence in 67,965 texts) for Gerontios *perichytes*. Comparing both restores `οἰν[οπράτῃ]` in `SB I 4905` line 1 and `Θ[ετουοῖ]` / `Γ[εροντίῳ]` in `Stud.Pal. VIII 1110` lines 1 to 2, while narrowing `SB I 4905` from `IV-VII` to `VI-VII`. See [Study 1](studies/01_sb1_4905_spp8_1110.md).
+
+5. **Tiberian Tax-Collector Dossier of Psemenophis son of Pikos (Thebes, 25 to 32 CE)**  
+   Collects all six Tiberian ostraca naming `Ψεμενῶφις Πικῶτος` across Oxford (`O.Bodl. II 1049, 1050, 1978`), Cambridge (`O.Camb. 52`, TM 73531), Toronto (`O.Ont.Mus. II 78`, TM 75095), and `O.Minor A 2` (TM 74985), assigning `O.Camb. 52` and `O.Minor A 2` from `unbekannt` to Thebes and narrowing `O.Ont.Mus. II 78` from `14-37 CE` to `ca. 29-32 CE`. See [Study 2](studies/02_psemenophis_pikos_dossier.md).
+
+6. **Onomastic-Cluster Provenance Note for `BGU II 533` (`P.Berol. 7105 Ro`, TM 28176)**  
+   Decouples the recto from the Soknopaiou Nesos verso extract (`BGU I 175`, compiled in the central nome *bibliotheke*) and links its rare name cluster (`Πιῶλις`, `Ἀβίλλας`, `Ἰσχυριαίνη`) to Syron Kome / Ptolemais Hormu (`P.Petaus`, `ca. 160-190 CE`). See [Study 3](studies/03_bgu2_533_petaus_cluster.md).
+
+For certainty tiers, caveats, and false positives rejected during manual review, see [Evaluation Notes](studies/evaluation_notes.md) and [Excluded Parallels](notes/excluded_parallels.md).
 
 ---
 
-## Comparison Figures
+## Selected Comparison Plates
 
-### Parallel Text Comparison: `SB I 4905` and `Stud.Pal. VIII 1110`
+### `P.Oxy. LIII 3703` (`DCLP 64760`) and Demosthenes, *Or.* 8.73-75
+![P.Oxy. LIII 3703 vs Demosthenes Or. 8.73-75](plates/plate_64760_demosthenes.png)
+
+### `P.Oxy. III 468` (`DCLP 64017`) and Hippocrates / Galen / Dioscorides
+![P.Oxy. III 468 vs Hippocrates, Galen, Dioscorides](plates/plate_64017_hippocrates_galen.png)
+
+### `SB I 4905` and `Stud.Pal. VIII 1110`
 ![Parallel comparison of SB I 4905 and Stud.Pal. VIII 1110](plates/plate1_sb4905_spp1110.png)
 
-### Tiberian Ostraca Timeline and Corpus Document Frequencies
-![Tiberian dossier timeline and corpus rarity](plates/plate2_dossier_and_rarity.png)
+### `P.Narm. 2006 22` Ephemeris Audit (1 to 550 CE)
+![Ephemeris audit of DDB 128764](plates/plate_128764_ephemeris_refutation.png)
 
 ---
 
@@ -48,30 +69,38 @@ seshat-papyrology/
 ├── CITATION.cff
 ├── LICENSE
 ├── requirements.txt
-├── studies/              # Detailed philological notes and certainty review
+├── studies/              # Six philological, medical, and astronomical notes
 ├── notes/                # Corpus stats, methodology, and excluded candidates
-├── submissions/          # Draft edits for Papyri.info (Leiden+), HGV email, and TM
-├── plates/               # Comparison figures
+├── submissions/          # Ready-to-send DCLP, Papyri.info, HGV, TM, and ZPE drafts
+├── plates/               # Comparison plates and Archive.org Plate VI capture
 ├── data/                 # Shortlists and filtered candidate tables (CSV/JSON)
-└── scripts/              # Indexing, calibration, and search scripts
+└── scripts/              # Documentary and literary indexing, calibration, and search code
 ```
 
 ---
 
-## Reproducing the Index and Search
+## Reproducing Locally
 
-The upstream `papyri/idp.data` repository (~2.1 GB) and the generated `corpus_index.sqlite` database (~281 MB) are omitted from git. To rebuild everything locally:
+Large third-party corpora (`papyri/idp.data`, `First1KGreek`, `canonical-greekLit`) and SQLite index files are excluded from git. To rebuild both documentary and literary pipelines locally:
 
 ```bash
 pip install -r requirements.txt
 git clone --depth 1 https://github.com/papyri/idp.data.git idp_data
 
+# Documentary corpus index and search
 python scripts/build_corpus_db.py
 python scripts/generate_frontier_map.py
 python scripts/calibrate_v2.py
 python scripts/run_discovery_sweep.py
 python scripts/find_unlinked_parallels.py
 python scripts/rank_clean_discoveries.py
+
+# Literary DCLP + First1KGreek/Perseus + Horoscope scripts
+git clone --depth 1 https://github.com/OpenGreekAndLatin/First1KGreek.git greek_lit/First1KGreek
+git clone --depth 1 https://github.com/PerseusDL/canonical-greekLit.git greek_lit/canonical-greekLit
+python scripts/literary/build_index.py
+python scripts/literary/verify_64760_64017_proofs.py
+python scripts/literary/check_all_horoscopes_ephem.py
 ```
 
 ---
@@ -81,7 +110,7 @@ python scripts/rank_clean_discoveries.py
 ```bibtex
 @misc{tsygankov2026seshat,
   author       = {Tsygankov, Andrei},
-  title        = {Seshat Papyrology: Cross-Collection Concordances and Dossier Notes across papyri/idp.data},
+  title        = {Seshat Papyrology: Cross-Collection Concordances and Literary Identifications in papyri/idp.data},
   year         = {2026},
   howpublished = {\url{https://github.com/TheExotech/seshat-papyrology}}
 }
