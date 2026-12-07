@@ -19,8 +19,9 @@ Cataloged since Grenfell and Hunt (1903) simply as an anonymous medical fragment
 3. Ephemeris note on P.Narm. 2006 22 (DDB 128764, "II-III")
 PyEphem computation across 100 BCE - 500 CE (and inside 101-300 CE, minimax error 15.36 deg on 148-01-01 CE) confirms zero astronomical solutions for Saturn = Taurus, Mars = Leo, Mercury = Sagittarius, and [Jupiter/Venus/Sun/Moon] = Pisces, quantitatively supporting Nachtergael's HGV query Schultext (?).
 
-Full diplomatic tables, corpus rarity data, and reproducible code are available at:
-https://github.com/TheExotech/seshat-papyrology
+Full diplomatic tables, corpus rarity data, and reproducible code are archived at:
+DOI: https://doi.org/10.5281/zenodo.24914266
+GitHub: https://github.com/TheExotech/seshat-papyrology
 
 With best regards,
-Andrei Tsygankov
+Andrei Tsygankov (ORCID: 0009-0009-5580-494X)

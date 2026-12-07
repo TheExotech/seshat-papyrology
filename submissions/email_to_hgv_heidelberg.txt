@@ -24,8 +24,9 @@ Given the shared formula (Ψεμενῶφις Πικῶτος καὶ μέτοχ
 3. BGU II 533 (P.Berol. 7105 Ro, TM 28176): Arsinoite provenance note
 HGV currently refers BGU II 533 to BGU I 175 (Soknopaiou Nesos, on the verso). However, BGU I 175 l. 1 (ἐκ βιβλιοθήκης δημοσίων λόγων) comes from the central nome record office, which regularly reused discarded village rolls from elsewhere in the Arsinoite nome. Meanwhile, BGU II 533 clusters three uncommon names (Πιῶλις, Ἀβίλλας, Ἰσχυριαίνη) alongside Πετενοῦπις that otherwise concentrate in the Petaus archive (P.Petaus 59, 66, 67, 68, 89, 93; Syron Kome / Ptolemais Hormu, 182-187 CE) and do not appear at Soknopaiou Nesos. (Note: BGU II 533 l. 7 Πιῶλις υἱὸς μητρὸς Ἰσχυριαίνης is distinct by generation from P.Petaus 68 l. 15 [...] Πιώλεως μη(τρὸς) Ἰσ[χ]υρια[ί]νης, so the link is strictly onomastic/regional rather than 1:1 personal identity.) This suggests a tentative provenance in the Syron Kome / Ptolemais Hormu micro-region (ca. 160-190 CE) rather than Soknopaiou Nesos.
 
-Thank you very much for your time and for maintaining HGV and papyri.info. A full concordance table and the verification scripts are available if helpful at:
-https://github.com/TheExotech/seshat-papyrology
+Thank you very much for your time and for maintaining HGV and papyri.info. A full concordance table and the verification scripts are archived at:
+DOI: https://doi.org/10.5281/zenodo.24914266
+GitHub: https://github.com/TheExotech/seshat-papyrology
 
 With best regards,
-Andrei Tsygankov
+Andrei Tsygankov (ORCID: 0009-0009-5580-494X)

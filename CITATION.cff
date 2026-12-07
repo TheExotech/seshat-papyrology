@@ -7,6 +7,7 @@ authors:
     orcid: "https://orcid.org/0009-0009-5580-494X"
 version: 2.0.1
 date-released: 2026-12-07
+doi: 10.5281/zenodo.24914266
 license: CC-BY-4.0
 url: "https://github.com/TheExotech/seshat-papyrology"
 repository-code: "https://github.com/TheExotech/seshat-papyrology"

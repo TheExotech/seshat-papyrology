@@ -1,6 +1,9 @@
 # Seshat Papyrology: Cross-Collection Concordances and Literary Identifications in `papyri/idp.data`
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24914266.svg)](https://doi.org/10.5281/zenodo.24914266)
+
 **Author:** Andrei Tsygankov ([ORCID: 0009-0009-5580-494X](https://orcid.org/0009-0009-5580-494X))  
+**Archival DOI:** [`10.5281/zenodo.24914266`](https://doi.org/10.5281/zenodo.24914266)  
 **Code License:** MIT (`scripts/`)  
 **Text, Plates & Data License:** CC BY 4.0 (`studies/`, `notes/`, `submissions/`, `plates/`, `data/`)  
 **Upstream Corpora:** [`papyri/idp.data`](https://github.com/papyri/idp.data) (14,843 DCLP literary texts + 67,965 DDbDP documentary texts), [`First1KGreek`](https://github.com/OpenGreekAndLatin/First1KGreek), and [`canonical-greekLit`](https://github.com/PerseusDL/canonical-greekLit)
@@ -112,6 +115,8 @@ python scripts/literary/check_all_horoscopes_ephem.py
   author       = {Tsygankov, Andrei},
   title        = {Seshat Papyrology: Cross-Collection Concordances and Literary Identifications in papyri/idp.data},
   year         = {2026},
-  howpublished = {\url{https://github.com/TheExotech/seshat-papyrology}}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24914266},
+  url          = {https://doi.org/10.5281/zenodo.24914266}
 }
 ```
