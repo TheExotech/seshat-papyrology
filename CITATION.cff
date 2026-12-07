@@ -4,7 +4,8 @@ title: "Seshat Papyrology: Cross-Collection Concordances and Literary Identifica
 authors:
   - family-names: Tsygankov
     given-names: Andrei
-version: 2.0.0
+    orcid: "https://orcid.org/0009-0009-5580-494X"
+version: 2.0.1
 date-released: 2026-12-07
 license: CC-BY-4.0
 url: "https://github.com/TheExotech/seshat-papyrology"

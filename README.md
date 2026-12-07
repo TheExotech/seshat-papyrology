@@ -1,6 +1,6 @@
 # Seshat Papyrology: Cross-Collection Concordances and Literary Identifications in `papyri/idp.data`
 
-**Author:** Andrei Tsygankov  
+**Author:** Andrei Tsygankov ([ORCID: 0009-0009-5580-494X](https://orcid.org/0009-0009-5580-494X))  
 **Code License:** MIT (`scripts/`)  
 **Text, Plates & Data License:** CC BY 4.0 (`studies/`, `notes/`, `submissions/`, `plates/`, `data/`)  
 **Upstream Corpora:** [`papyri/idp.data`](https://github.com/papyri/idp.data) (14,843 DCLP literary texts + 67,965 DDbDP documentary texts), [`First1KGreek`](https://github.com/OpenGreekAndLatin/First1KGreek), and [`canonical-greekLit`](https://github.com/PerseusDL/canonical-greekLit)
